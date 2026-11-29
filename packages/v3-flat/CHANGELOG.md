@@ -3,6 +3,15 @@
 > @houheaven/eslint-config-helper
 
 
+## v3.3.1
+
+`发布：2026-11-30`
+<!-- 开发：2026-11-30 -->
+- 优化：关闭 React `react/destructuring-assignment` 规则，不再强制解构组件属性
+- 优化：关闭 `react/forbid-component-props` 规则，不再限制自定义组件的 `className`/`style` 属性透传
+- 优化：关闭 `react/require-default-props` 规则，不再强制为所有可选属性设置默认值
+
+
 ## v3.3.0
 
 `发布：2026-11-26`
