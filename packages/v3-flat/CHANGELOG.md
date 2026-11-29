@@ -3,6 +3,13 @@
 > @houheaven/eslint-config-helper
 
 
+## v3.4.1
+
+`发布：2026-11-30`
+<!-- 开发：2026-11-30 -->
+- 修复：为 `eslint-import-resolver-alias` 配置 JS/TS 扩展名，支持解析省略扩展名的 `@/` 导入路径
+
+
 ## v3.4.0
 
 `发布：2026-11-30`
