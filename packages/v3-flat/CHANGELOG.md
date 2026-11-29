@@ -3,6 +3,13 @@
 > @houheaven/eslint-config-helper
 
 
+## v3.4.0
+
+`发布：2026-11-30`
+<!-- 开发：2026-11-30 -->
+- 新增：为 import resolver 集成 `eslint-import-resolver-alias`，默认将 `@` 映射到运行目录下的 `src`，支持解析 `@/` 导入路径
+
+
 ## v3.3.1
 
 `发布：2026-11-30`

@@ -280,6 +280,17 @@ export default [
 ];
 ```
 
+## `@` 路径别名
+
+包含 import 规则的 v3-flat 预设默认将 `@` 映射到运行 ESLint 时当前工作目录下的 `src` 目录，因此可以直接使用：
+
+```js
+import { foo } from "@/utils/foo.js";
+```
+
+如果项目中的 `@` 指向其他目录，可在 flat config 后续配置中自定义 `settings["import/resolver"].alias.map`。映射使用 `[别名, 目标路径]` 二元数组，例如 `map: [["@", "./app"]]`。
+
+
 ## 环境要求
 
 - Node.js >= 18
@@ -296,15 +307,6 @@ export default [
 - 查看 [`@html-eslint 规则文档`](https://html-eslint.org/docs/getting-started/)  
 - 查看 [`@typescript-eslint/eslint-plugin 规则文档`](https://typescript-eslint.io/rules/)  
 
-<!--
-## 常见问题
-
-### Vue3 中会产生 import/no-unresolved 错误 
- 
-解决方案：https://stackoverflow.com/questions/67835072/vue-3-on-vite-js-with-eslint-unable-to-resolve-path-to-module-eslintimport-no  
-依赖包：[`eslint-import-resolver-alias`](https://www.npmjs.com/package/eslint-import-resolver-alias)  
--->
-
 ## 更多
 
 功能依赖：
@@ -315,12 +317,14 @@ export default [
 - [`eslint-plugin-react-hooks`](https://www.npmjs.com/package/eslint-plugin-react-hooks)  
 - [`eslint-plugin-html`](https://www.npmjs.com/package/eslint-plugin-html)  
 - [`eslint-import-resolver-alias`](https://www.npmjs.com/package/eslint-import-resolver-alias)  
-- [`eslint-import-resolver-node`](https://www.npmjs.com/package/eslint-import-resolver-node)  
-- [`eslint-import-resolver-webpack`](https://www.npmjs.com/package/eslint-import-resolver-webpack)  
 - [`@html-eslint/eslint-plugin`](https://www.npmjs.com/package/@html-eslint/eslint-plugin)  
 - [`@html-eslint/parser`](https://www.npmjs.com/package/@html-eslint/parser)  
 - [`typescript`](https://www.npmjs.com/package/typescript)  
 - [`@typescript-eslint/eslint-plugin`](https://www.npmjs.com/package/@typescript-eslint/eslint-plugin)  
 - [`@typescript-eslint/parser`](https://www.npmjs.com/package/@typescript-eslint/parser)  
-<!-- - [`eslint-plugin-vuejs-accessibility`](https://www.npmjs.com/package/eslint-plugin-vuejs-accessibility)   -->
-<!-- - [`@babel/eslint-parser`](https://www.npmjs.com/package/@babel/eslint-parser)   -->
+<!--
+- [`eslint-import-resolver-node`](https://www.npmjs.com/package/eslint-import-resolver-node)  
+- [`eslint-import-resolver-webpack`](https://www.npmjs.com/package/eslint-import-resolver-webpack)  
+- [`eslint-plugin-vuejs-accessibility`](https://www.npmjs.com/package/eslint-plugin-vuejs-accessibility)  
+- [`@babel/eslint-parser`](https://www.npmjs.com/package/@babel/eslint-parser)  
+-->
