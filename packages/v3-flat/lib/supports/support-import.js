@@ -18,6 +18,7 @@ const supportImport = {
     "import/resolver": {
       "alias": {
         "map": [["@", "./src"]],
+        "extensions": [".js", ".jsx", ".ts", ".tsx", ".d.ts"],
       },
       "node": {
         "extensions": [".js", ".jsx", ".ts", ".tsx", ".d.ts"],
