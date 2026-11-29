@@ -17,12 +17,10 @@
 //   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/static-property-placement.md
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable react/no-multi-comp */
 /* eslint-disable max-classes-per-file */
 /* eslint-disable react/prop-types */
 /* eslint-disable react/prefer-stateless-function */
-/* eslint-disable react/destructuring-assignment */
 
 import React from "react";
 

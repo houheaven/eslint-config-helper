@@ -11,8 +11,6 @@
 // - "只在 setState 里被写、从不被读取"会被视为 unused
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
-/* eslint-disable react/destructuring-assignment */
 /* eslint-disable react/jsx-one-expression-per-line */
 
 import React from "react";

@@ -15,9 +15,7 @@
 // （多类会引发 react/no-multi-comp 与 max-classes-per-file 的干扰）。
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable react/prop-types */
-/* eslint-disable react/destructuring-assignment */
 
 import React from "react";
 

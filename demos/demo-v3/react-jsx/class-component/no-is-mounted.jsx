@@ -10,10 +10,8 @@
 //   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/no-is-mounted.md
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable react/sort-comp */
 /* eslint-disable react/jsx-no-bind */
-/* eslint-disable react/destructuring-assignment */
 
 import React from "react";
 

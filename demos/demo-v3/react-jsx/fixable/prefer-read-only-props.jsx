@@ -24,9 +24,7 @@
 // 相当于"仅正确示例 + 说明"版本。
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable react/prop-types */
-/* eslint-disable react/destructuring-assignment */
 /* eslint-disable import/prefer-default-export */
 /* eslint-disable arrow-parens */
 

@@ -23,7 +23,6 @@
 /* eslint-disable import/no-unresolved */
 /* eslint-disable react/prop-types */
 /* eslint-disable react/function-component-definition */
-/* eslint-disable react/destructuring-assignment */
 
 import React from "react";
 import PropTypes from "prop-types";

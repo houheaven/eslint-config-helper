@@ -11,10 +11,8 @@
 //   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/no-did-mount-set-state.md
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable max-classes-per-file */
 /* eslint-disable react/no-multi-comp */
-/* eslint-disable react/destructuring-assignment */
 /* eslint-disable object-curly-newline */
 
 import React from "react";

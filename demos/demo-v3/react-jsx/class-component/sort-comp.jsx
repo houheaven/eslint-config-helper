@@ -17,7 +17,6 @@
 //   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/sort-comp.md
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable no-unused-vars */
 /* eslint-disable react/no-multi-comp */
 /* eslint-disable max-classes-per-file */
@@ -25,7 +24,6 @@
 /* eslint-disable react/state-in-constructor */
 /* eslint-disable react/no-unused-state */
 /* eslint-disable react/prop-types */
-/* eslint-disable react/destructuring-assignment */
 
 import React from "react";
 

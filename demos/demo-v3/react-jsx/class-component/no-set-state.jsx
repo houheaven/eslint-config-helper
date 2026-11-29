@@ -12,8 +12,6 @@
 // ==========================================================
 
 /* eslint react/no-set-state: "error" */
-/* eslint-disable import/no-unresolved */
-/* eslint-disable react/destructuring-assignment */
 
 import React from "react";
 

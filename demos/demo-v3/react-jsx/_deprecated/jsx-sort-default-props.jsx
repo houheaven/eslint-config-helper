@@ -16,8 +16,6 @@
 /* eslint-disable react/sort-default-props */
 /* eslint-disable react/function-component-definition */
 /* eslint-disable react/jsx-one-expression-per-line */
-/* eslint-disable react/destructuring-assignment */
-/* eslint-disable import/no-unresolved */
 /* eslint-disable react/prop-types */
 /* eslint-disable object-curly-newline */
 

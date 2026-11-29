@@ -14,12 +14,10 @@
 // 让示例只保留 no-will-update-set-state 的报错。
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable max-classes-per-file */
 /* eslint-disable react/no-unsafe */
 /* eslint-disable camelcase */
 /* eslint-disable react/no-multi-comp */
-/* eslint-disable react/destructuring-assignment */
 
 import React from "react";
 

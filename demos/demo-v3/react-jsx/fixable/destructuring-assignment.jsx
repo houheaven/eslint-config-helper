@@ -14,7 +14,6 @@
 // - destructureInSignature: "ignore" | "always"（默认 ignore），是否要求签名处解构
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable max-classes-per-file */
 /* eslint-disable arrow-parens */
 /* eslint-disable react/prop-types */

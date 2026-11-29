@@ -12,12 +12,10 @@
 // 本项目使用 warn 级别，避免存量 class 组件被迫全改。
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable no-unused-vars */
 /* eslint-disable react/prop-types */
 /* eslint-disable react/no-multi-comp */
 /* eslint-disable max-classes-per-file */
-/* eslint-disable react/destructuring-assignment */
 
 import React from "react";
 

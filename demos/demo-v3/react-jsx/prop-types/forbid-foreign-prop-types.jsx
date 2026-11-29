@@ -13,7 +13,6 @@
 
 /* eslint-disable import/no-unresolved */
 /* eslint-disable react/function-component-definition */
-/* eslint-disable react/destructuring-assignment */
 // ★ 关于 react/prefer-exact-props：
 //   eslint-plugin-react@7.37.5 中该规则在 MemberExpression 分支
 //   (lib/rules/prefer-exact-props.js:150) 未做 `node.parent.right` 判空，

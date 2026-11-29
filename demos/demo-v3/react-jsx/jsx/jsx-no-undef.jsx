@@ -14,10 +14,8 @@
 // 注：为避免与全局 `no-undef` 报错重叠，本文件顶部 disable 掉 no-undef。
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable react/prop-types */
 /* eslint-disable react/function-component-definition */
-/* eslint-disable react/destructuring-assignment */
 
 import React from "react";
 

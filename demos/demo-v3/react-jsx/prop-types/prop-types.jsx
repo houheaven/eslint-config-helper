@@ -9,7 +9,6 @@
 
 /* eslint-disable import/no-unresolved */
 /* eslint-disable react/function-component-definition */
-/* eslint-disable react/destructuring-assignment */
 /* eslint-disable react/jsx-one-expression-per-line */
 /* eslint-disable react/prefer-exact-props */
 /* eslint-disable object-curly-newline */

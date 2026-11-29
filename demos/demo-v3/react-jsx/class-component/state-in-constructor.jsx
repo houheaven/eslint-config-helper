@@ -15,11 +15,9 @@
 //   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/state-in-constructor.md
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable no-unused-vars */
 /* eslint-disable react/no-multi-comp */
 /* eslint-disable max-classes-per-file */
-/* eslint-disable react/destructuring-assignment */
 
 import React from "react";
 
