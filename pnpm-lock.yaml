@@ -288,6 +288,9 @@ importers:
       '@typescript-eslint/parser':
         specifier: 8.57.0
         version: 8.57.0(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
+      eslint-import-resolver-alias:
+        specifier: 1.1.2
+        version: 1.1.2(@typescript-eslint/parser@8.57.0(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint-plugin-import@2.32.0)(eslint@9.39.4(supports-color@8.1.1))
       eslint-plugin-html:
         specifier: 8.1.4
         version: 8.1.4
@@ -3289,6 +3292,13 @@ snapshots:
       - '@typescript-eslint/parser'
       - eslint
       - eslint-import-resolver-webpack
+
+  eslint-import-resolver-alias@1.1.2(@typescript-eslint/parser@8.57.0(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint-plugin-import@2.32.0)(eslint@9.39.4(supports-color@8.1.1)):
+    dependencies:
+      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@8.57.0(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)
+    transitivePeerDependencies:
+      - '@typescript-eslint/parser'
+      - eslint
 
   eslint-import-resolver-node@0.3.6(supports-color@8.1.1):
     dependencies:
