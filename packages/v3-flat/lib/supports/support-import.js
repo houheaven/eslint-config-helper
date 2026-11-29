@@ -16,6 +16,9 @@ const supportImport = {
       "@typescript-eslint/parser": [".ts", ".tsx", ".d.ts"],
     },
     "import/resolver": {
+      "alias": {
+        "map": [["@", "./src"]],
+      },
       "node": {
         "extensions": [".js", ".jsx", ".ts", ".tsx", ".d.ts"],
       },
