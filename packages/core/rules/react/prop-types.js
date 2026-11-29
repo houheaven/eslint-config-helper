@@ -40,7 +40,7 @@ module.exports = {
     // options: { forbid: [<属性名/对象>] }
     // 社区最佳：禁止把 className / style 透传给自定义组件（破坏封装）
     //   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/forbid-component-props.md
-    "react/forbid-component-props": ["error", { forbid: ["className", "style"] }],
+    "react/forbid-component-props": ["off", { forbid: ["className", "style"] }],
 
     // 禁止某些属性用在 DOM 元素上
     // ----------------------------------------------------------
@@ -109,7 +109,14 @@ module.exports = {
     //       这里默认关闭 forbidDefaultForRequired，让"required + default"这种
     //       组合只触发 default-props-match-prop-types 一条报错。
     //   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/require-default-props.md
-    "react/require-default-props": ["error", { forbidDefaultForRequired: false }],
+    // 
+    // 项目使用 TypeScript 的 interface/type 定义并检查组件 Props，
+    // 不再使用旧式 PropTypes。React 19 也已移除 PropTypes 运行时检查，
+    // 函数组件的默认值通过解构参数按实际业务需要设置。
+    //
+    // 可选属性并不一定需要默认值，例如可选回调或有意允许 undefined 的属性；
+    // 强制为所有可选属性设置默认值会产生无意义代码，因此关闭此规则。
+    "react/require-default-props": ["off", { forbidDefaultForRequired: false }],
 
     // 更严格的 propTypes（exact-props）
     // ----------------------------------------------------------

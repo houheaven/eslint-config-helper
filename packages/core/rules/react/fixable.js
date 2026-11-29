@@ -13,7 +13,7 @@ module.exports = {
     // options: [ "always" | "never", { ignoreClassFields, destructureInSignature } ]
     // 社区最佳：Airbnb / Next.js 采用 "always"（组件内 props 必须解构）
     //   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/destructuring-assignment.md
-    "react/destructuring-assignment": ["warn", "always"],
+    "react/destructuring-assignment": ["off", "always"],
 
     // 函数组件定义风格（function 声明 / 箭头函数 / 命名表达式）
     // ----------------------------------------------------------
