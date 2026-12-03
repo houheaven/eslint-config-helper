@@ -142,6 +142,6 @@ module.exports = {
     // 官方推荐：recommended（默认 error），jsx-runtime 里会置为 off
     // 社区最佳：新 JSX transform（React 17+）下建议 off；本项目 demo 未启用新 transform，保持 error
     //   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/react-in-jsx-scope.md
-    "react/react-in-jsx-scope": "error",
+    "react/react-in-jsx-scope": "off",
   },
 };

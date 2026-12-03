@@ -157,7 +157,7 @@ module.exports = {
     // options: { allow: "none" | "literal" | "single-child" | "single-line" | "non-jsx" }
     // 社区最佳：Airbnb 采用 { allow: "single-child" }
     //   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/jsx-one-expression-per-line.md
-    "react/jsx-one-expression-per-line": ["warn", { allow: "single-child" }],
+    "react/jsx-one-expression-per-line": ["off", { allow: "single-child" }],
 
     // JSX 属性之间禁止多余空格
     // ----------------------------------------------------------

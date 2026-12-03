@@ -15,7 +15,7 @@ module.exports = {
     // 要求返回语句要么始终指定值，要么从不指定值
     // https://typescript-eslint.io/rules/consistent-return
     "consistent-return": "off",
-    "@typescript-eslint/consistent-return": ["error", {
+    "@typescript-eslint/consistent-return": ["off", {
       treatUndefinedAsUnspecified: true,
     }],
 
