@@ -3,6 +3,15 @@
 > @houheaven/eslint-config-helper
 
 
+## v2.1.11
+
+`发布：2026-12-04`
+<!-- 开发：2026-12-04 -->
+- 修复：关闭 `react/jsx-one-expression-per-line`，取消 JSX 单行表达式换行限制
+- 修复：关闭 `react/react-in-jsx-scope`，兼容新的 JSX transform
+- 修复：关闭 `@typescript-eslint/consistent-return`，取消一致返回值强制校验
+
+
 ## v2.1.10
 
 `发布：2026-11-30`
