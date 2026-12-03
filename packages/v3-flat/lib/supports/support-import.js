@@ -16,10 +16,14 @@ const supportImport = {
       "@typescript-eslint/parser": [".ts", ".tsx", ".d.ts"],
     },
     "import/resolver": {
-      "alias": {
-        "map": [["@", "./src"]],
+      "typescript": {
+        "alwaysTryTypes": true,
         "extensions": [".js", ".jsx", ".ts", ".tsx", ".d.ts"],
       },
+      // "alias": {
+      //   "map": [["@", "./src"]],
+      //   "extensions": [".js", ".jsx", ".ts", ".tsx", ".d.ts"],
+      // },
       "node": {
         "extensions": [".js", ".jsx", ".ts", ".tsx", ".d.ts"],
       },
