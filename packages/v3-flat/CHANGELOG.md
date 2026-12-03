@@ -3,6 +3,13 @@
 > @houheaven/eslint-config-helper
 
 
+## v3.4.2
+
+`发布：2026-12-03`
+<!-- 开发：2026-12-03 -->
+- 修复：将 import resolver 从 `eslint-import-resolver-alias` 替换为 `eslint-import-resolver-typescript`，支持通过 TypeScript 配置解析导入路径并保留常用文件扩展名
+
+
 ## v3.4.1
 
 `发布：2026-11-30`
