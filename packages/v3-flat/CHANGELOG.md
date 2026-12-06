@@ -3,6 +3,13 @@
 > @houheaven/eslint-config-helper
 
 
+## v3.4.4
+
+`发布：2026-12-06`
+<!-- 开发：2026-12-06 -->
+- 优化：`react/function-component-definition` 将命名函数组件推荐风格调整为函数声明，未命名组件继续使用箭头函数
+
+
 ## v3.4.3
 
 `发布：2026-12-04`
