@@ -8,20 +8,15 @@
 module.exports = {
   rules: {
     // 解构赋值风格
-    // ----------------------------------------------------------
-    // 官方推荐：无
-    // options: [ "always" | "never", { ignoreClassFields, destructureInSignature } ]
-    // 社区最佳：Airbnb / Next.js 采用 "always"（组件内 props 必须解构）
-    //   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/destructuring-assignment.md
+    // 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/destructuring-assignment.md
     "react/destructuring-assignment": ["off", "always"],
 
     // 函数组件定义风格（function 声明 / 箭头函数 / 命名表达式）
-    // ----------------------------------------------------------
-    // 官方推荐：无
-    // options: { namedComponents, unnamedComponents }
-    // 社区最佳：Airbnb 采用 { namedComponents: "arrow-function", unnamedComponents: "arrow-function" }
-    //   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/function-component-definition.md
-    "react/function-component-definition": ["warn", { namedComponents: "arrow-function", unnamedComponents: "arrow-function" }],
+    // 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/function-component-definition.md
+    "react/function-component-definition": ["warn", {
+      namedComponents: "function-declaration",
+      unnamedComponents: "arrow-function",
+    }],
 
     // 布尔属性写法：<Foo disabled /> 还是 <Foo disabled={true} />
     // ----------------------------------------------------------
