@@ -501,7 +501,7 @@ module.exports = {
     // 禁止使用 `javascript:` urls.
     // 比如：location.href = "javascript:void(0)";
     // https://zh-hans.eslint.org/docs/latest/rules/no-script-url
-    "no-script-url": "error",
+    "no-script-url": "off",
 
     // 禁止使用逗号运算符
     // https://zh-hans.eslint.org/docs/latest/rules/no-sequences
@@ -531,7 +531,7 @@ module.exports = {
 
     // 禁止使用 undefined
     // https://zh-hans.eslint.org/docs/latest/rules/no-undefined
-    "no-undefined": "error",
+    "no-undefined": "off",
 
     // 禁止标识符中有悬空下划线
     // https://zh-hans.eslint.org/docs/latest/rules/no-underscore-dangle

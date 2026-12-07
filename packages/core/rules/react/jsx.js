@@ -85,12 +85,8 @@ module.exports = {
     "react/jsx-no-literals": "off",
 
     // 禁止 href="javascript:..."
-    // ----------------------------------------------------------
-    // 官方推荐：无（但 XSS 安全推荐启用）
-    // options: [{ name: "Link", props: ["to", "href"] }], { includeFromSettings: true }
-    // 社区最佳：一律 error；Airbnb / Next.js 都已启用
-    //   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/jsx-no-script-url.md
-    "react/jsx-no-script-url": "error",
+    // 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/jsx-no-script-url.md
+    "react/jsx-no-script-url": "off",
 
     // JSX 中使用了未定义的组件
     // ----------------------------------------------------------

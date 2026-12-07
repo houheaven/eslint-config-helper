@@ -162,12 +162,15 @@ module.exports = {
     "react/jsx-props-no-multi-spaces": "warn",
 
     // JSX 属性排序
-    // ----------------------------------------------------------
-    // 官方推荐：无
-    // options: { callbacksLast, shorthandFirst, ignoreCase, reservedFirst }
-    // 社区最佳：Airbnb 采用 { callbacksLast: true, shorthandFirst: true, ignoreCase: true, reservedFirst: true }
-    //   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/jsx-sort-props.md
-    "react/jsx-sort-props": ["warn", { callbacksLast: true, shorthandFirst: true, ignoreCase: true, reservedFirst: true }],
+    // 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/jsx-sort-props.md
+    "react/jsx-sort-props": ["warn", {
+      sortFirst: ["id", "className"],
+      ignoreCase: false,
+      callbacksLast: true,
+      shorthandLast: true,
+      reservedFirst: false,
+      noSortAlphabetically: true,
+    }],
 
     // JSX 标签周围空格风格
     // ----------------------------------------------------------

@@ -21,8 +21,8 @@ module.exports = {
     "react/boolean-prop-naming": [
       "error",
       {
-        rule: "^(is|has|should|can|will|did)[A-Z]([A-Za-z0-9]?)+",
-        message: "布尔 prop 建议使用 is/has/should/can/will/did 前缀",
+        rule: "^(is|has|should|can|will|did|use)[A-Z]([A-Za-z0-9]?)+",
+        message: "布尔 prop 建议使用 is/has/should/can/will/did/use 前缀",
       },
     ],
 
