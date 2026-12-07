@@ -164,7 +164,7 @@ module.exports = {
     // JSX 属性排序
     // 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/jsx-sort-props.md
     "react/jsx-sort-props": ["warn", {
-      sortFirst: ["id", "className"],
+      // sortFirst: ["id", "className"],
       ignoreCase: false,
       callbacksLast: true,
       shorthandLast: true,
