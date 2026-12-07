@@ -3,6 +3,14 @@
 > @houheaven/eslint-config-helper
 
 
+## v3.4.6
+
+`发布：2026-12-07`
+<!-- 开发：2026-12-07 -->
+- 优化：`react/jsx-sort-props` 不再强制将 `id`、`className` 排在前面，保留其余属性声明顺序
+- 升级：将 `eslint-import-resolver-typescript` 升级到 4.4.6、`globals` 升级到 17.15.0、ESLint 升级到 9.39.5
+
+
 ## v3.4.5
 
 `发布：2026-12-07`
