@@ -3,6 +3,13 @@
 > @houheaven/eslint-config-helper
 
 
+## v2.1.14
+
+`发布：2026-12-07`
+<!-- 开发：2026-12-07 -->
+- 优化：`react/jsx-sort-props` 不再强制将 `id`、`className` 排在前面，保留其余属性声明顺序
+
+
 ## v2.1.13
 
 `发布：2026-12-07`
