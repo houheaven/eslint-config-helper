@@ -3,6 +3,16 @@
 > @houheaven/eslint-config-helper
 
 
+## v2.1.13
+
+`发布：2026-12-07`
+<!-- 开发：2026-12-07 -->
+- 优化：关闭 `no-script-url` 和 `react/jsx-no-script-url`，不再检查 `javascript:` URL
+- 优化：关闭 `no-undefined`，允许使用 `undefined`
+- 优化：调整 `react/jsx-sort-props`，优先排列 `id`、`className`，回调和简写属性置后，并保留其余属性的声明顺序
+- 优化：`react/boolean-prop-naming` 新增 `use` 布尔属性前缀
+
+
 ## v2.1.12
 
 `发布：2026-12-06`
