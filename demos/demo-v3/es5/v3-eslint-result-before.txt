@@ -1,0 +1,125 @@
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/layout-formatting/block-spacing.js
+  6:16  warning  Requires a space after '{'   block-spacing
+  6:29  warning  Requires a space before '}'  block-spacing
+  7:20  warning  Requires a space before '}'  block-spacing
+  8:16  warning  Requires a space after '{'   block-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/layout-formatting/brace-style.js
+   5:1  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  10:1  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  15:1  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  17:1  warning  Closing curly brace appears on the same line as the subsequent block           brace-style
+  18:1  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  32:1  warning  Closing curly brace appears on the same line as the subsequent block           brace-style
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/layout-formatting/comma-dangle.js
+   7:15  warning  Unexpected trailing comma  comma-dangle
+  10:4   warning  Unexpected trailing comma  comma-dangle
+  14:4   warning  Missing trailing comma     comma-dangle
+  21:14  warning  Missing trailing comma     comma-dangle
+  24:36  warning  Unexpected trailing comma  comma-dangle
+  28:14  warning  Missing trailing comma     comma-dangle
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/layout-formatting/comma-spacing.js
+  14:13  warning  There should be no space before ','  comma-spacing
+  14:13  warning  A space is required after ','        comma-spacing
+  15:14  warning  There should be no space before ','  comma-spacing
+  16:25  warning  There should be no space before ','  comma-spacing
+  16:25  warning  A space is required after ','        comma-spacing
+  17:7   warning  There should be no space before ','  comma-spacing
+  17:7   warning  A space is required after ','        comma-spacing
+  18:11  warning  There should be no space before ','  comma-spacing
+  18:11  warning  A space is required after ','        comma-spacing
+  19:16  warning  There should be no space before ','  comma-spacing
+  19:16  warning  A space is required after ','        comma-spacing
+  20:3   warning  There should be no space before ','  comma-spacing
+  20:3   warning  A space is required after ','        comma-spacing
+  22:13  warning  There should be no space before ','  comma-spacing
+  22:13  warning  A space is required after ','        comma-spacing
+  22:22  warning  There should be no space before ','  comma-spacing
+  24:14  warning  There should be no space before ','  comma-spacing
+  24:14  warning  A space is required after ','        comma-spacing
+  25:14  warning  There should be no space before ','  comma-spacing
+  25:15  warning  A space is required after ','        comma-spacing
+  26:16  warning  There should be no space before ','  comma-spacing
+  26:16  warning  A space is required after ','        comma-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/layout-formatting/func-call-spacing.js
+  7:5  warning  Unexpected whitespace between function name and paren  func-call-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/layout-formatting/indent.js
+   8:1  warning  Expected indentation of 2 spaces but found 4   indent
+   9:1  warning  Expected indentation of 4 spaces but found 8   indent
+  10:1  warning  Expected indentation of 4 spaces but found 8   indent
+  11:1  warning  Expected indentation of 6 spaces but found 12  indent
+  12:1  warning  Expected indentation of 4 spaces but found 8   indent
+  13:1  warning  Expected indentation of 2 spaces but found 4   indent
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/layout-formatting/key-spacing.js
+   7:18  warning  Extra space after key 'foo'               key-spacing
+  11:19  warning  Missing space before value for key 'foo'  key-spacing
+  17:6   warning  Extra space before value for key 'bat'    key-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/layout-formatting/quotes.js
+  5:11  warning  Strings must use doublequote  quotes
+  8:7   warning  Strings must use doublequote  quotes
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/layout-formatting/semi.js
+   6:20  warning  Missing semicolon  semi
+  10:2   warning  Missing semicolon  semi
+  15:17  warning  Missing semicolon  semi
+  17:24  warning  Missing semicolon  semi
+  19:28  warning  Missing semicolon  semi
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/layout-formatting/space-before-blocks.js
+  13:13  warning  Missing space before opening brace  space-before-blocks
+  17:7   warning  Missing space before opening brace  space-before-blocks
+  21:8   warning  Missing space before opening brace  space-before-blocks
+  25:16  warning  Missing space before opening brace  space-before-blocks
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/layout-formatting/space-before-function-paren.js
+   7:13  warning  Unexpected space before function parentheses  space-before-function-paren
+  11:19  warning  Unexpected space before function parentheses  space-before-function-paren
+  15:23  warning  Unexpected space before function parentheses  space-before-function-paren
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/layout-formatting/space-infix-ops.js
+   9:2  warning  Operator '+' must be spaced  space-infix-ops
+  11:2  warning  Operator '+' must be spaced  space-infix-ops
+  13:3  warning  Operator '+' must be spaced  space-infix-ops
+  15:2  warning  Operator '?' must be spaced  space-infix-ops
+  15:4  warning  Operator ':' must be spaced  space-infix-ops
+  17:6  warning  Operator '=' must be spaced  space-infix-ops
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/possible-problems/for-direction.js
+   5:1  error  The update clause in this loop moves the variable in the wrong direction  for-direction
+   9:1  error  The update clause in this loop moves the variable in the wrong direction  for-direction
+  13:1  error  The update clause in this loop moves the variable in the wrong direction  for-direction
+  18:1  error  The update clause in this loop moves the variable in the wrong direction  for-direction
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/possible-problems/no-fallthrough.js
+  7:3  error  Expected a 'break' statement before 'case'  no-fallthrough
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/possible-problems/no-unsafe-negation.js
+   4:1  warning  Unused eslint-disable directive (no problems were reported from 'no-extra-parens')
+  16:5  error    Unexpected negating the left operand of 'in' operator                               no-unsafe-negation
+  21:5  error    Unexpected negating the left operand of 'instanceof' operator                       no-unsafe-negation
+  29:5  warning  Unnecessary parentheses around expression                                           @stylistic/no-extra-parens
+  30:5  error    Unexpected negating the left operand of '<' operator                                no-unsafe-negation
+  32:7  error    Unexpected negating the left operand of '>' operator                                no-unsafe-negation
+  34:7  error    Unexpected negating the left operand of '<=' operator                               no-unsafe-negation
+  36:7  error    Unexpected negating the left operand of '>=' operator                               no-unsafe-negation
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/suggestions/no-array-constructor.js
+  5:12  error  The array literal notation [] is preferable  no-array-constructor
+  6:12  error  The array literal notation [] is preferable  no-array-constructor
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/suggestions/no-extra-semi.js
+  5:11  warning  Unnecessary semicolon  no-extra-semi
+  5:12  warning  Unnecessary semicolon  no-extra-semi
+  5:13  warning  Unnecessary semicolon  no-extra-semi
+  9:2   warning  Unnecessary semicolon  no-extra-semi
+
+✖ 87 problems (13 errors, 74 warnings)
+  2 errors and 74 warnings potentially fixable with the `--fix` option.
+

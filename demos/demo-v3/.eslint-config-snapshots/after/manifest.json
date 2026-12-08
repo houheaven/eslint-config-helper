@@ -1,0 +1,69 @@
+{
+  "targets": [
+    {
+      "file": "suggestions/no-array-constructor.js",
+      "name": "es5",
+      "project": "es5"
+    },
+    {
+      "file": "suggestions/no-var.js",
+      "name": "es6",
+      "project": "es6"
+    },
+    {
+      "file": "style-guide/no-duplicates.js",
+      "name": "import",
+      "project": "import"
+    },
+    {
+      "file": "demo/class-demo.ts",
+      "name": "typescript",
+      "project": "typescript"
+    },
+    {
+      "file": "essential/no-mutating-props.vue",
+      "name": "vue2",
+      "project": "vue2"
+    },
+    {
+      "file": "essential/no-deprecated-filter.vue",
+      "name": "vue3",
+      "project": "vue3"
+    },
+    {
+      "file": "test/html-es5.html",
+      "name": "html-es5",
+      "project": "html"
+    },
+    {
+      "file": "accessibility/no-abstract-roles.html",
+      "name": "html-es6",
+      "project": "html"
+    },
+    {
+      "file": "src/es6.js",
+      "name": "custom-es6",
+      "project": "custom"
+    },
+    {
+      "file": "src/typescript.vue",
+      "name": "custom-vue3-ts",
+      "project": "custom"
+    },
+    {
+      "file": "jsx/jsx-key.jsx",
+      "name": "react-jsx",
+      "project": "react-jsx"
+    },
+    {
+      "file": "suggestion/hook-use-state.tsx",
+      "name": "react-tsx",
+      "project": "react-tsx"
+    },
+    {
+      "file": "fixable/exhaustive-deps.tsx",
+      "name": "react-hooks-tsx",
+      "project": "react-hooks-tsx"
+    }
+  ]
+}

@@ -1,0 +1,3748 @@
+{
+  "language": "@/js",
+  "languageOptions": {
+    "ecmaVersion": 2026,
+    "globals": {
+      "AI": false,
+      "AICreateMonitor": false,
+      "AITextSession": false,
+      "AbortController": false,
+      "AbortSignal": false,
+      "AbsoluteOrientationSensor": false,
+      "AbstractRange": false,
+      "Accelerometer": false,
+      "AnalyserNode": false,
+      "Animation": false,
+      "AnimationEffect": false,
+      "AnimationEvent": false,
+      "AnimationPlaybackEvent": false,
+      "AnimationTimeline": false,
+      "Attr": false,
+      "Audio": false,
+      "AudioBuffer": false,
+      "AudioBufferSourceNode": false,
+      "AudioContext": false,
+      "AudioData": false,
+      "AudioDecoder": false,
+      "AudioDestinationNode": false,
+      "AudioEncoder": false,
+      "AudioListener": false,
+      "AudioNode": false,
+      "AudioParam": false,
+      "AudioParamMap": false,
+      "AudioPlaybackStats": false,
+      "AudioProcessingEvent": false,
+      "AudioScheduledSourceNode": false,
+      "AudioSession": false,
+      "AudioSinkInfo": false,
+      "AudioWorklet": false,
+      "AudioWorkletNode": false,
+      "AuthenticatorAssertionResponse": false,
+      "AuthenticatorAttestationResponse": false,
+      "AuthenticatorResponse": false,
+      "BackgroundFetchManager": false,
+      "BackgroundFetchRecord": false,
+      "BackgroundFetchRegistration": false,
+      "BarProp": false,
+      "BarcodeDetector": false,
+      "BaseAudioContext": false,
+      "BatteryManager": false,
+      "BeforeUnloadEvent": false,
+      "BiquadFilterNode": false,
+      "Blob": false,
+      "BlobEvent": false,
+      "Bluetooth": false,
+      "BluetoothCharacteristicProperties": false,
+      "BluetoothDevice": false,
+      "BluetoothRemoteGATTCharacteristic": false,
+      "BluetoothRemoteGATTDescriptor": false,
+      "BluetoothRemoteGATTServer": false,
+      "BluetoothRemoteGATTService": false,
+      "BluetoothUUID": false,
+      "BroadcastChannel": false,
+      "BrowserCaptureMediaStreamTrack": false,
+      "Buffer": false,
+      "ByteLengthQueuingStrategy": false,
+      "CDATASection": false,
+      "CSPViolationReportBody": false,
+      "CSS": false,
+      "CSSAnimation": false,
+      "CSSConditionRule": false,
+      "CSSContainerRule": false,
+      "CSSCounterStyleRule": false,
+      "CSSFontFaceDescriptors": false,
+      "CSSFontFaceRule": false,
+      "CSSFontFeatureValuesRule": false,
+      "CSSFontPaletteValuesRule": false,
+      "CSSFunctionDeclarations": false,
+      "CSSFunctionDescriptors": false,
+      "CSSFunctionRule": false,
+      "CSSGroupingRule": false,
+      "CSSImageValue": false,
+      "CSSImportRule": false,
+      "CSSKeyframeRule": false,
+      "CSSKeyframesRule": false,
+      "CSSKeywordValue": false,
+      "CSSLayerBlockRule": false,
+      "CSSLayerStatementRule": false,
+      "CSSMarginRule": false,
+      "CSSMathClamp": false,
+      "CSSMathInvert": false,
+      "CSSMathMax": false,
+      "CSSMathMin": false,
+      "CSSMathNegate": false,
+      "CSSMathProduct": false,
+      "CSSMathSum": false,
+      "CSSMathValue": false,
+      "CSSMatrixComponent": false,
+      "CSSMediaRule": false,
+      "CSSNamespaceRule": false,
+      "CSSNestedDeclarations": false,
+      "CSSNumericArray": false,
+      "CSSNumericValue": false,
+      "CSSPageDescriptors": false,
+      "CSSPageRule": false,
+      "CSSPerspective": false,
+      "CSSPositionTryDescriptors": false,
+      "CSSPositionTryRule": false,
+      "CSSPositionValue": false,
+      "CSSPropertyRule": false,
+      "CSSPseudoElement": false,
+      "CSSRotate": false,
+      "CSSRule": false,
+      "CSSRuleList": false,
+      "CSSScale": false,
+      "CSSScopeRule": false,
+      "CSSSkew": false,
+      "CSSSkewX": false,
+      "CSSSkewY": false,
+      "CSSStartingStyleRule": false,
+      "CSSStyleDeclaration": false,
+      "CSSStyleProperties": false,
+      "CSSStyleRule": false,
+      "CSSStyleSheet": false,
+      "CSSStyleValue": false,
+      "CSSSupportsRule": false,
+      "CSSTransformComponent": false,
+      "CSSTransformValue": false,
+      "CSSTransition": false,
+      "CSSTranslate": false,
+      "CSSUnitValue": false,
+      "CSSUnparsedValue": false,
+      "CSSVariableReferenceValue": false,
+      "CSSViewTransitionRule": false,
+      "Cache": false,
+      "CacheStorage": false,
+      "CanvasCaptureMediaStream": false,
+      "CanvasCaptureMediaStreamTrack": false,
+      "CanvasGradient": false,
+      "CanvasPaintEvent": false,
+      "CanvasPattern": false,
+      "CanvasRenderingContext2D": false,
+      "CaptureController": false,
+      "CaretPosition": false,
+      "ChannelMergerNode": false,
+      "ChannelSplitterNode": false,
+      "ChapterInformation": false,
+      "CharacterBoundsUpdateEvent": false,
+      "CharacterData": false,
+      "Clipboard": false,
+      "ClipboardChangeEvent": false,
+      "ClipboardEvent": false,
+      "ClipboardItem": false,
+      "CloseEvent": false,
+      "CloseWatcher": false,
+      "CommandEvent": false,
+      "Comment": false,
+      "CompositionEvent": false,
+      "CompressionStream": false,
+      "ConstantSourceNode": false,
+      "ContentVisibilityAutoStateChangeEvent": false,
+      "ConvolverNode": false,
+      "CookieChangeEvent": false,
+      "CookieDeprecationLabel": false,
+      "CookieStore": false,
+      "CookieStoreManager": false,
+      "CountQueuingStrategy": false,
+      "CrashReportContext": false,
+      "CreateMonitor": false,
+      "Credential": false,
+      "CredentialsContainer": false,
+      "CropTarget": false,
+      "Crypto": false,
+      "CryptoKey": false,
+      "CustomElementRegistry": false,
+      "CustomEvent": false,
+      "CustomStateSet": false,
+      "DOMError": false,
+      "DOMException": false,
+      "DOMImplementation": false,
+      "DOMMatrix": false,
+      "DOMMatrixReadOnly": false,
+      "DOMParser": false,
+      "DOMPoint": false,
+      "DOMPointReadOnly": false,
+      "DOMQuad": false,
+      "DOMRect": false,
+      "DOMRectList": false,
+      "DOMRectReadOnly": false,
+      "DOMStringList": false,
+      "DOMStringMap": false,
+      "DOMTokenList": false,
+      "DataTransfer": false,
+      "DataTransferItem": false,
+      "DataTransferItemList": false,
+      "DecompressionStream": false,
+      "DelayNode": false,
+      "DelegatedInkTrailPresenter": false,
+      "DeviceMotionEvent": false,
+      "DeviceMotionEventAcceleration": false,
+      "DeviceMotionEventRotationRate": false,
+      "DeviceOrientationEvent": false,
+      "DevicePosture": false,
+      "DigitalCredential": false,
+      "Document": false,
+      "DocumentFragment": false,
+      "DocumentPictureInPicture": false,
+      "DocumentPictureInPictureEvent": false,
+      "DocumentTimeline": false,
+      "DocumentType": false,
+      "DragEvent": false,
+      "DynamicsCompressorNode": false,
+      "EditContext": false,
+      "Element": false,
+      "ElementGeometryUpdateEvent": false,
+      "ElementImage": false,
+      "ElementInternals": false,
+      "EncodedAudioChunk": false,
+      "EncodedVideoChunk": false,
+      "ErrorEvent": false,
+      "Event": false,
+      "EventCounts": false,
+      "EventSource": false,
+      "EventTarget": false,
+      "External": false,
+      "EyeDropper": false,
+      "FeaturePolicy": false,
+      "FederatedCredential": false,
+      "Fence": false,
+      "FencedFrameConfig": false,
+      "FetchLaterResult": false,
+      "File": false,
+      "FileList": false,
+      "FileReader": false,
+      "FileSystem": false,
+      "FileSystemDirectoryEntry": false,
+      "FileSystemDirectoryHandle": false,
+      "FileSystemDirectoryReader": false,
+      "FileSystemEntry": false,
+      "FileSystemFileEntry": false,
+      "FileSystemFileHandle": false,
+      "FileSystemHandle": false,
+      "FileSystemObserver": false,
+      "FileSystemWritableFileStream": false,
+      "FocusEvent": false,
+      "FontData": false,
+      "FontFace": false,
+      "FontFaceSet": false,
+      "FontFaceSetLoadEvent": false,
+      "FormData": false,
+      "FormDataEvent": false,
+      "FragmentDirective": false,
+      "GPU": false,
+      "GPUAdapter": false,
+      "GPUAdapterInfo": false,
+      "GPUBindGroup": false,
+      "GPUBindGroupLayout": false,
+      "GPUBuffer": false,
+      "GPUBufferUsage": false,
+      "GPUCanvasContext": false,
+      "GPUColorWrite": false,
+      "GPUCommandBuffer": false,
+      "GPUCommandEncoder": false,
+      "GPUCompilationInfo": false,
+      "GPUCompilationMessage": false,
+      "GPUComputePassEncoder": false,
+      "GPUComputePipeline": false,
+      "GPUDevice": false,
+      "GPUDeviceLostInfo": false,
+      "GPUError": false,
+      "GPUExternalTexture": false,
+      "GPUInternalError": false,
+      "GPUMapMode": false,
+      "GPUOutOfMemoryError": false,
+      "GPUPipelineError": false,
+      "GPUPipelineLayout": false,
+      "GPUQuerySet": false,
+      "GPUQueue": false,
+      "GPURenderBundle": false,
+      "GPURenderBundleEncoder": false,
+      "GPURenderPassEncoder": false,
+      "GPURenderPipeline": false,
+      "GPUSampler": false,
+      "GPUShaderModule": false,
+      "GPUShaderStage": false,
+      "GPUSupportedFeatures": false,
+      "GPUSupportedLimits": false,
+      "GPUTexture": false,
+      "GPUTextureUsage": false,
+      "GPUTextureView": false,
+      "GPUUncapturedErrorEvent": false,
+      "GPUValidationError": false,
+      "GainNode": false,
+      "Gamepad": false,
+      "GamepadAxisMoveEvent": false,
+      "GamepadButton": false,
+      "GamepadButtonEvent": false,
+      "GamepadEvent": false,
+      "GamepadHapticActuator": false,
+      "GamepadPose": false,
+      "Geolocation": false,
+      "GeolocationCoordinates": false,
+      "GeolocationPosition": false,
+      "GeolocationPositionError": false,
+      "GravitySensor": false,
+      "Gyroscope": false,
+      "HID": false,
+      "HIDConnectionEvent": false,
+      "HIDDevice": false,
+      "HIDInputReportEvent": false,
+      "HTMLAllCollection": false,
+      "HTMLAnchorElement": false,
+      "HTMLAreaElement": false,
+      "HTMLAudioElement": false,
+      "HTMLBRElement": false,
+      "HTMLBaseElement": false,
+      "HTMLBodyElement": false,
+      "HTMLButtonElement": false,
+      "HTMLCameraElement": false,
+      "HTMLCanvasElement": false,
+      "HTMLCollection": false,
+      "HTMLDListElement": false,
+      "HTMLDataElement": false,
+      "HTMLDataListElement": false,
+      "HTMLDetailsElement": false,
+      "HTMLDialogElement": false,
+      "HTMLDirectoryElement": false,
+      "HTMLDivElement": false,
+      "HTMLDocument": false,
+      "HTMLElement": false,
+      "HTMLEmbedElement": false,
+      "HTMLFencedFrameElement": false,
+      "HTMLFieldSetElement": false,
+      "HTMLFontElement": false,
+      "HTMLFormControlsCollection": false,
+      "HTMLFormElement": false,
+      "HTMLFrameElement": false,
+      "HTMLFrameSetElement": false,
+      "HTMLGeolocationElement": false,
+      "HTMLHRElement": false,
+      "HTMLHeadElement": false,
+      "HTMLHeadingElement": false,
+      "HTMLHtmlElement": false,
+      "HTMLIFrameElement": false,
+      "HTMLImageElement": false,
+      "HTMLInputElement": false,
+      "HTMLInstallElement": false,
+      "HTMLLIElement": false,
+      "HTMLLabelElement": false,
+      "HTMLLegendElement": false,
+      "HTMLLinkElement": false,
+      "HTMLMapElement": false,
+      "HTMLMarqueeElement": false,
+      "HTMLMediaElement": false,
+      "HTMLMenuElement": false,
+      "HTMLMetaElement": false,
+      "HTMLMeterElement": false,
+      "HTMLMicrophoneElement": false,
+      "HTMLModElement": false,
+      "HTMLOListElement": false,
+      "HTMLObjectElement": false,
+      "HTMLOptGroupElement": false,
+      "HTMLOptionElement": false,
+      "HTMLOptionsCollection": false,
+      "HTMLOutputElement": false,
+      "HTMLParagraphElement": false,
+      "HTMLParamElement": false,
+      "HTMLPictureElement": false,
+      "HTMLPreElement": false,
+      "HTMLProgressElement": false,
+      "HTMLQuoteElement": false,
+      "HTMLScriptElement": false,
+      "HTMLSelectElement": false,
+      "HTMLSelectedContentElement": false,
+      "HTMLSlotElement": false,
+      "HTMLSourceElement": false,
+      "HTMLSpanElement": false,
+      "HTMLStyleElement": false,
+      "HTMLTableCaptionElement": false,
+      "HTMLTableCellElement": false,
+      "HTMLTableColElement": false,
+      "HTMLTableElement": false,
+      "HTMLTableRowElement": false,
+      "HTMLTableSectionElement": false,
+      "HTMLTemplateElement": false,
+      "HTMLTextAreaElement": false,
+      "HTMLTimeElement": false,
+      "HTMLTitleElement": false,
+      "HTMLTrackElement": false,
+      "HTMLUListElement": false,
+      "HTMLUnknownElement": false,
+      "HTMLUserMediaElement": false,
+      "HTMLVideoElement": false,
+      "HashChangeEvent": false,
+      "Headers": false,
+      "Highlight": false,
+      "HighlightRegistry": false,
+      "History": false,
+      "IDBCursor": false,
+      "IDBCursorWithValue": false,
+      "IDBDatabase": false,
+      "IDBFactory": false,
+      "IDBIndex": false,
+      "IDBKeyRange": false,
+      "IDBObjectStore": false,
+      "IDBOpenDBRequest": false,
+      "IDBRecord": false,
+      "IDBRequest": false,
+      "IDBTransaction": false,
+      "IDBVersionChangeEvent": false,
+      "IIRFilterNode": false,
+      "IdentityCredential": false,
+      "IdentityCredentialError": false,
+      "IdentityProvider": false,
+      "IdleDeadline": false,
+      "IdleDetector": false,
+      "Image": false,
+      "ImageBitmap": false,
+      "ImageBitmapRenderingContext": false,
+      "ImageCapture": false,
+      "ImageData": false,
+      "ImageDecoder": false,
+      "ImageTrack": false,
+      "ImageTrackList": false,
+      "Ink": false,
+      "InputDeviceCapabilities": false,
+      "InputDeviceInfo": false,
+      "InputEvent": false,
+      "InstallResultEvent": false,
+      "IntegrityViolationReportBody": false,
+      "InteractionContentfulPaint": false,
+      "InterestEvent": false,
+      "IntersectionObserver": false,
+      "IntersectionObserverEntry": false,
+      "Keyboard": false,
+      "KeyboardEvent": false,
+      "KeyboardLayoutMap": false,
+      "KeyframeEffect": false,
+      "LanguageDetector": false,
+      "LanguageModel": false,
+      "LargestContentfulPaint": false,
+      "LaunchParams": false,
+      "LaunchQueue": false,
+      "LayoutShift": false,
+      "LayoutShiftAttribution": false,
+      "LinearAccelerationSensor": false,
+      "Location": false,
+      "Lock": false,
+      "LockManager": false,
+      "MIDIAccess": false,
+      "MIDIConnectionEvent": false,
+      "MIDIInput": false,
+      "MIDIInputMap": false,
+      "MIDIMessageEvent": false,
+      "MIDIOutput": false,
+      "MIDIOutputMap": false,
+      "MIDIPort": false,
+      "MathMLAnchorElement": false,
+      "MathMLElement": false,
+      "MediaCapabilities": false,
+      "MediaCapabilitiesInfo": false,
+      "MediaDeviceInfo": false,
+      "MediaDevices": false,
+      "MediaElementAudioSourceNode": false,
+      "MediaEncryptedEvent": false,
+      "MediaError": false,
+      "MediaKeyError": false,
+      "MediaKeyMessageEvent": false,
+      "MediaKeySession": false,
+      "MediaKeyStatusMap": false,
+      "MediaKeySystemAccess": false,
+      "MediaKeys": false,
+      "MediaList": false,
+      "MediaMetadata": false,
+      "MediaQueryList": false,
+      "MediaQueryListEvent": false,
+      "MediaRecorder": false,
+      "MediaRecorderErrorEvent": false,
+      "MediaSession": false,
+      "MediaSource": false,
+      "MediaSourceHandle": false,
+      "MediaStream": false,
+      "MediaStreamAudioDestinationNode": false,
+      "MediaStreamAudioSourceNode": false,
+      "MediaStreamEvent": false,
+      "MediaStreamTrack": false,
+      "MediaStreamTrackAudioSourceNode": false,
+      "MediaStreamTrackAudioStats": false,
+      "MediaStreamTrackEvent": false,
+      "MediaStreamTrackGenerator": false,
+      "MediaStreamTrackProcessor": false,
+      "MediaStreamTrackVideoStats": false,
+      "MessageChannel": false,
+      "MessageEvent": false,
+      "MessagePort": false,
+      "MimeType": false,
+      "MimeTypeArray": false,
+      "ModelContext": false,
+      "ModelGenericSession": false,
+      "ModelManager": false,
+      "MouseEvent": false,
+      "MutationEvent": false,
+      "MutationObserver": false,
+      "MutationRecord": false,
+      "NamedNodeMap": false,
+      "NavigateEvent": false,
+      "Navigation": false,
+      "NavigationActivation": false,
+      "NavigationCurrentEntryChangeEvent": false,
+      "NavigationDestination": false,
+      "NavigationHistoryEntry": false,
+      "NavigationPrecommitController": false,
+      "NavigationPreloadManager": false,
+      "NavigationTransition": false,
+      "Navigator": false,
+      "NavigatorLogin": false,
+      "NavigatorManagedData": false,
+      "NavigatorUAData": false,
+      "NetworkInformation": false,
+      "Node": false,
+      "NodeFilter": false,
+      "NodeIterator": false,
+      "NodeList": false,
+      "NodeRange": false,
+      "NotRestoredReasonDetails": false,
+      "NotRestoredReasons": false,
+      "Notification": false,
+      "NotifyPaintEvent": false,
+      "OTPCredential": false,
+      "Observable": false,
+      "OfflineAudioCompletionEvent": false,
+      "OfflineAudioContext": false,
+      "OffscreenCanvas": false,
+      "OffscreenCanvasRenderingContext2D": false,
+      "OpaqueRange": false,
+      "Option": false,
+      "OrientationSensor": false,
+      "Origin": false,
+      "OscillatorNode": false,
+      "OverconstrainedError": false,
+      "PERSISTENT": false,
+      "PageRevealEvent": false,
+      "PageSwapEvent": false,
+      "PageTransitionEvent": false,
+      "PannerNode": false,
+      "PasswordCredential": false,
+      "Path2D": false,
+      "PaymentAddress": false,
+      "PaymentManager": false,
+      "PaymentMethodChangeEvent": false,
+      "PaymentRequest": false,
+      "PaymentRequestUpdateEvent": false,
+      "PaymentResponse": false,
+      "Performance": false,
+      "PerformanceElementTiming": false,
+      "PerformanceEntry": false,
+      "PerformanceEventTiming": false,
+      "PerformanceLongAnimationFrameTiming": false,
+      "PerformanceLongTaskTiming": false,
+      "PerformanceMark": false,
+      "PerformanceMarkConditional": false,
+      "PerformanceMeasure": false,
+      "PerformanceNavigation": false,
+      "PerformanceNavigationTiming": false,
+      "PerformanceObserver": false,
+      "PerformanceObserverEntryList": false,
+      "PerformancePaintTiming": false,
+      "PerformanceResourceTiming": false,
+      "PerformanceScriptTiming": false,
+      "PerformanceServerTiming": false,
+      "PerformanceSoftNavigation": false,
+      "PerformanceTiming": false,
+      "PerformanceTimingConfidence": false,
+      "PeriodicSyncManager": false,
+      "PeriodicWave": false,
+      "PermissionStatus": false,
+      "Permissions": false,
+      "PermissionsPolicy": false,
+      "PictureInPictureEvent": false,
+      "PictureInPictureWindow": false,
+      "Plugin": false,
+      "PluginArray": false,
+      "PointerEvent": false,
+      "PopStateEvent": false,
+      "Presentation": false,
+      "PresentationAvailability": false,
+      "PresentationConnection": false,
+      "PresentationConnectionAvailableEvent": false,
+      "PresentationConnectionCloseEvent": false,
+      "PresentationConnectionList": false,
+      "PresentationReceiver": false,
+      "PresentationRequest": false,
+      "PressureObserver": false,
+      "PressureRecord": false,
+      "ProcessingInstruction": false,
+      "Profiler": false,
+      "ProgressEvent": false,
+      "PromiseRejectionEvent": false,
+      "ProtectedAudience": false,
+      "PublicKeyCredential": false,
+      "PushManager": false,
+      "PushSubscription": false,
+      "PushSubscriptionOptions": false,
+      "QuotaExceededError": false,
+      "RTCCertificate": false,
+      "RTCDTMFSender": false,
+      "RTCDTMFToneChangeEvent": false,
+      "RTCDataChannel": false,
+      "RTCDataChannelEvent": false,
+      "RTCDtlsTransport": false,
+      "RTCEncodedAudioFrame": false,
+      "RTCEncodedVideoFrame": false,
+      "RTCError": false,
+      "RTCErrorEvent": false,
+      "RTCIceCandidate": false,
+      "RTCIceCandidatePair": false,
+      "RTCIceTransport": false,
+      "RTCPeerConnection": false,
+      "RTCPeerConnectionIceErrorEvent": false,
+      "RTCPeerConnectionIceEvent": false,
+      "RTCRtpReceiver": false,
+      "RTCRtpScriptTransform": false,
+      "RTCRtpSender": false,
+      "RTCRtpTransceiver": false,
+      "RTCSctpTransport": false,
+      "RTCSessionDescription": false,
+      "RTCStatsReport": false,
+      "RTCTrackEvent": false,
+      "RadioNodeList": false,
+      "Range": false,
+      "ReadableByteStreamController": false,
+      "ReadableStream": false,
+      "ReadableStreamBYOBReader": false,
+      "ReadableStreamBYOBRequest": false,
+      "ReadableStreamDefaultController": false,
+      "ReadableStreamDefaultReader": false,
+      "RelativeOrientationSensor": false,
+      "RemotePlayback": false,
+      "ReportBody": false,
+      "ReportingObserver": false,
+      "Request": false,
+      "ResizeObserver": false,
+      "ResizeObserverEntry": false,
+      "ResizeObserverSize": false,
+      "Response": false,
+      "RestrictionTarget": false,
+      "SVGAElement": false,
+      "SVGAngle": false,
+      "SVGAnimateElement": false,
+      "SVGAnimateMotionElement": false,
+      "SVGAnimateTransformElement": false,
+      "SVGAnimatedAngle": false,
+      "SVGAnimatedBoolean": false,
+      "SVGAnimatedEnumeration": false,
+      "SVGAnimatedInteger": false,
+      "SVGAnimatedLength": false,
+      "SVGAnimatedLengthList": false,
+      "SVGAnimatedNumber": false,
+      "SVGAnimatedNumberList": false,
+      "SVGAnimatedPreserveAspectRatio": false,
+      "SVGAnimatedRect": false,
+      "SVGAnimatedString": false,
+      "SVGAnimatedTransformList": false,
+      "SVGAnimationElement": false,
+      "SVGCircleElement": false,
+      "SVGClipPathElement": false,
+      "SVGComponentTransferFunctionElement": false,
+      "SVGDefsElement": false,
+      "SVGDescElement": false,
+      "SVGElement": false,
+      "SVGEllipseElement": false,
+      "SVGFEBlendElement": false,
+      "SVGFEColorMatrixElement": false,
+      "SVGFEComponentTransferElement": false,
+      "SVGFECompositeElement": false,
+      "SVGFEConvolveMatrixElement": false,
+      "SVGFEDiffuseLightingElement": false,
+      "SVGFEDisplacementMapElement": false,
+      "SVGFEDistantLightElement": false,
+      "SVGFEDropShadowElement": false,
+      "SVGFEFloodElement": false,
+      "SVGFEFuncAElement": false,
+      "SVGFEFuncBElement": false,
+      "SVGFEFuncGElement": false,
+      "SVGFEFuncRElement": false,
+      "SVGFEGaussianBlurElement": false,
+      "SVGFEImageElement": false,
+      "SVGFEMergeElement": false,
+      "SVGFEMergeNodeElement": false,
+      "SVGFEMorphologyElement": false,
+      "SVGFEOffsetElement": false,
+      "SVGFEPointLightElement": false,
+      "SVGFESpecularLightingElement": false,
+      "SVGFESpotLightElement": false,
+      "SVGFETileElement": false,
+      "SVGFETurbulenceElement": false,
+      "SVGFilterElement": false,
+      "SVGForeignObjectElement": false,
+      "SVGGElement": false,
+      "SVGGeometryElement": false,
+      "SVGGradientElement": false,
+      "SVGGraphicsElement": false,
+      "SVGImageElement": false,
+      "SVGLength": false,
+      "SVGLengthList": false,
+      "SVGLineElement": false,
+      "SVGLinearGradientElement": false,
+      "SVGMPathElement": false,
+      "SVGMarkerElement": false,
+      "SVGMaskElement": false,
+      "SVGMatrix": false,
+      "SVGMetadataElement": false,
+      "SVGNumber": false,
+      "SVGNumberList": false,
+      "SVGPathElement": false,
+      "SVGPatternElement": false,
+      "SVGPoint": false,
+      "SVGPointList": false,
+      "SVGPolygonElement": false,
+      "SVGPolylineElement": false,
+      "SVGPreserveAspectRatio": false,
+      "SVGRadialGradientElement": false,
+      "SVGRect": false,
+      "SVGRectElement": false,
+      "SVGSVGElement": false,
+      "SVGScriptElement": false,
+      "SVGSetElement": false,
+      "SVGStopElement": false,
+      "SVGStringList": false,
+      "SVGStyleElement": false,
+      "SVGSwitchElement": false,
+      "SVGSymbolElement": false,
+      "SVGTSpanElement": false,
+      "SVGTextContentElement": false,
+      "SVGTextElement": false,
+      "SVGTextPathElement": false,
+      "SVGTextPositioningElement": false,
+      "SVGTitleElement": false,
+      "SVGTransform": false,
+      "SVGTransformList": false,
+      "SVGUnitTypes": false,
+      "SVGUseElement": false,
+      "SVGViewElement": false,
+      "Sanitizer": false,
+      "Scheduler": false,
+      "Scheduling": false,
+      "Screen": false,
+      "ScreenDetailed": false,
+      "ScreenDetails": false,
+      "ScreenOrientation": false,
+      "ScriptProcessorNode": false,
+      "ScrollTimeline": false,
+      "SecurityPolicyViolationEvent": false,
+      "Selection": false,
+      "Sensor": false,
+      "SensorErrorEvent": false,
+      "Serial": false,
+      "SerialPort": false,
+      "ServiceWorker": false,
+      "ServiceWorkerContainer": false,
+      "ServiceWorkerRegistration": false,
+      "ShadowRoot": false,
+      "SharedStorage": false,
+      "SharedStorageAppendMethod": false,
+      "SharedStorageClearMethod": false,
+      "SharedStorageDeleteMethod": false,
+      "SharedStorageModifierMethod": false,
+      "SharedStorageSetMethod": false,
+      "SharedStorageWorklet": false,
+      "SharedWorker": false,
+      "SnapEvent": false,
+      "SourceBuffer": false,
+      "SourceBufferList": false,
+      "SpeechGrammar": false,
+      "SpeechGrammarList": false,
+      "SpeechRecognition": false,
+      "SpeechRecognitionAlternative": false,
+      "SpeechRecognitionErrorEvent": false,
+      "SpeechRecognitionEvent": false,
+      "SpeechRecognitionPhrase": false,
+      "SpeechRecognitionResult": false,
+      "SpeechRecognitionResultList": false,
+      "SpeechSynthesis": false,
+      "SpeechSynthesisErrorEvent": false,
+      "SpeechSynthesisEvent": false,
+      "SpeechSynthesisUtterance": false,
+      "SpeechSynthesisVoice": false,
+      "StaticRange": false,
+      "StereoPannerNode": false,
+      "Storage": false,
+      "StorageBucket": false,
+      "StorageBucketManager": false,
+      "StorageEvent": false,
+      "StorageManager": false,
+      "StylePropertyMap": false,
+      "StylePropertyMapReadOnly": false,
+      "StyleSheet": false,
+      "StyleSheetList": false,
+      "SubmitEvent": false,
+      "Subscriber": false,
+      "SubtleCrypto": false,
+      "Summarizer": false,
+      "SyncManager": false,
+      "TEMPORARY": false,
+      "TaskAttributionTiming": false,
+      "TaskController": false,
+      "TaskPriorityChangeEvent": false,
+      "TaskSignal": false,
+      "Temporal": false,
+      "Text": false,
+      "TextDecoder": false,
+      "TextDecoderStream": false,
+      "TextEncoder": false,
+      "TextEncoderStream": false,
+      "TextEvent": false,
+      "TextFormat": false,
+      "TextFormatUpdateEvent": false,
+      "TextMetrics": false,
+      "TextTrack": false,
+      "TextTrackCue": false,
+      "TextTrackCueList": false,
+      "TextTrackList": false,
+      "TextUpdateEvent": false,
+      "TimeEvent": false,
+      "TimeRanges": false,
+      "TimelineTrigger": false,
+      "TimelineTriggerRange": false,
+      "TimelineTriggerRangeList": false,
+      "ToggleEvent": false,
+      "Touch": false,
+      "TouchEvent": false,
+      "TouchList": false,
+      "TrackEvent": false,
+      "TransformStream": false,
+      "TransformStreamDefaultController": false,
+      "TransitionEvent": false,
+      "Translator": false,
+      "TreeWalker": false,
+      "TrustedHTML": false,
+      "TrustedHTMLParserOptions": false,
+      "TrustedParserOptions": false,
+      "TrustedScript": false,
+      "TrustedScriptURL": false,
+      "TrustedTypePolicy": false,
+      "TrustedTypePolicyFactory": false,
+      "UIEvent": false,
+      "URL": false,
+      "URLPattern": false,
+      "URLSearchParams": false,
+      "USB": false,
+      "USBAlternateInterface": false,
+      "USBConfiguration": false,
+      "USBConnectionEvent": false,
+      "USBDevice": false,
+      "USBEndpoint": false,
+      "USBInTransferResult": false,
+      "USBInterface": false,
+      "USBIsochronousInTransferPacket": false,
+      "USBIsochronousInTransferResult": false,
+      "USBIsochronousOutTransferPacket": false,
+      "USBIsochronousOutTransferResult": false,
+      "USBOutTransferResult": false,
+      "UserActivation": false,
+      "VTTCue": false,
+      "VTTRegion": false,
+      "ValidityState": false,
+      "VideoColorSpace": false,
+      "VideoDecoder": false,
+      "VideoEncoder": false,
+      "VideoFrame": false,
+      "VideoPlaybackQuality": false,
+      "ViewTimeline": false,
+      "ViewTransition": false,
+      "ViewTransitionTypeSet": false,
+      "Viewport": false,
+      "VirtualKeyboard": false,
+      "VirtualKeyboardGeometryChangeEvent": false,
+      "VisibilityStateEntry": false,
+      "VisualViewport": false,
+      "WGSLLanguageFeatures": false,
+      "WakeLock": false,
+      "WakeLockSentinel": false,
+      "WaveShaperNode": false,
+      "WebAssembly": false,
+      "WebGL2RenderingContext": false,
+      "WebGLActiveInfo": false,
+      "WebGLBuffer": false,
+      "WebGLContextEvent": false,
+      "WebGLFramebuffer": false,
+      "WebGLObject": false,
+      "WebGLProgram": false,
+      "WebGLQuery": false,
+      "WebGLRenderbuffer": false,
+      "WebGLRenderingContext": false,
+      "WebGLSampler": false,
+      "WebGLShader": false,
+      "WebGLShaderPrecisionFormat": false,
+      "WebGLSync": false,
+      "WebGLTexture": false,
+      "WebGLTransformFeedback": false,
+      "WebGLUniformLocation": false,
+      "WebGLVertexArrayObject": false,
+      "WebMCPEvent": false,
+      "WebSocket": false,
+      "WebSocketError": false,
+      "WebSocketStream": false,
+      "WebTransport": false,
+      "WebTransportBidirectionalStream": false,
+      "WebTransportDatagramDuplexStream": false,
+      "WebTransportDatagramsWritable": false,
+      "WebTransportError": false,
+      "WebTransportReceiveStream": false,
+      "WebTransportSendGroup": false,
+      "WebTransportSendStream": false,
+      "WheelEvent": false,
+      "Window": false,
+      "WindowControlsOverlay": false,
+      "WindowControlsOverlayGeometryChangeEvent": false,
+      "Worker": false,
+      "Worklet": false,
+      "WritableStream": false,
+      "WritableStreamDefaultController": false,
+      "WritableStreamDefaultWriter": false,
+      "XMLDocument": false,
+      "XMLHttpRequest": false,
+      "XMLHttpRequestEventTarget": false,
+      "XMLHttpRequestUpload": false,
+      "XMLSerializer": false,
+      "XPathEvaluator": false,
+      "XPathExpression": false,
+      "XPathResult": false,
+      "XRAnchor": false,
+      "XRAnchorSet": false,
+      "XRBoundedReferenceSpace": false,
+      "XRCPUDepthInformation": false,
+      "XRCamera": false,
+      "XRCompositionLayer": false,
+      "XRCubeLayer": false,
+      "XRCylinderLayer": false,
+      "XRDOMOverlayState": false,
+      "XRDepthInformation": false,
+      "XREquirectLayer": false,
+      "XRFrame": false,
+      "XRHand": false,
+      "XRHitTestResult": false,
+      "XRHitTestSource": false,
+      "XRInputSource": false,
+      "XRInputSourceArray": false,
+      "XRInputSourceEvent": false,
+      "XRInputSourcesChangeEvent": false,
+      "XRJointPose": false,
+      "XRJointSpace": false,
+      "XRLayer": false,
+      "XRLayerEvent": false,
+      "XRLightEstimate": false,
+      "XRLightProbe": false,
+      "XRPlane": false,
+      "XRPlaneSet": false,
+      "XRPose": false,
+      "XRProjectionLayer": false,
+      "XRQuadLayer": false,
+      "XRRay": false,
+      "XRReferenceSpace": false,
+      "XRReferenceSpaceEvent": false,
+      "XRRenderState": false,
+      "XRRigidTransform": false,
+      "XRSession": false,
+      "XRSessionEvent": false,
+      "XRSpace": false,
+      "XRSubImage": false,
+      "XRSystem": false,
+      "XRTransientInputHitTestResult": false,
+      "XRTransientInputHitTestSource": false,
+      "XRView": false,
+      "XRViewerPose": false,
+      "XRViewport": false,
+      "XRVisibilityMaskChangeEvent": false,
+      "XRWebGLBinding": false,
+      "XRWebGLDepthInformation": false,
+      "XRWebGLLayer": false,
+      "XRWebGLSubImage": false,
+      "XSLTProcessor": false,
+      "__dirname": false,
+      "__filename": false,
+      "addEventListener": false,
+      "ai": false,
+      "alert": false,
+      "atob": false,
+      "blur": false,
+      "btoa": false,
+      "caches": false,
+      "cancelAnimationFrame": false,
+      "cancelIdleCallback": false,
+      "clearImmediate": false,
+      "clearInterval": false,
+      "clearTimeout": false,
+      "clientInformation": false,
+      "close": false,
+      "closed": false,
+      "confirm": false,
+      "console": false,
+      "cookieStore": false,
+      "crashReport": false,
+      "createImageBitmap": false,
+      "credentialless": false,
+      "crossOriginIsolated": false,
+      "crypto": false,
+      "customElements": false,
+      "devicePixelRatio": false,
+      "dispatchEvent": false,
+      "document": false,
+      "documentPictureInPicture": false,
+      "event": false,
+      "exports": true,
+      "external": false,
+      "fence": false,
+      "fetch": false,
+      "fetchLater": false,
+      "find": false,
+      "focus": false,
+      "frameElement": false,
+      "frames": false,
+      "getComputedStyle": false,
+      "getScreenDetails": false,
+      "getSelection": false,
+      "global": false,
+      "history": false,
+      "indexedDB": false,
+      "innerHeight": false,
+      "innerWidth": false,
+      "isSecureContext": false,
+      "launchQueue": false,
+      "length": false,
+      "localStorage": false,
+      "location": true,
+      "locationbar": false,
+      "matchMedia": false,
+      "menubar": false,
+      "model": false,
+      "module": false,
+      "moveBy": false,
+      "moveTo": false,
+      "name": false,
+      "navigation": false,
+      "navigator": false,
+      "offscreenBuffering": false,
+      "onabort": true,
+      "onafterprint": true,
+      "onanimationcancel": true,
+      "onanimationend": true,
+      "onanimationiteration": true,
+      "onanimationstart": true,
+      "onappinstalled": true,
+      "onauxclick": true,
+      "onbeforeinput": true,
+      "onbeforeinstallprompt": true,
+      "onbeforematch": true,
+      "onbeforeprint": true,
+      "onbeforetoggle": true,
+      "onbeforeunload": true,
+      "onbeforexrselect": true,
+      "onblur": true,
+      "oncancel": true,
+      "oncanplay": true,
+      "oncanplaythrough": true,
+      "onchange": true,
+      "onclick": true,
+      "onclose": true,
+      "oncommand": true,
+      "oncontentvisibilityautostatechange": true,
+      "oncontextlost": true,
+      "oncontextmenu": true,
+      "oncontextrestored": true,
+      "oncopy": true,
+      "oncuechange": true,
+      "oncut": true,
+      "ondblclick": true,
+      "ondevicemotion": true,
+      "ondeviceorientation": true,
+      "ondeviceorientationabsolute": true,
+      "ondrag": true,
+      "ondragend": true,
+      "ondragenter": true,
+      "ondragleave": true,
+      "ondragover": true,
+      "ondragstart": true,
+      "ondrop": true,
+      "ondurationchange": true,
+      "onemptied": true,
+      "onended": true,
+      "onerror": true,
+      "onfocus": true,
+      "onformdata": true,
+      "ongamepadconnected": true,
+      "ongamepaddisconnected": true,
+      "ongotpointercapture": true,
+      "onhashchange": true,
+      "oninput": true,
+      "oninstallresult": true,
+      "oninvalid": true,
+      "onkeydown": true,
+      "onkeypress": true,
+      "onkeyup": true,
+      "onlanguagechange": true,
+      "onload": true,
+      "onloadeddata": true,
+      "onloadedmetadata": true,
+      "onloadstart": true,
+      "onlostpointercapture": true,
+      "onmessage": true,
+      "onmessageerror": true,
+      "onmousedown": true,
+      "onmouseenter": true,
+      "onmouseleave": true,
+      "onmousemove": true,
+      "onmouseout": true,
+      "onmouseover": true,
+      "onmouseup": true,
+      "onmousewheel": true,
+      "onoffline": true,
+      "ononline": true,
+      "onpagehide": true,
+      "onpagereveal": true,
+      "onpageshow": true,
+      "onpageswap": true,
+      "onpaste": true,
+      "onpause": true,
+      "onplay": true,
+      "onplaying": true,
+      "onpointercancel": true,
+      "onpointerdown": true,
+      "onpointerenter": true,
+      "onpointerleave": true,
+      "onpointermove": true,
+      "onpointerout": true,
+      "onpointerover": true,
+      "onpointerrawupdate": true,
+      "onpointerup": true,
+      "onpopstate": true,
+      "onprogress": true,
+      "onratechange": true,
+      "onrejectionhandled": true,
+      "onreset": true,
+      "onresize": true,
+      "onscroll": true,
+      "onscrollend": true,
+      "onscrollsnapchange": true,
+      "onscrollsnapchanging": true,
+      "onsearch": true,
+      "onsecuritypolicyviolation": true,
+      "onseeked": true,
+      "onseeking": true,
+      "onselect": true,
+      "onselectionchange": true,
+      "onselectstart": true,
+      "onslotchange": true,
+      "onstalled": true,
+      "onstorage": true,
+      "onsubmit": true,
+      "onsuspend": true,
+      "ontimeupdate": true,
+      "ontoggle": true,
+      "ontransitioncancel": true,
+      "ontransitionend": true,
+      "ontransitionrun": true,
+      "ontransitionstart": true,
+      "onunhandledrejection": true,
+      "onunload": true,
+      "onvolumechange": true,
+      "onwaiting": true,
+      "onwheel": true,
+      "open": false,
+      "opener": false,
+      "origin": false,
+      "originAgentCluster": false,
+      "outerHeight": false,
+      "outerWidth": false,
+      "pageXOffset": false,
+      "pageYOffset": false,
+      "parent": false,
+      "performance": false,
+      "personalbar": false,
+      "postMessage": false,
+      "print": false,
+      "process": false,
+      "prompt": false,
+      "pushManager": false,
+      "queryLocalFonts": false,
+      "queueMicrotask": false,
+      "removeEventListener": false,
+      "reportError": false,
+      "requestAnimationFrame": false,
+      "requestIdleCallback": false,
+      "requestResize": false,
+      "require": false,
+      "resizeBy": false,
+      "resizeTo": false,
+      "scheduler": false,
+      "screen": false,
+      "screenLeft": false,
+      "screenTop": false,
+      "screenX": false,
+      "screenY": false,
+      "scroll": false,
+      "scrollBy": false,
+      "scrollTo": false,
+      "scrollX": false,
+      "scrollY": false,
+      "scrollbars": false,
+      "self": false,
+      "sessionStorage": false,
+      "setImmediate": false,
+      "setInterval": false,
+      "setTimeout": false,
+      "sharedStorage": false,
+      "showDirectoryPicker": false,
+      "showOpenFilePicker": false,
+      "showSaveFilePicker": false,
+      "speechSynthesis": false,
+      "status": false,
+      "statusbar": false,
+      "stop": false,
+      "structuredClone": false,
+      "styleMedia": false,
+      "toolbar": false,
+      "top": false,
+      "trustedTypes": false,
+      "viewport": false,
+      "visualViewport": false,
+      "when": false,
+      "window": false
+    },
+    "parser": "espree@10.4.0",
+    "parserOptions": {
+      "ecmaFeatures": {
+        "jsx": true
+      },
+      "ecmaVersion": "latest",
+      "sourceType": "module"
+    },
+    "sourceType": "module"
+  },
+  "linterOptions": {
+    "reportUnusedDisableDirectives": 1
+  },
+  "plugins": [
+    "@",
+    "@stylistic:@stylistic/eslint-plugin@5.10.0",
+    "import",
+    "react",
+    "react-hooks:eslint-plugin-react-hooks@7.0.0"
+  ],
+  "rules": {
+    "@stylistic/no-extra-parens": [
+      1,
+      "all",
+      {
+        "allowParensAfterCommentPattern": "",
+        "conditionalAssign": false,
+        "enforceForFunctionPrototypeMethods": false,
+        "enforceForSequenceExpressions": false,
+        "ignoreJSX": "all",
+        "nestedBinaryExpressions": false,
+        "nestedConditionalExpressions": false,
+        "returnAssign": false,
+        "ternaryOperandBinaryExpressions": false
+      }
+    ],
+    "@stylistic/no-multiple-empty-lines": [
+      1,
+      {
+        "max": 2,
+        "maxBOF": 1,
+        "maxEOF": 1
+      }
+    ],
+    "@stylistic/no-trailing-spaces": [
+      1,
+      {
+        "ignoreComments": false,
+        "skipBlankLines": true
+      }
+    ],
+    "accessor-pairs": [
+      2,
+      {
+        "enforceForClassMembers": true,
+        "enforceForTSTypes": false,
+        "getWithoutSet": true,
+        "setWithoutGet": true
+      }
+    ],
+    "array-bracket-newline": [
+      1,
+      "consistent"
+    ],
+    "array-bracket-spacing": [
+      1,
+      "never",
+      {
+        "arraysInArrays": false,
+        "objectsInArrays": false,
+        "singleValue": false
+      }
+    ],
+    "array-callback-return": [
+      2,
+      {
+        "allowImplicit": false,
+        "allowVoid": false,
+        "checkForEach": true
+      }
+    ],
+    "array-element-newline": [
+      1,
+      "consistent"
+    ],
+    "arrow-body-style": [
+      1,
+      "as-needed",
+      {
+        "requireReturnForObjectLiteral": false
+      }
+    ],
+    "arrow-parens": [
+      1,
+      "as-needed"
+    ],
+    "arrow-spacing": [
+      1,
+      {
+        "after": true,
+        "before": true
+      }
+    ],
+    "block-scoped-var": [
+      2
+    ],
+    "block-spacing": [
+      1,
+      "always"
+    ],
+    "brace-style": [
+      1,
+      "stroustrup",
+      {
+        "allowSingleLine": true
+      }
+    ],
+    "camelcase": [
+      2,
+      {
+        "allow": [],
+        "ignoreDestructuring": false,
+        "ignoreGlobals": false,
+        "ignoreImports": false,
+        "properties": "always"
+      }
+    ],
+    "capitalized-comments": [
+      0,
+      "never",
+      {
+        "block": {
+          "ignoreConsecutiveComments": true,
+          "ignoreInlineComments": true,
+          "ignorePattern": ".*"
+        },
+        "line": {
+          "ignoreConsecutiveComments": true,
+          "ignoreInlineComments": true,
+          "ignorePattern": ".*"
+        }
+      }
+    ],
+    "class-methods-use-this": [
+      0,
+      {
+        "enforceForClassFields": false,
+        "exceptMethods": [],
+        "ignoreOverrideMethods": false
+      }
+    ],
+    "comma-dangle": [
+      1,
+      {
+        "arrays": "always-multiline",
+        "exports": "always-multiline",
+        "functions": "never",
+        "imports": "always-multiline",
+        "objects": "always-multiline"
+      }
+    ],
+    "comma-spacing": [
+      1,
+      {
+        "after": true,
+        "before": false
+      }
+    ],
+    "comma-style": [
+      1,
+      "last",
+      {
+        "exceptions": {
+          "ArrayExpression": false,
+          "ArrayPattern": false,
+          "ArrowFunctionExpression": false,
+          "CallExpression": false,
+          "FunctionDeclaration": false,
+          "FunctionExpression": false,
+          "ImportDeclaration": false,
+          "NewExpression": false,
+          "ObjectExpression": false,
+          "ObjectPattern": false,
+          "VariableDeclaration": false
+        }
+      }
+    ],
+    "complexity": [
+      2,
+      {
+        "max": 100
+      }
+    ],
+    "computed-property-spacing": [
+      1,
+      "never"
+    ],
+    "consistent-return": [
+      2,
+      {
+        "treatUndefinedAsUnspecified": true
+      }
+    ],
+    "consistent-this": [
+      2,
+      "that"
+    ],
+    "constructor-super": [
+      0
+    ],
+    "curly": [
+      0,
+      "multi-or-nest"
+    ],
+    "default-case": [
+      0,
+      {
+        "commentPattern": "^no default$"
+      }
+    ],
+    "default-case-last": [
+      0
+    ],
+    "default-param-last": [
+      2
+    ],
+    "dot-location": [
+      1,
+      "property"
+    ],
+    "dot-notation": [
+      1,
+      {
+        "allowKeywords": true,
+        "allowPattern": ""
+      }
+    ],
+    "eol-last": [
+      1,
+      "always"
+    ],
+    "eqeqeq": [
+      1,
+      "always",
+      {
+        "null": "ignore"
+      }
+    ],
+    "for-direction": [
+      2
+    ],
+    "func-call-spacing": [
+      1,
+      "never"
+    ],
+    "func-name-matching": [
+      0,
+      "always",
+      {
+        "considerPropertyDescriptor": true,
+        "includeCommonJSModuleExports": false
+      }
+    ],
+    "func-names": [
+      0,
+      "always",
+      {}
+    ],
+    "func-style": [
+      0,
+      "declaration",
+      {
+        "allowArrowFunctions": false,
+        "allowTypeAnnotation": false,
+        "overrides": {}
+      }
+    ],
+    "function-call-argument-newline": [
+      1,
+      "consistent"
+    ],
+    "function-paren-newline": [
+      1,
+      "consistent"
+    ],
+    "generator-star-spacing": [
+      1,
+      {
+        "after": true,
+        "before": false
+      }
+    ],
+    "getter-return": [
+      2,
+      {
+        "allowImplicit": false
+      }
+    ],
+    "grouped-accessor-pairs": [
+      2,
+      "anyOrder",
+      {
+        "enforceForTSTypes": false
+      }
+    ],
+    "guard-for-in": [
+      2
+    ],
+    "id-denylist": [
+      0
+    ],
+    "id-length": [
+      0,
+      {
+        "exceptionPatterns": [],
+        "exceptions": [],
+        "min": 2,
+        "properties": "always"
+      }
+    ],
+    "id-match": [
+      0,
+      "^.+$",
+      {
+        "classFields": false,
+        "ignoreDestructuring": false,
+        "onlyDeclarations": false,
+        "properties": false
+      }
+    ],
+    "implicit-arrow-linebreak": [
+      1,
+      "beside"
+    ],
+    "import/consistent-type-specifier-style": [
+      1,
+      "prefer-top-level"
+    ],
+    "import/default": [
+      2
+    ],
+    "import/dynamic-import-chunkname": [
+      2,
+      {
+        "allowEmpty": true,
+        "importFunctions": [],
+        "webpackChunknameFormat": "[0-9a-zA-Z-_/.]+"
+      }
+    ],
+    "import/enforce-node-protocol-usage": [
+      1,
+      "never"
+    ],
+    "import/export": [
+      2
+    ],
+    "import/exports-last": [
+      2
+    ],
+    "import/extensions": [
+      2,
+      "always",
+      {
+        "ignorePackages": true,
+        "pattern": {
+          "ts": "never"
+        }
+      }
+    ],
+    "import/first": [
+      1
+    ],
+    "import/group-exports": [
+      2
+    ],
+    "import/max-dependencies": [
+      0,
+      {
+        "ignoreTypeImports": true,
+        "max": 10
+      }
+    ],
+    "import/named": [
+      2
+    ],
+    "import/namespace": [
+      2,
+      {
+        "allowComputed": false
+      }
+    ],
+    "import/newline-after-import": [
+      0,
+      {
+        "considerComments": false,
+        "count": 1,
+        "exactCount": true
+      }
+    ],
+    "import/no-absolute-path": [
+      1
+    ],
+    "import/no-amd": [
+      2
+    ],
+    "import/no-anonymous-default-export": [
+      0,
+      {
+        "allowAnonymousClass": false,
+        "allowAnonymousFunction": false,
+        "allowArray": false,
+        "allowArrowFunction": false,
+        "allowLiteral": false,
+        "allowObject": false
+      }
+    ],
+    "import/no-commonjs": [
+      0
+    ],
+    "import/no-cycle": [
+      2,
+      {
+        "allowUnsafeDynamicCyclicDependency": false,
+        "disableScc": false,
+        "ignoreExternal": true,
+        "maxDepth": "∞"
+      }
+    ],
+    "import/no-default-export": [
+      0
+    ],
+    "import/no-deprecated": [
+      2
+    ],
+    "import/no-duplicates": [
+      1,
+      {
+        "considerQueryString": true,
+        "prefer-inline": false
+      }
+    ],
+    "import/no-dynamic-require": [
+      2
+    ],
+    "import/no-empty-named-blocks": [
+      1
+    ],
+    "import/no-extraneous-dependencies": [
+      0,
+      {
+        "devDependencies": [
+          "test/**",
+          "tests/**",
+          "spec/**",
+          "**/__tests__/**",
+          "**/__mocks__/**",
+          "test.{js,jsx}",
+          "test-*.{js,jsx}",
+          "**/*{.,_}{test,spec}.{js,jsx}",
+          "**/jest.config.js",
+          "**/jest.setup.js",
+          "**/vue.config.js",
+          "**/webpack.config.js",
+          "**/webpack.config.*.js",
+          "**/rollup.config.js",
+          "**/rollup.config.*.js",
+          "**/gulpfile.js",
+          "**/gulpfile.*.js",
+          "**/Gruntfile{,.js}",
+          "**/protractor.conf.js",
+          "**/protractor.conf.*.js",
+          "**/karma.conf.js",
+          "**/.eslintrc.js"
+        ],
+        "optionalDependencies": false
+      }
+    ],
+    "import/no-import-module-exports": [
+      2,
+      {
+        "exceptions": []
+      }
+    ],
+    "import/no-internal-modules": [
+      0,
+      {
+        "allow": []
+      }
+    ],
+    "import/no-mutable-exports": [
+      2
+    ],
+    "import/no-named-as-default": [
+      2
+    ],
+    "import/no-named-as-default-member": [
+      2
+    ],
+    "import/no-named-default": [
+      2
+    ],
+    "import/no-named-export": [
+      0
+    ],
+    "import/no-namespace": [
+      1
+    ],
+    "import/no-nodejs-modules": [
+      0,
+      {
+        "allow": [
+          "path"
+        ]
+      }
+    ],
+    "import/no-relative-packages": [
+      0
+    ],
+    "import/no-relative-parent-imports": [
+      0
+    ],
+    "import/no-restricted-paths": [
+      0
+    ],
+    "import/no-self-import": [
+      2
+    ],
+    "import/no-unassigned-import": [
+      2,
+      {
+        "allow": [
+          "**/*.css",
+          "**/*.less",
+          "**/*.styl",
+          "echarts/**/*.*"
+        ]
+      }
+    ],
+    "import/no-unresolved": [
+      2,
+      {
+        "amd": true,
+        "caseSensitive": true,
+        "caseSensitiveStrict": true,
+        "commonjs": true
+      }
+    ],
+    "import/no-unused-modules": [
+      0,
+      {
+        "ignoreExports": [],
+        "ignoreUnusedTypeExports": false,
+        "missingExports": false,
+        "unusedExports": true
+      }
+    ],
+    "import/no-useless-path-segments": [
+      1,
+      {
+        "commonjs": true,
+        "noUselessIndex": false
+      }
+    ],
+    "import/no-webpack-loader-syntax": [
+      2
+    ],
+    "import/order": [
+      1,
+      {
+        "distinctGroup": true,
+        "groups": [
+          "builtin",
+          [
+            "external",
+            "internal"
+          ]
+        ],
+        "named": false,
+        "sortTypesGroup": false,
+        "warnOnUnassignedImports": false
+      }
+    ],
+    "import/prefer-default-export": [
+      2
+    ],
+    "import/unambiguous": [
+      0
+    ],
+    "indent": [
+      1,
+      2,
+      {
+        "ArrayExpression": 1,
+        "CallExpression": {
+          "arguments": 1
+        },
+        "FunctionDeclaration": {
+          "body": 1,
+          "parameters": 1
+        },
+        "FunctionExpression": {
+          "body": 1,
+          "parameters": 1
+        },
+        "ImportDeclaration": 1,
+        "MemberExpression": 1,
+        "ObjectExpression": 1,
+        "StaticBlock": {
+          "body": 1
+        },
+        "SwitchCase": 1,
+        "VariableDeclarator": 1,
+        "flatTernaryExpressions": false,
+        "ignoreComments": false,
+        "ignoredNodes": [
+          "JSXElement",
+          "JSXElement > *",
+          "JSXAttribute",
+          "JSXIdentifier",
+          "JSXNamespacedName",
+          "JSXMemberExpression",
+          "JSXSpreadAttribute",
+          "JSXExpressionContainer",
+          "JSXOpeningElement",
+          "JSXClosingElement",
+          "JSXFragment",
+          "JSXOpeningFragment",
+          "JSXClosingFragment",
+          "JSXText",
+          "JSXEmptyExpression",
+          "JSXSpreadChild"
+        ],
+        "offsetTernaryExpressions": false,
+        "outerIIFEBody": 1
+      }
+    ],
+    "init-declarations": [
+      2,
+      "always"
+    ],
+    "jsx-quotes": [
+      1,
+      "prefer-double"
+    ],
+    "key-spacing": [
+      1,
+      {
+        "afterColon": true,
+        "beforeColon": false,
+        "mode": "strict"
+      }
+    ],
+    "keyword-spacing": [
+      1,
+      {
+        "after": true,
+        "before": true,
+        "overrides": {
+          "case": {
+            "after": true
+          },
+          "catch": {
+            "after": false
+          },
+          "for": {
+            "after": false
+          },
+          "if": {
+            "after": true
+          },
+          "return": {
+            "after": true
+          },
+          "switch": {
+            "after": false
+          },
+          "throw": {
+            "after": true
+          },
+          "while": {
+            "after": false
+          }
+        }
+      }
+    ],
+    "line-comment-position": [
+      0,
+      {
+        "applyDefaultPatterns": true,
+        "ignorePattern": "",
+        "position": "above"
+      }
+    ],
+    "linebreak-style": [
+      1,
+      "unix"
+    ],
+    "lines-around-comment": [
+      0
+    ],
+    "lines-between-class-members": [
+      0
+    ],
+    "logical-assignment-operators": [
+      1,
+      "never"
+    ],
+    "max-classes-per-file": [
+      2,
+      1
+    ],
+    "max-depth": [
+      2,
+      4
+    ],
+    "max-len": [
+      2,
+      {
+        "code": 200,
+        "comments": 200,
+        "ignoreComments": false,
+        "ignorePattern": "",
+        "ignoreRegExpLiterals": true,
+        "ignoreStrings": true,
+        "ignoreTemplateLiterals": true,
+        "ignoreTrailingComments": true,
+        "ignoreUrls": true,
+        "tabWidth": 2
+      }
+    ],
+    "max-lines": [
+      0,
+      {
+        "max": 300,
+        "skipBlankLines": true,
+        "skipComments": true
+      }
+    ],
+    "max-lines-per-function": [
+      0,
+      {
+        "IIFEs": true,
+        "max": 50,
+        "skipBlankLines": true,
+        "skipComments": true
+      }
+    ],
+    "max-nested-callbacks": [
+      0
+    ],
+    "max-params": [
+      0,
+      3
+    ],
+    "max-statements": [
+      0,
+      10
+    ],
+    "max-statements-per-line": [
+      0,
+      {
+        "max": 1
+      }
+    ],
+    "multiline-comment-style": [
+      0,
+      "starred-block"
+    ],
+    "multiline-ternary": [
+      0,
+      "never"
+    ],
+    "new-cap": [
+      2,
+      {
+        "capIsNew": false,
+        "capIsNewExceptionPattern": "",
+        "capIsNewExceptions": [
+          "Immutable.Map",
+          "Immutable.Set",
+          "Immutable.List"
+        ],
+        "newIsCap": true,
+        "newIsCapExceptionPattern": "^hh[A-Z]",
+        "newIsCapExceptions": [],
+        "properties": false
+      }
+    ],
+    "new-parens": [
+      1,
+      "always"
+    ],
+    "newline-per-chained-call": [
+      1,
+      {
+        "ignoreChainWithDepth": 4
+      }
+    ],
+    "no-alert": [
+      0
+    ],
+    "no-array-constructor": [
+      2
+    ],
+    "no-async-promise-executor": [
+      2
+    ],
+    "no-await-in-loop": [
+      2
+    ],
+    "no-bitwise": [
+      2,
+      {
+        "allow": [],
+        "int32Hint": false
+      }
+    ],
+    "no-caller": [
+      2
+    ],
+    "no-case-declarations": [
+      0
+    ],
+    "no-class-assign": [
+      2
+    ],
+    "no-compare-neg-zero": [
+      2
+    ],
+    "no-cond-assign": [
+      2,
+      "always"
+    ],
+    "no-confusing-arrow": [
+      1,
+      {
+        "allowParens": true,
+        "onlyOneSimpleParam": false
+      }
+    ],
+    "no-console": [
+      0,
+      {}
+    ],
+    "no-const-assign": [
+      2
+    ],
+    "no-constant-binary-expression": [
+      2
+    ],
+    "no-constant-condition": [
+      2,
+      {
+        "checkLoops": true
+      }
+    ],
+    "no-constructor-return": [
+      2
+    ],
+    "no-continue": [
+      0
+    ],
+    "no-control-regex": [
+      2
+    ],
+    "no-debugger": [
+      0
+    ],
+    "no-delete-var": [
+      2
+    ],
+    "no-div-regex": [
+      1
+    ],
+    "no-dupe-args": [
+      2
+    ],
+    "no-dupe-class-members": [
+      2
+    ],
+    "no-dupe-else-if": [
+      2
+    ],
+    "no-dupe-keys": [
+      2
+    ],
+    "no-duplicate-case": [
+      2
+    ],
+    "no-duplicate-imports": [
+      0,
+      {
+        "allowSeparateTypeImports": false,
+        "includeExports": false
+      }
+    ],
+    "no-else-return": [
+      0,
+      {
+        "allowElseIf": true
+      }
+    ],
+    "no-empty": [
+      2,
+      {
+        "allowEmptyCatch": true
+      }
+    ],
+    "no-empty-character-class": [
+      2
+    ],
+    "no-empty-function": [
+      2,
+      {
+        "allow": []
+      }
+    ],
+    "no-empty-pattern": [
+      2,
+      {
+        "allowObjectPatternsAsParameters": false
+      }
+    ],
+    "no-empty-static-block": [
+      2
+    ],
+    "no-eq-null": [
+      2
+    ],
+    "no-eval": [
+      2,
+      {
+        "allowIndirect": false
+      }
+    ],
+    "no-ex-assign": [
+      2
+    ],
+    "no-extend-native": [
+      2,
+      {
+        "exceptions": []
+      }
+    ],
+    "no-extra-bind": [
+      1
+    ],
+    "no-extra-boolean-cast": [
+      1,
+      {}
+    ],
+    "no-extra-label": [
+      1
+    ],
+    "no-extra-semi": [
+      1
+    ],
+    "no-fallthrough": [
+      2,
+      {
+        "allowEmptyCase": true,
+        "commentPattern": "",
+        "reportUnusedFallthroughComment": false
+      }
+    ],
+    "no-floating-decimal": [
+      1
+    ],
+    "no-func-assign": [
+      2
+    ],
+    "no-global-assign": [
+      2,
+      {
+        "exceptions": []
+      }
+    ],
+    "no-implicit-coercion": [
+      0,
+      {
+        "allow": [],
+        "boolean": false,
+        "disallowTemplateShorthand": false,
+        "number": true,
+        "string": true
+      }
+    ],
+    "no-implicit-globals": [
+      0,
+      {
+        "lexicalBindings": false
+      }
+    ],
+    "no-implied-eval": [
+      2
+    ],
+    "no-import-assign": [
+      2
+    ],
+    "no-inline-comments": [
+      0,
+      {}
+    ],
+    "no-inner-declarations": [
+      2,
+      "functions",
+      {
+        "blockScopedFunctions": "allow"
+      }
+    ],
+    "no-invalid-regexp": [
+      2,
+      {}
+    ],
+    "no-invalid-this": [
+      2,
+      {
+        "capIsConstructor": true
+      }
+    ],
+    "no-irregular-whitespace": [
+      2,
+      {
+        "skipComments": false,
+        "skipJSXText": false,
+        "skipRegExps": false,
+        "skipStrings": false,
+        "skipTemplates": false
+      }
+    ],
+    "no-iterator": [
+      2
+    ],
+    "no-label-var": [
+      2
+    ],
+    "no-labels": [
+      2,
+      {
+        "allowLoop": false,
+        "allowSwitch": false
+      }
+    ],
+    "no-lone-blocks": [
+      2
+    ],
+    "no-lonely-if": [
+      0
+    ],
+    "no-loop-func": [
+      2
+    ],
+    "no-loss-of-precision": [
+      2
+    ],
+    "no-magic-numbers": [
+      0,
+      {
+        "detectObjects": false,
+        "enforceConst": true,
+        "ignore": [],
+        "ignoreArrayIndexes": true
+      }
+    ],
+    "no-misleading-character-class": [
+      2,
+      {
+        "allowEscape": false
+      }
+    ],
+    "no-mixed-operators": [
+      0,
+      {
+        "allowSamePrecedence": true,
+        "groups": [
+          [
+            "+",
+            "-",
+            "*",
+            "/",
+            "%",
+            "**"
+          ],
+          [
+            "&",
+            "|",
+            "^",
+            "~",
+            "<<",
+            ">>",
+            ">>>"
+          ],
+          [
+            "==",
+            "!=",
+            "===",
+            "!==",
+            ">",
+            ">=",
+            "<",
+            "<="
+          ],
+          [
+            "&&",
+            "||"
+          ],
+          [
+            "in",
+            "instanceof"
+          ]
+        ]
+      }
+    ],
+    "no-mixed-spaces-and-tabs": [
+      2
+    ],
+    "no-multi-assign": [
+      2,
+      {
+        "ignoreNonDeclaration": false
+      }
+    ],
+    "no-multi-spaces": [
+      1,
+      {
+        "exceptions": {},
+        "ignoreEOLComments": true
+      }
+    ],
+    "no-multi-str": [
+      2
+    ],
+    "no-negated-condition": [
+      0
+    ],
+    "no-nested-ternary": [
+      0
+    ],
+    "no-new": [
+      0
+    ],
+    "no-new-func": [
+      2
+    ],
+    "no-new-native-nonconstructor": [
+      2
+    ],
+    "no-new-object": [
+      2
+    ],
+    "no-new-symbol": [
+      2
+    ],
+    "no-new-wrappers": [
+      2
+    ],
+    "no-nonoctal-decimal-escape": [
+      2
+    ],
+    "no-obj-calls": [
+      2
+    ],
+    "no-octal": [
+      2
+    ],
+    "no-octal-escape": [
+      2
+    ],
+    "no-param-reassign": [
+      0
+    ],
+    "no-plusplus": [
+      0,
+      {
+        "allowForLoopAfterthoughts": false
+      }
+    ],
+    "no-promise-executor-return": [
+      2,
+      {
+        "allowVoid": false
+      }
+    ],
+    "no-proto": [
+      2
+    ],
+    "no-prototype-builtins": [
+      2
+    ],
+    "no-redeclare": [
+      2,
+      {
+        "builtinGlobals": true
+      }
+    ],
+    "no-regex-spaces": [
+      1
+    ],
+    "no-restricted-exports": [
+      2,
+      {
+        "restrictedNamedExports": [
+          "default",
+          "then"
+        ]
+      }
+    ],
+    "no-restricted-globals": [
+      0
+    ],
+    "no-restricted-imports": [
+      0,
+      {
+        "paths": [],
+        "patterns": []
+      }
+    ],
+    "no-restricted-properties": [
+      2,
+      {
+        "message": "arguments.callee is deprecated",
+        "object": "arguments",
+        "property": "callee"
+      },
+      {
+        "message": "Please use Number.isFinite instead",
+        "object": "global",
+        "property": "isFinite"
+      },
+      {
+        "message": "Please use Number.isFinite instead",
+        "object": "self",
+        "property": "isFinite"
+      },
+      {
+        "message": "Please use Number.isFinite instead",
+        "object": "window",
+        "property": "isFinite"
+      },
+      {
+        "message": "Please use Number.isNaN instead",
+        "object": "global",
+        "property": "isNaN"
+      },
+      {
+        "message": "Please use Number.isNaN instead",
+        "object": "self",
+        "property": "isNaN"
+      },
+      {
+        "message": "Please use Number.isNaN instead",
+        "object": "window",
+        "property": "isNaN"
+      },
+      {
+        "message": "Please use Object.defineProperty instead.",
+        "property": "__defineGetter__"
+      },
+      {
+        "message": "Please use Object.defineProperty instead.",
+        "property": "__defineSetter__"
+      },
+      {
+        "message": "Use the exponentiation operator (**) instead.",
+        "object": "Math",
+        "property": "pow"
+      }
+    ],
+    "no-restricted-syntax": [
+      0,
+      {
+        "message": "for..in loops iterate over the entire prototype chain, which is virtually never what you want. Use Object.{keys,values,entries}, and iterate over the resulting array.",
+        "selector": "ForInStatement"
+      },
+      {
+        "message": "iterators/generators require regenerator-runtime, which is too heavyweight for this guide to allow them. Separately, loops should be avoided in favor of array iterations.",
+        "selector": "ForOfStatement"
+      },
+      {
+        "message": "Labels are a form of GOTO; using them makes code confusing and hard to maintain and understand.",
+        "selector": "LabeledStatement"
+      },
+      {
+        "message": "`with` is disallowed in strict mode because it makes code impossible to predict and optimize.",
+        "selector": "WithStatement"
+      }
+    ],
+    "no-return-assign": [
+      2,
+      "always"
+    ],
+    "no-script-url": [
+      0
+    ],
+    "no-self-assign": [
+      2,
+      {
+        "props": true
+      }
+    ],
+    "no-self-compare": [
+      2
+    ],
+    "no-sequences": [
+      2,
+      {
+        "allowInParentheses": true
+      }
+    ],
+    "no-setter-return": [
+      2
+    ],
+    "no-shadow": [
+      2,
+      {
+        "allow": [
+          "name"
+        ],
+        "builtinGlobals": true,
+        "hoist": "all",
+        "ignoreFunctionTypeParameterNameValueShadow": true,
+        "ignoreOnInitialization": true,
+        "ignoreTypeValueShadow": true
+      }
+    ],
+    "no-shadow-restricted-names": [
+      2,
+      {
+        "reportGlobalThis": false
+      }
+    ],
+    "no-sparse-arrays": [
+      2
+    ],
+    "no-tabs": [
+      2,
+      {
+        "allowIndentationTabs": false
+      }
+    ],
+    "no-template-curly-in-string": [
+      2
+    ],
+    "no-ternary": [
+      0
+    ],
+    "no-this-before-super": [
+      2
+    ],
+    "no-throw-literal": [
+      2
+    ],
+    "no-undef": [
+      2,
+      {
+        "typeof": true
+      }
+    ],
+    "no-undef-init": [
+      2
+    ],
+    "no-undefined": [
+      0
+    ],
+    "no-underscore-dangle": [
+      0,
+      {
+        "allow": [],
+        "allowAfterSuper": false,
+        "allowAfterThis": false,
+        "allowAfterThisConstructor": false,
+        "allowFunctionParams": true,
+        "allowInArrayDestructuring": true,
+        "allowInObjectDestructuring": true,
+        "enforceInClassFields": false,
+        "enforceInMethodNames": false
+      }
+    ],
+    "no-unexpected-multiline": [
+      2
+    ],
+    "no-unmodified-loop-condition": [
+      2
+    ],
+    "no-unneeded-ternary": [
+      1,
+      {
+        "defaultAssignment": false
+      }
+    ],
+    "no-unreachable": [
+      2
+    ],
+    "no-unreachable-loop": [
+      2,
+      {
+        "ignore": []
+      }
+    ],
+    "no-unsafe-finally": [
+      2
+    ],
+    "no-unsafe-negation": [
+      2,
+      {
+        "enforceForOrderingRelations": false
+      }
+    ],
+    "no-unsafe-optional-chaining": [
+      2,
+      {
+        "disallowArithmeticOperators": true
+      }
+    ],
+    "no-unused-expressions": [
+      2,
+      {
+        "allowShortCircuit": true,
+        "allowTaggedTemplates": false,
+        "allowTernary": true,
+        "enforceForJSX": true,
+        "ignoreDirectives": false
+      }
+    ],
+    "no-unused-labels": [
+      1
+    ],
+    "no-unused-private-class-members": [
+      2
+    ],
+    "no-unused-vars": [
+      2,
+      {
+        "args": "after-used",
+        "argsIgnorePattern": "^_|^(evt|err)\\d*$|^(resolve|reject)$",
+        "caughtErrors": "none",
+        "caughtErrorsIgnorePattern": "^_|^(e|err|error)\\d*$",
+        "destructuredArrayIgnorePattern": "",
+        "ignoreRestSiblings": true,
+        "vars": "all",
+        "varsIgnorePattern": ""
+      }
+    ],
+    "no-use-before-define": [
+      2,
+      {
+        "allowNamedExports": false,
+        "classes": true,
+        "enums": true,
+        "functions": false,
+        "ignoreTypeReferences": true,
+        "typedefs": true,
+        "variables": true
+      }
+    ],
+    "no-useless-backreference": [
+      2
+    ],
+    "no-useless-call": [
+      0
+    ],
+    "no-useless-catch": [
+      2
+    ],
+    "no-useless-computed-key": [
+      1,
+      {
+        "enforceForClassMembers": true
+      }
+    ],
+    "no-useless-concat": [
+      2
+    ],
+    "no-useless-constructor": [
+      2
+    ],
+    "no-useless-escape": [
+      2,
+      {
+        "allowRegexCharacters": []
+      }
+    ],
+    "no-useless-rename": [
+      1,
+      {
+        "ignoreDestructuring": false,
+        "ignoreExport": false,
+        "ignoreImport": false
+      }
+    ],
+    "no-useless-return": [
+      1
+    ],
+    "no-var": [
+      1
+    ],
+    "no-void": [
+      2,
+      {
+        "allowAsStatement": false
+      }
+    ],
+    "no-warning-comments": [
+      0,
+      {
+        "location": "start",
+        "terms": [
+          "todo",
+          "fixme",
+          "xxx"
+        ]
+      }
+    ],
+    "no-whitespace-before-property": [
+      1
+    ],
+    "no-with": [
+      2
+    ],
+    "nonblock-statement-body-position": [
+      1,
+      "any"
+    ],
+    "object-curly-newline": [
+      1,
+      {
+        "ExportDeclaration": {
+          "minProperties": 1,
+          "multiline": true
+        },
+        "ImportDeclaration": {
+          "consistent": true,
+          "multiline": true
+        },
+        "ObjectExpression": {
+          "consistent": true,
+          "multiline": true
+        },
+        "ObjectPattern": {
+          "consistent": true,
+          "multiline": true
+        }
+      }
+    ],
+    "object-curly-spacing": [
+      1,
+      "always",
+      {
+        "arraysInObjects": true,
+        "objectsInObjects": true
+      }
+    ],
+    "object-property-newline": [
+      1,
+      {
+        "allowAllPropertiesOnSameLine": true,
+        "allowMultiplePropertiesPerLine": false
+      }
+    ],
+    "object-shorthand": [
+      1,
+      "properties",
+      {
+        "avoidQuotes": true
+      }
+    ],
+    "one-var": [
+      0
+    ],
+    "one-var-declaration-per-line": [
+      0
+    ],
+    "operator-assignment": [
+      1,
+      "always"
+    ],
+    "operator-linebreak": [
+      1,
+      "none",
+      {
+        "overrides": {
+          "=": "none"
+        }
+      }
+    ],
+    "padded-blocks": [
+      0
+    ],
+    "padding-line-between-statements": [
+      0
+    ],
+    "prefer-arrow-callback": [
+      1,
+      {
+        "allowNamedFunctions": false,
+        "allowUnboundThis": true
+      }
+    ],
+    "prefer-const": [
+      1,
+      {
+        "destructuring": "any",
+        "ignoreReadBeforeAssign": true
+      }
+    ],
+    "prefer-destructuring": [
+      0
+    ],
+    "prefer-exponentiation-operator": [
+      1
+    ],
+    "prefer-named-capture-group": [
+      0
+    ],
+    "prefer-numeric-literals": [
+      1
+    ],
+    "prefer-object-has-own": [
+      1
+    ],
+    "prefer-object-spread": [
+      0
+    ],
+    "prefer-promise-reject-errors": [
+      2,
+      {
+        "allowEmptyReject": true
+      }
+    ],
+    "prefer-regex-literals": [
+      2,
+      {
+        "disallowRedundantWrapping": true
+      }
+    ],
+    "prefer-rest-params": [
+      2
+    ],
+    "prefer-spread": [
+      2
+    ],
+    "prefer-template": [
+      1
+    ],
+    "quote-props": [
+      1,
+      "consistent"
+    ],
+    "quotes": [
+      1,
+      "double",
+      {
+        "allowTemplateLiterals": false,
+        "avoidEscape": true
+      }
+    ],
+    "radix": [
+      2,
+      "as-needed"
+    ],
+    "react-hooks/capitalized-calls": [
+      1
+    ],
+    "react-hooks/config": [
+      1
+    ],
+    "react-hooks/error-boundaries": [
+      1
+    ],
+    "react-hooks/exhaustive-deps": [
+      1
+    ],
+    "react-hooks/exhaustive-effect-dependencies": [
+      0
+    ],
+    "react-hooks/fbt": [
+      0
+    ],
+    "react-hooks/gating": [
+      1
+    ],
+    "react-hooks/globals": [
+      1
+    ],
+    "react-hooks/hooks": [
+      0
+    ],
+    "react-hooks/immutability": [
+      1
+    ],
+    "react-hooks/incompatible-library": [
+      1
+    ],
+    "react-hooks/invariant": [
+      0
+    ],
+    "react-hooks/memo-dependencies": [
+      0
+    ],
+    "react-hooks/memoized-effect-dependencies": [
+      0
+    ],
+    "react-hooks/no-deriving-state-in-effects": [
+      0
+    ],
+    "react-hooks/preserve-manual-memoization": [
+      1
+    ],
+    "react-hooks/purity": [
+      1
+    ],
+    "react-hooks/refs": [
+      1
+    ],
+    "react-hooks/rule-suppression": [
+      0
+    ],
+    "react-hooks/rules-of-hooks": [
+      2
+    ],
+    "react-hooks/set-state-in-effect": [
+      1
+    ],
+    "react-hooks/set-state-in-render": [
+      1
+    ],
+    "react-hooks/static-components": [
+      1
+    ],
+    "react-hooks/syntax": [
+      0
+    ],
+    "react-hooks/todo": [
+      0
+    ],
+    "react-hooks/unsupported-syntax": [
+      1
+    ],
+    "react-hooks/use-memo": [
+      1
+    ],
+    "react-hooks/void-use-memo": [
+      1
+    ],
+    "react/boolean-prop-naming": [
+      2,
+      {
+        "message": "布尔 prop 建议使用 is/has/should/can/will/did/use 前缀",
+        "rule": "^(is|has|should|can|will|did|use)[A-Z]([A-Za-z0-9]?)+",
+        "validateNested": false
+      }
+    ],
+    "react/button-has-type": [
+      2,
+      {
+        "button": true,
+        "reset": false,
+        "submit": true
+      }
+    ],
+    "react/checked-requires-onchange-or-readonly": [
+      2
+    ],
+    "react/default-props-match-prop-types": [
+      2,
+      {
+        "allowRequiredDefaults": false
+      }
+    ],
+    "react/destructuring-assignment": [
+      0,
+      "always"
+    ],
+    "react/display-name": [
+      2
+    ],
+    "react/forbid-component-props": [
+      0,
+      {
+        "forbid": [
+          "className",
+          "style"
+        ]
+      }
+    ],
+    "react/forbid-dom-props": [
+      2,
+      {
+        "forbid": [
+          "id"
+        ]
+      }
+    ],
+    "react/forbid-elements": [
+      2,
+      {
+        "forbid": [
+          "marquee",
+          "blink",
+          "font"
+        ]
+      }
+    ],
+    "react/forbid-foreign-prop-types": [
+      2,
+      {
+        "allowInPropTypes": false
+      }
+    ],
+    "react/forbid-prop-types": [
+      2,
+      {
+        "forbid": [
+          "any",
+          "array",
+          "object"
+        ]
+      }
+    ],
+    "react/forward-ref-uses-ref": [
+      2
+    ],
+    "react/function-component-definition": [
+      1,
+      {
+        "namedComponents": "function-declaration",
+        "unnamedComponents": "arrow-function"
+      }
+    ],
+    "react/hook-use-state": [
+      2,
+      {
+        "allowDestructuredState": false
+      }
+    ],
+    "react/iframe-missing-sandbox": [
+      2
+    ],
+    "react/jsx-boolean-value": [
+      1,
+      "never"
+    ],
+    "react/jsx-child-element-spacing": [
+      0
+    ],
+    "react/jsx-closing-bracket-location": [
+      1,
+      "line-aligned"
+    ],
+    "react/jsx-closing-tag-location": [
+      1,
+      "line-aligned"
+    ],
+    "react/jsx-curly-brace-presence": [
+      1,
+      {
+        "children": "never",
+        "props": "never"
+      }
+    ],
+    "react/jsx-curly-newline": [
+      1,
+      {
+        "multiline": "consistent",
+        "singleline": "consistent"
+      }
+    ],
+    "react/jsx-curly-spacing": [
+      1,
+      {
+        "allowMultiline": true,
+        "when": "never"
+      }
+    ],
+    "react/jsx-equals-spacing": [
+      1,
+      "never"
+    ],
+    "react/jsx-filename-extension": [
+      2,
+      {
+        "extensions": [
+          ".jsx",
+          ".tsx"
+        ]
+      }
+    ],
+    "react/jsx-first-prop-new-line": [
+      1,
+      "multiline-multiprop"
+    ],
+    "react/jsx-fragments": [
+      1,
+      "syntax"
+    ],
+    "react/jsx-handler-names": [
+      2,
+      {
+        "eventHandlerPrefix": "handle",
+        "eventHandlerPropPrefix": "on"
+      }
+    ],
+    "react/jsx-indent": [
+      1,
+      2
+    ],
+    "react/jsx-indent-props": [
+      1,
+      2
+    ],
+    "react/jsx-key": [
+      2,
+      {
+        "checkFragmentShorthand": true,
+        "checkKeyMustBeforeSpread": true,
+        "warnOnDuplicates": true
+      }
+    ],
+    "react/jsx-max-depth": [
+      2,
+      {
+        "max": 5
+      }
+    ],
+    "react/jsx-max-props-per-line": [
+      1,
+      {
+        "maximum": 1,
+        "when": "multiline"
+      }
+    ],
+    "react/jsx-newline": [
+      0
+    ],
+    "react/jsx-no-bind": [
+      2,
+      {
+        "allowArrowFunctions": false,
+        "allowBind": false,
+        "allowFunctions": false,
+        "ignoreDOMComponents": false,
+        "ignoreRefs": true
+      }
+    ],
+    "react/jsx-no-comment-textnodes": [
+      2
+    ],
+    "react/jsx-no-constructed-context-values": [
+      2
+    ],
+    "react/jsx-no-duplicate-props": [
+      2,
+      {
+        "ignoreCase": true
+      }
+    ],
+    "react/jsx-no-leaked-render": [
+      1,
+      {
+        "validStrategies": [
+          "ternary",
+          "coerce"
+        ]
+      }
+    ],
+    "react/jsx-no-literals": [
+      0
+    ],
+    "react/jsx-no-script-url": [
+      0
+    ],
+    "react/jsx-no-target-blank": [
+      1,
+      {
+        "forms": true,
+        "links": true,
+        "warnOnSpreadAttributes": true
+      }
+    ],
+    "react/jsx-no-undef": [
+      2,
+      {
+        "allowGlobals": false
+      }
+    ],
+    "react/jsx-no-useless-fragment": [
+      1,
+      {
+        "allowExpressions": true
+      }
+    ],
+    "react/jsx-one-expression-per-line": [
+      0,
+      {
+        "allow": "single-child"
+      }
+    ],
+    "react/jsx-pascal-case": [
+      2,
+      {
+        "allowAllCaps": true,
+        "allowNamespace": true
+      }
+    ],
+    "react/jsx-props-no-multi-spaces": [
+      1
+    ],
+    "react/jsx-props-no-spread-multi": [
+      2
+    ],
+    "react/jsx-props-no-spreading": [
+      2,
+      {
+        "custom": "ignore",
+        "explicitSpread": "ignore",
+        "html": "enforce"
+      }
+    ],
+    "react/jsx-sort-props": [
+      1,
+      {
+        "callbacksLast": true,
+        "ignoreCase": false,
+        "locale": "auto",
+        "multiline": "ignore",
+        "noSortAlphabetically": true,
+        "reservedFirst": false,
+        "shorthandLast": true
+      }
+    ],
+    "react/jsx-tag-spacing": [
+      1,
+      {
+        "afterOpening": "never",
+        "beforeClosing": "never",
+        "beforeSelfClosing": "always",
+        "closingSlash": "never"
+      }
+    ],
+    "react/jsx-uses-react": [
+      2
+    ],
+    "react/jsx-uses-vars": [
+      2
+    ],
+    "react/jsx-wrap-multilines": [
+      1,
+      {
+        "arrow": "parens-new-line",
+        "assignment": "parens-new-line",
+        "condition": "parens-new-line",
+        "declaration": "parens-new-line",
+        "logical": "parens-new-line",
+        "prop": "parens-new-line",
+        "return": "parens-new-line"
+      }
+    ],
+    "react/no-access-state-in-setstate": [
+      2
+    ],
+    "react/no-adjacent-inline-elements": [
+      2
+    ],
+    "react/no-array-index-key": [
+      2
+    ],
+    "react/no-arrow-function-lifecycle": [
+      1
+    ],
+    "react/no-children-prop": [
+      2,
+      {
+        "allowFunctions": true
+      }
+    ],
+    "react/no-danger": [
+      2
+    ],
+    "react/no-danger-with-children": [
+      2
+    ],
+    "react/no-deprecated": [
+      2
+    ],
+    "react/no-did-mount-set-state": [
+      2
+    ],
+    "react/no-did-update-set-state": [
+      2
+    ],
+    "react/no-direct-mutation-state": [
+      2
+    ],
+    "react/no-find-dom-node": [
+      2
+    ],
+    "react/no-invalid-html-attribute": [
+      2,
+      [
+        "rel"
+      ]
+    ],
+    "react/no-is-mounted": [
+      2
+    ],
+    "react/no-multi-comp": [
+      2,
+      {
+        "ignoreStateless": true
+      }
+    ],
+    "react/no-namespace": [
+      2
+    ],
+    "react/no-object-type-as-default-prop": [
+      2
+    ],
+    "react/no-redundant-should-component-update": [
+      2
+    ],
+    "react/no-render-return-value": [
+      2
+    ],
+    "react/no-set-state": [
+      0
+    ],
+    "react/no-string-refs": [
+      2,
+      {
+        "noTemplateLiterals": true
+      }
+    ],
+    "react/no-this-in-sfc": [
+      2
+    ],
+    "react/no-typos": [
+      2
+    ],
+    "react/no-unescaped-entities": [
+      2,
+      {
+        "forbid": [
+          ">",
+          "\"",
+          "'",
+          "}"
+        ]
+      }
+    ],
+    "react/no-unknown-property": [
+      1,
+      {
+        "requireDataLowercase": true
+      }
+    ],
+    "react/no-unsafe": [
+      2
+    ],
+    "react/no-unstable-nested-components": [
+      2,
+      {
+        "allowAsProps": true
+      }
+    ],
+    "react/no-unused-class-component-methods": [
+      2
+    ],
+    "react/no-unused-prop-types": [
+      2
+    ],
+    "react/no-unused-state": [
+      2
+    ],
+    "react/no-will-update-set-state": [
+      2
+    ],
+    "react/prefer-es6-class": [
+      2,
+      "always"
+    ],
+    "react/prefer-exact-props": [
+      2
+    ],
+    "react/prefer-read-only-props": [
+      0
+    ],
+    "react/prefer-stateless-function": [
+      2,
+      {
+        "ignorePureComponents": true
+      }
+    ],
+    "react/prop-types": [
+      2
+    ],
+    "react/react-in-jsx-scope": [
+      0
+    ],
+    "react/require-default-props": [
+      0,
+      {
+        "forbidDefaultForRequired": false
+      }
+    ],
+    "react/require-optimization": [
+      0
+    ],
+    "react/require-render-return": [
+      2
+    ],
+    "react/self-closing-comp": [
+      1,
+      {
+        "component": true,
+        "html": true
+      }
+    ],
+    "react/sort-comp": [
+      2
+    ],
+    "react/sort-default-props": [
+      2
+    ],
+    "react/sort-prop-types": [
+      1,
+      {
+        "callbacksLast": true,
+        "ignoreCase": true,
+        "requiredFirst": true,
+        "sortShapeProp": true
+      }
+    ],
+    "react/state-in-constructor": [
+      2,
+      "never"
+    ],
+    "react/static-property-placement": [
+      2,
+      "static public field"
+    ],
+    "react/style-prop-object": [
+      2
+    ],
+    "react/void-dom-elements-no-children": [
+      2
+    ],
+    "require-atomic-updates": [
+      2,
+      {
+        "allowProperties": false
+      }
+    ],
+    "require-await": [
+      2
+    ],
+    "require-unicode-regexp": [
+      2,
+      {}
+    ],
+    "require-yield": [
+      2
+    ],
+    "rest-spread-spacing": [
+      1,
+      "never"
+    ],
+    "semi": [
+      1,
+      "always",
+      {
+        "omitLastInOneLineBlock": false,
+        "omitLastInOneLineClassBody": false
+      }
+    ],
+    "semi-spacing": [
+      1,
+      {
+        "after": true,
+        "before": false
+      }
+    ],
+    "semi-style": [
+      1,
+      "last"
+    ],
+    "sort-imports": [
+      0,
+      {
+        "allowSeparatedGroups": false,
+        "ignoreCase": false,
+        "ignoreDeclarationSort": false,
+        "ignoreMemberSort": false,
+        "memberSyntaxSortOrder": [
+          "none",
+          "all",
+          "multiple",
+          "single"
+        ]
+      }
+    ],
+    "sort-keys": [
+      0,
+      "asc",
+      {
+        "allowLineSeparatedGroups": false,
+        "caseSensitive": false,
+        "ignoreComputedKeys": false,
+        "minKeys": 2,
+        "natural": true
+      }
+    ],
+    "sort-vars": [
+      0,
+      {
+        "ignoreCase": false
+      }
+    ],
+    "space-before-blocks": [
+      1,
+      {
+        "classes": "always",
+        "functions": "always",
+        "keywords": "always"
+      }
+    ],
+    "space-before-function-paren": [
+      1,
+      {
+        "anonymous": "never",
+        "asyncArrow": "always",
+        "named": "never"
+      }
+    ],
+    "space-in-parens": [
+      1,
+      "never",
+      {
+        "exceptions": []
+      }
+    ],
+    "space-infix-ops": [
+      1,
+      {
+        "int32Hint": false
+      }
+    ],
+    "space-unary-ops": [
+      1,
+      {
+        "nonwords": false,
+        "overrides": {},
+        "words": true
+      }
+    ],
+    "spaced-comment": [
+      1,
+      "always",
+      {
+        "block": {
+          "balanced": true,
+          "exceptions": [
+            "-",
+            "+"
+          ],
+          "markers": [
+            "=",
+            "!",
+            ":",
+            "::"
+          ]
+        },
+        "line": {
+          "exceptions": [
+            "-",
+            "+"
+          ],
+          "markers": [
+            "=",
+            "!",
+            "/"
+          ]
+        }
+      }
+    ],
+    "strict": [
+      0,
+      "never"
+    ],
+    "switch-colon-spacing": [
+      1,
+      {
+        "after": true,
+        "before": false
+      }
+    ],
+    "symbol-description": [
+      2
+    ],
+    "template-curly-spacing": [
+      1,
+      "never"
+    ],
+    "template-tag-spacing": [
+      1,
+      "never"
+    ],
+    "unicode-bom": [
+      0,
+      "never"
+    ],
+    "use-isnan": [
+      2,
+      {
+        "enforceForIndexOf": true,
+        "enforceForSwitchCase": true
+      }
+    ],
+    "valid-typeof": [
+      2,
+      {
+        "requireStringLiterals": true
+      }
+    ],
+    "vars-on-top": [
+      0
+    ],
+    "wrap-iife": [
+      1,
+      "inside",
+      {
+        "functionPrototypeMethods": true
+      }
+    ],
+    "wrap-regex": [
+      0
+    ],
+    "yield-star-spacing": [
+      1,
+      {
+        "after": true,
+        "before": false
+      }
+    ],
+    "yoda": [
+      0,
+      "never",
+      {
+        "exceptRange": true,
+        "onlyEquality": false
+      }
+    ]
+  },
+  "settings": {
+    "import/docstyle": [
+      "jsdoc",
+      "tomdoc"
+    ],
+    "import/extensions": [
+      ".js",
+      ".jsx",
+      ".ts",
+      ".tsx",
+      ".d.ts"
+    ],
+    "import/external-module-folders": [
+      "node_modules",
+      "node_modules/@types"
+    ],
+    "import/ignore": [
+      "node_modules",
+      "\\.(coffee|scss|css|less|hbs|svg|json)$"
+    ],
+    "import/parsers": {
+      "@typescript-eslint/parser": [
+        ".ts",
+        ".tsx",
+        ".d.ts"
+      ]
+    },
+    "import/resolver": {
+      "node": {
+        "extensions": [
+          ".js",
+          ".jsx",
+          ".ts",
+          ".tsx",
+          ".d.ts"
+        ]
+      },
+      "typescript": {
+        "alwaysTryTypes": true,
+        "extensions": [
+          ".js",
+          ".jsx",
+          ".ts",
+          ".tsx",
+          ".d.ts"
+        ]
+      }
+    },
+    "propWrapperFunctions": [
+      {
+        "exact": true,
+        "property": "exact"
+      },
+      {
+        "exact": true,
+        "property": "forbidExtraProps"
+      }
+    ],
+    "react": {
+      "fragment": "Fragment",
+      "pragma": "React",
+      "version": "detect"
+    }
+  }
+}

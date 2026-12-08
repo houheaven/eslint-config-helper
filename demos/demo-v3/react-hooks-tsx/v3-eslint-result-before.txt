@@ -1,0 +1,349 @@
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/capitalized-calls.tsx
+  17:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  32:16  warning  Error: Capitalized functions are reserved for components, which must be invoked with JSX. If this is a component, render it with JSX. Otherwise, ensure that it has no hook calls and rename it to begin with a lowercase letter. Alternatively, if you know for a fact that this function is not a component, you can allowlist it via the compiler config
+
+MyComp may be a component.
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/capitalized-calls.tsx:32:16
+  30 | // ---------------- ❌ 错误示例 ----------------
+  31 | export function Bad() {
+> 32 |   return <div>{MyComp({ title: "hello" })}</div>;
+     |                ^^^^^^^^^^^^^^^^^^^^^^^^^^ Capitalized functions are reserved for components, which must be invoked with JSX. If this is a component, render it with JSX. Otherwise, ensure that it has no hook calls and rename it to begin with a lowercase letter. Alternatively, if you know for a fact that this function is not a component, you can allowlist it via the compiler config
+  33 | }
+  34 |
+
+  react-hooks/capitalized-calls
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/config.tsx
+  20:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/error-boundaries.tsx
+  15:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  35:12  warning  Error: Avoid constructing JSX within try/catch
+
+React does not immediately render components when JSX is rendered, so any errors from this component will not be caught by the try/catch. To catch errors in rendering a given component, wrap that component in an error boundary. (https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary).
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/error-boundaries.tsx:35:12
+  33 |   try {
+  34 |     const value = useState(0);
+> 35 |     return <div>{value[0]}</div>;
+     |            ^^^^^^^^^^^^^^^^^^^^^ Avoid constructing JSX within try/catch
+  36 |   } catch (e) {
+  37 |     return <div>fallback</div>;
+  38 |   }  react-hooks/error-boundaries
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/exhaustive-deps.tsx
+  18:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  34:6  warning  React Hook useEffect has a missing dependency: 'value'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/exhaustive-effect-dependencies.tsx
+  16:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/fbt.tsx
+  20:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/gating.tsx
+  20:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/globals.tsx
+  16:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  32:3  warning  Error: Cannot reassign variables declared outside of the component/hook
+
+Variable `moduleCache` is declared outside of the component/hook. Reassigning this value during render is a form of side effect, which can cause unpredictable behavior depending on when the component happens to re-render. If this variable is used in rendering, use useState instead. Otherwise, consider updating it in an effect. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#side-effects-must-run-outside-of-render).
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/globals.tsx:32:3
+  30 | // ---------------- ❌ 错误示例 ----------------
+  31 | export function Bad({ value }: { value: number }) {
+> 32 |   moduleCache = value;
+     |   ^^^^^^^^^^^ `moduleCache` cannot be reassigned
+  33 |   return <div>{moduleCache}</div>;
+  34 | }
+  35 |  react-hooks/globals
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/hooks.tsx
+  18:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  35:31  warning  Error: Hooks must always be called in a consistent order, and may not be called conditionally. See the Rules of Hooks (https://react.dev/warnings/invalid-hook-call-warning)
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/hooks.tsx:35:31
+  33 | export function Bad({ count }: { count: number }) {
+  34 |   if (count > 0) {
+> 35 |     const [value, setValue] = useState(0);
+     |                               ^^^^^^^^ Hooks must always be called in a consistent order, and may not be called conditionally. See the Rules of Hooks (https://react.dev/warnings/invalid-hook-call-warning)
+  36 |     return <span>{value + count}</span>;
+  37 |   }
+  38 |   return <span>none</span>;
+
+  react-hooks/hooks
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/immutability.tsx
+  17:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  30:3  warning  Error: This value cannot be modified
+
+Modifying component props or hook arguments is not allowed. Consider using a local variable instead.
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/immutability.tsx:30:3
+  28 | export function Bad({ user }: { user: { name: string } }) {
+  29 |   // 直接 mutate props，破坏了 React 的不可变前提
+> 30 |   user.name = "mutated";
+     |   ^^^^ value cannot be modified
+  31 |   return <span>{user.name}</span>;
+  32 | }
+  33 |  react-hooks/immutability
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/incompatible-library.tsx
+  19:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  38:17  warning  Compilation Skipped: Use of incompatible library
+
+This API returns functions which cannot be memoized without leading to stale UI. To prevent this, by default React Compiler will skip memoizing this component/hook. However, you may see issues if values from this API are passed to other components/hooks that are memoized.
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/incompatible-library.tsx:38:17
+  36 | export function Bad() {
+  37 |   // useReactTable 返回不可安全 memoize 的函数
+> 38 |   const table = useReactTable({});
+     |                 ^^^^^^^^^^^^^ TanStack Table's `useReactTable()` API returns functions that cannot be memoized safely
+  39 |   return <span>{String(table)}</span>;
+  40 | }
+  41 |  react-hooks/incompatible-library
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/invariant.tsx
+  20:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/memo-dependencies.tsx
+  17:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  31:33  warning  Error: Found missing memoization dependencies
+
+Missing dependencies can cause a value to update less often than it should, resulting in stale UI.
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/memo-dependencies.tsx:31:33
+  29 | export function Bad({ a, b }: { a: number; b: number }) {
+  30 |   // 依赖数组遗漏了 b，触发 memo-dependencies
+> 31 |   const sum = useMemo(() => a + b, [a]);
+     |                                 ^ Missing dependency `b`
+  32 |   return <span>{sum}</span>;
+  33 | }
+  34 |
+
+Inferred dependencies: `[a, b]`  react-hooks/memo-dependencies
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/memoized-effect-dependencies.tsx
+  16:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/no-deriving-state-in-effects.tsx
+  16:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  31:5  warning  Error: Values derived from props and state should be calculated during render, not in an effect. (https://react.dev/learn/you-might-not-need-an-effect#updating-state-based-on-props-or-state)
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/no-deriving-state-in-effects.tsx:31:5
+  29 |   const [full, setFull] = useState("");
+  30 |   useEffect(() => {
+> 31 |     setFull(`${first} ${last}`);
+     |     ^^^^^^^ Values derived from props and state should be calculated during render, not in an effect. (https://react.dev/learn/you-might-not-need-an-effect#updating-state-based-on-props-or-state)
+  32 |   }, [first, last]);
+  33 |   return <div>{full}</div>;
+  34 | }
+
+  react-hooks/no-deriving-state-in-effects
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/preserve-manual-memoization.tsx
+  18:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/purity.tsx
+  16:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  29:16  warning  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/purity.tsx:29:16
+  27 | // ---------------- ❌ 错误示例 ----------------
+  28 | export function Bad() {
+> 29 |   const seed = Math.random();
+     |                ^^^^^^^^^^^^^ Cannot call impure function
+  30 |   return <div>{seed}</div>;
+  31 | }
+  32 |  react-hooks/purity
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/refs.tsx
+  16:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  32:3   warning  Error: Cannot access refs during render
+
+React refs are values that are not needed for rendering. Refs should only be accessed outside of render, such as in event handlers or effects. Accessing a ref value (the `current` property) during render can cause your component not to update as expected (https://react.dev/reference/react/useRef).
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/refs.tsx:32:3
+  30 | export function Bad() {
+  31 |   const ref = useRef(0);
+> 32 |   ref.current = 1;
+     |   ^^^^^^^^^^^ Cannot update ref during render
+  33 |   return <div>{ref.current}</div>;
+  34 | }
+  35 |  react-hooks/refs
+  33:16  warning  Error: Cannot access refs during render
+
+React refs are values that are not needed for rendering. Refs should only be accessed outside of render, such as in event handlers or effects. Accessing a ref value (the `current` property) during render can cause your component not to update as expected (https://react.dev/reference/react/useRef).
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/refs.tsx:33:16
+  31 |   const ref = useRef(0);
+  32 |   ref.current = 1;
+> 33 |   return <div>{ref.current}</div>;
+     |                ^^^^^^^^^^^ Cannot access ref value during render
+  34 | }
+  35 |             react-hooks/refs
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/rule-suppression.tsx
+  20:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/set-state-in-effect.tsx
+  15:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  37:5  warning  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/set-state-in-effect.tsx:37:5
+  35 |   const [count, setCount] = useState(0);
+  36 |   useEffect(() => {
+> 37 |     setCount(1);
+     |     ^^^^^^^^ Avoid calling setState() directly within an effect
+  38 |   }, []);
+  39 |   return <div>{count}</div>;
+  40 | }  react-hooks/set-state-in-effect
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/set-state-in-render.tsx
+  15:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  31:3  warning  Error: Cannot call setState during render
+
+Calling setState during render may trigger an infinite loop.
+* To reset state when other state/props change, store the previous value in state and update conditionally: https://react.dev/reference/react/useState#storing-information-from-previous-renders
+* To derive data from other state/props, compute the derived data during render without using state.
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/set-state-in-render.tsx:31:3
+  29 | export function Bad() {
+  30 |   const [count, setCount] = useState(0);
+> 31 |   setCount(count + 1);
+     |   ^^^^^^^^ Found setState() in render
+  32 |   return <div>{count}</div>;
+  33 | }
+  34 |  react-hooks/set-state-in-render
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/static-components.tsx
+  17:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  35:11  warning  Error: Cannot create components during render
+
+Components created during render will reset their state each time they are created. Declare components outside of render.
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/static-components.tsx:35:11
+  33 |     return <span>{text}</span>;
+  34 |   }
+> 35 |   return <InnerDynamic text="hello" />;
+     |           ^^^^^^^^^^^^ This component is created during render
+  36 | }
+  37 |
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/static-components.tsx:32:3
+  30 | // ---------------- ❌ 错误示例 ----------------
+  31 | export function Bad() {
+> 32 |   function InnerDynamic({ text }: { text: string }) {
+     |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 33 |     return <span>{text}</span>;
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 34 |   }
+     | ^^^^ The component is created during render here
+  35 |   return <InnerDynamic text="hello" />;
+  36 | }
+  37 |  react-hooks/static-components
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/syntax.tsx
+  21:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/todo.tsx
+  16:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  29:9  warning  Todo: Support local variables named `fbt`
+
+Local variables named `fbt` may conflict with the fbt plugin and are not yet supported.
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/todo.tsx:29:9
+  27 | // 因此会被 todo 规则命中，提示 "Support local variables named `fbt`"
+  28 | export function Bad() {
+> 29 |   const fbt = "trigger-todo";
+     |         ^^^ Support local variables named `fbt`
+  30 |   return <span>{fbt}</span>;
+  31 | }
+  32 |
+
+  react-hooks/todo
+  29:9  warning  Todo: Support local variables named `fbt`
+
+Local variables named `fbt` may conflict with the fbt plugin and are not yet supported.
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/todo.tsx:29:9
+  27 | // 因此会被 todo 规则命中，提示 "Support local variables named `fbt`"
+  28 | export function Bad() {
+> 29 |   const fbt = "trigger-todo";
+     |         ^^^ Support local variables named `fbt`
+  30 |   return <span>{fbt}</span>;
+  31 | }
+  32 |
+
+  react-hooks/todo
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/unsupported-syntax.tsx
+  17:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  31:3  warning  Compilation Skipped: The 'eval' function is not supported
+
+Eval is an anti-pattern in JavaScript, and the code executed cannot be evaluated by React Compiler.
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/unsupported-syntax.tsx:31:3
+  29 | export function Bad() {
+  30 |   const unused = "trigger-unused-vars";
+> 31 |   eval("1 + 1");
+     |   ^^^^ The 'eval' function is not supported
+  32 |   return <span>bad</span>;
+  33 | }
+  34 |
+
+  react-hooks/unsupported-syntax
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/use-memo.tsx
+  16:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  31:64  warning  Error: Expected the dependency list for useMemo to be an array literal
+
+Expected the dependency list for useMemo to be an array literal.
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/use-memo.tsx:31:64
+  29 |   // useMemo 依赖列表不能是变量，必须是数组字面量
+  30 |   const deps = [list, id];
+> 31 |   const total = useMemo(() => list.reduce((a, b) => a + b, 0), deps);
+     |                                                                ^^^^ Expected the dependency list for useMemo to be an array literal
+  32 |   return <span>{total}</span>;
+  33 | }
+  34 |  react-hooks/use-memo
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/void-use-memo.tsx
+  17:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  32:11  warning  Error: useMemo() callbacks must return a value
+
+This useMemo() callback doesn't return a value. useMemo() is for computing and caching values, not for arbitrary side effects.
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/fixable/void-use-memo.tsx:32:11
+  30 | export function Bad({ list }: { list: number[] }) {
+  31 |   // useMemo 回调无 return，等于把副作用挂在 useMemo 里
+> 32 |   useMemo(() => {
+     |           ^^^^^^^
+> 33 |     externalSink(list.length);
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 34 |   }, [list]);
+     | ^^^^ useMemo() callbacks must return a value
+  35 |   return <span>bad</span>;
+  36 | }
+  37 |  react-hooks/void-use-memo
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-hooks-tsx/other/rules-of-hooks.tsx
+  21:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  45:31  error    React Hook "useState" is called conditionally. React Hooks must be called in the exact same order in every component render                                                                                                                             react-hooks/rules-of-hooks
+  52:29  error    React Hook "useState" is called in function "badPlainFunction" that is neither a React function component nor a custom React Hook function. React component names must start with an uppercase letter. React Hook names must start with the word "use"  react-hooks/rules-of-hooks
+
+✖ 50 problems (2 errors, 48 warnings)
+  0 errors and 28 warnings potentially fixable with the `--fix` option.
+

@@ -4,6 +4,14 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "config:snapshot-before": "node ./eslint-config-snapshot.mjs snapshot -- before",
+    "config:snapshot-after": "node ./eslint-config-snapshot.mjs snapshot -- after",
+    "config:compare": "node ./eslint-config-snapshot.mjs compare -- before after",
+    "config:compare-detail": "node ./eslint-config-snapshot.mjs compare -- before after --detail",
+    "lint:save-results-before": "node ./eslint-result-before-save.mjs",
+    "lint:save-results-after": "node ./eslint-result-after-save.mjs",
+    "lint:compare-results": "node ./eslint-result-compare.mjs",
+    "lint:clean-results": "node ./eslint-result-clean.mjs",
     "lint:es5": "cd es5 && eslint .",
     "lint:es6": "cd es6 && eslint .",
     "lint:import": "cd import && eslint .",
@@ -21,7 +29,7 @@
   },
   "devDependencies": {
     "@types/react": "^19.3.0",
-    "eslint": "9.39.4",
+    "eslint": "9.39.5",
     "react": "^19.3.0",
     "typescript": "5.9.3"
   }

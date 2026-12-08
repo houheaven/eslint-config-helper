@@ -1,0 +1,443 @@
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/essential/no-arrow-functions-in-watch.vue
+  18:13  error  You should not use an arrow function to define a watcher  vue/no-arrow-functions-in-watch
+  22:19  error  Unexpected empty method 'handler'                         no-empty-function
+  26:12  error  Unexpected empty method 'init'                            no-empty-function
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/essential/no-computed-properties-in-data.vue
+  11:9   error  'bar' of data found, but never used                                                   vue/no-unused-properties
+  11:14  error  The computed property cannot be used in `data()` because it is before initialization  vue/no-computed-properties-in-data
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/essential/no-custom-modifiers-on-v-model.vue
+  11:19  error  'v-model' directives don't support the modifier 'aaa'                 vue/no-custom-modifiers-on-v-model
+  11:27  error  Custom modifiers on `v-model` are not supported until Vue.js "3.0.0"  vue/no-unsupported-features
+  12:19  error  'v-model' directives don't support the modifier 'aaa'                 vue/no-custom-modifiers-on-v-model
+  12:19  error  'v-model' directives don't support the modifier 'bbb'                 vue/no-custom-modifiers-on-v-model
+  12:27  error  Custom modifiers on `v-model` are not supported until Vue.js "3.0.0"  vue/no-unsupported-features
+  12:31  error  Custom modifiers on `v-model` are not supported until Vue.js "3.0.0"  vue/no-unsupported-features
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/essential/no-mutating-props.vue
+   5:21  error    Unexpected mutation of "value" prop                vue/no-mutating-props
+   5:36  warning  Prefer inline handler over method handler in v-on  vue/v-on-handler-style
+   6:21  warning  Prefer inline handler over method handler in v-on  vue/v-on-handler-style
+   7:21  warning  Prefer inline handler over method handler in v-on  vue/v-on-handler-style
+  30:9   error    Unexpected mutation of "value" prop                vue/no-mutating-props
+  33:9   error    Unexpected mutation of "list" prop                 vue/no-mutating-props
+  36:9   error    Unexpected mutation of "user" prop                 vue/no-mutating-props
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/essential/no-ref-as-operand.vue
+  30:9  error  'count' of property returned from `setup()` found, but never used  vue/no-unused-properties
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/essential/no-reserved-props.vue
+  8:7  error  'ref' is a reserved attribute and cannot be used as props  vue/no-reserved-props
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/essential/no-side-effects-in-computed-properties.vue
+   7:7   error  'fullName' of computed property found, but never used        vue/no-unused-properties
+   8:9   error  Unexpected side effect in "fullName" computed property       vue/no-side-effects-in-computed-properties
+  11:7   error  'reversedArray' of computed property found, but never used   vue/no-unused-properties
+  12:16  error  Unexpected side effect in "reversedArray" computed property  vue/no-side-effects-in-computed-properties
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/essential/no-use-v-if-with-v-for.vue
+   8:7  error  The 'todos' variable inside 'v-for' directive should be replaced with a computed property that returns filtered array instead. You should not mix 'v-for' with 'v-if'  vue/no-use-v-if-with-v-for
+  14:7  error  This 'v-if' should be moved to the wrapper element                                                                                                                     vue/no-use-v-if-with-v-for
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/essential/valid-model-definition.vue
+  7:7  error  Invalid key 'name' in model option   vue/valid-model-definition
+  8:7  error  Invalid key 'props' in model option  vue/valid-model-definition
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/essential/valid-next-tick.vue
+  12:7   warning  Await the Promise returned by `nextTick` or pass a callback function  vue/valid-next-tick
+  13:11  warning  Await the Promise returned by `nextTick` or pass a callback function  vue/valid-next-tick
+  14:12  warning  Await the Promise returned by `nextTick` or pass a callback function  vue/valid-next-tick
+  17:7   warning  `nextTick` expects zero or one parameters                             vue/valid-next-tick
+  18:11  warning  `nextTick` expects zero or one parameters                             vue/valid-next-tick
+  19:12  warning  `nextTick` expects zero or one parameters                             vue/valid-next-tick
+  22:7   warning  `nextTick` is a function                                              vue/valid-next-tick
+  23:11  warning  `nextTick` is a function                                              vue/valid-next-tick
+  24:12  warning  `nextTick` is a function                                              vue/valid-next-tick
+  25:13  warning  `nextTick` is a function                                              vue/valid-next-tick
+  26:17  warning  `nextTick` is a function                                              vue/valid-next-tick
+  27:18  warning  `nextTick` is a function                                              vue/valid-next-tick
+  30:7   warning  Either await the Promise or pass a callback function to `nextTick`    vue/valid-next-tick
+  31:11  warning  Either await the Promise or pass a callback function to `nextTick`    vue/valid-next-tick
+  32:12  warning  Either await the Promise or pass a callback function to `nextTick`    vue/valid-next-tick
+  33:13  warning  Either await the Promise or pass a callback function to `nextTick`    vue/valid-next-tick
+  34:17  warning  Either await the Promise or pass a callback function to `nextTick`    vue/valid-next-tick
+  35:18  warning  Either await the Promise or pass a callback function to `nextTick`    vue/valid-next-tick
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/array.vue
+  22:16  warning  A linebreak is required before ']'              vue/array-bracket-newline
+  26:7   warning  There should be no linebreak before ']'         vue/array-bracket-newline
+  31:11  warning  There should be a linebreak after this element  vue/array-element-newline
+  37:12  warning  There should be no space after '['              vue/array-bracket-spacing
+  37:20  warning  There should be no space before ']'             vue/array-bracket-spacing
+  38:17  warning  There should be no space after '['              vue/array-bracket-spacing
+  38:36  warning  There should be no space before ']'             vue/array-bracket-spacing
+  39:17  warning  There should be no space after '['              vue/array-bracket-spacing
+  39:21  warning  There should be no space before ']'             vue/array-bracket-spacing
+  40:17  warning  There should be no space after '['              vue/array-bracket-spacing
+  40:32  warning  There should be no space before ']'             vue/array-bracket-spacing
+  41:17  warning  There should be no space after '['              vue/array-bracket-spacing
+  41:45  warning  There should be no space before ']'             vue/array-bracket-spacing
+  42:17  warning  There should be no space after '['              vue/array-bracket-spacing
+  42:24  warning  There should be no space before ']'             vue/array-bracket-spacing
+  43:17  warning  There should be no space after '['              vue/array-bracket-spacing
+  43:33  warning  There should be no space before ']'             vue/array-bracket-spacing
+  56:16  warning  There should be no space after '['              array-bracket-spacing
+  56:25  warning  There should be no space before ']'             array-bracket-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/arrow-spacing.vue
+  6:25  warning  Missing space before =>  vue/arrow-spacing
+  6:28  warning  Missing space after =>   vue/arrow-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/block-spacing.vue
+   6:30  warning  Requires a space after '{'   vue/block-spacing
+   6:48  warning  Requires a space before '}'  vue/block-spacing
+  16:13  warning  Requires a space after '{'   block-spacing
+  16:32  warning  Requires a space before '}'  block-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/brace-style.vue
+  28:9  warning  Closing curly brace appears on the same line as the subsequent block           brace-style
+  34:9  warning  Closing curly brace appears on the same line as the subsequent block           brace-style
+  45:9  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  50:9  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  55:9  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  59:9  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  64:9  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  68:9  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/comma.vue
+  16:12  warning  Missing trailing comma         vue/comma-dangle
+  20:14  warning  A space is required after ','  vue/comma-spacing
+  20:16  warning  A space is required after ','  vue/comma-spacing
+  21:22  warning  A space is required after ','  vue/comma-spacing
+  21:31  warning  A space is required after ','  vue/comma-spacing
+  27:19  warning  Missing trailing comma         vue/comma-dangle
+  41:17  warning  A space is required after ','  comma-spacing
+  41:19  warning  A space is required after ','  comma-spacing
+  45:12  warning  Missing trailing comma         comma-dangle
+  47:25  warning  A space is required after ','  comma-spacing
+  47:34  warning  A space is required after ','  comma-spacing
+  51:19  warning  Missing trailing comma         comma-dangle
+  59:9   warning  ',' should be placed last      comma-style
+  59:9   warning  A space is required after ','  comma-spacing
+  60:9   warning  ',' should be placed last      comma-style
+  60:9   warning  A space is required after ','  comma-spacing
+  60:11  warning  Missing trailing comma         comma-dangle
+  64:9   warning  ',' should be placed last      comma-style
+  64:9   warning  A space is required after ','  comma-spacing
+  65:9   warning  ',' should be placed last      comma-style
+  65:9   warning  A space is required after ','  comma-spacing
+  65:18  warning  Missing trailing comma         comma-dangle
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/dot.vue
+  11:16  warning  ["k1"] is better written in dot notation     vue/dot-notation
+  11:32  warning  ["k_02"] is better written in dot notation   vue/dot-notation
+  34:15  warning  Expected dot to be on same line as property  dot-location
+  39:28  warning  ["k1"] is better written in dot notation     dot-notation
+  41:28  warning  ["k_02"] is better written in dot notation   dot-notation
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/eqeqeq.vue
+   4:16  warning  Expected '===' and instead saw '=='  vue/eqeqeq
+  17:28  warning  Expected '===' and instead saw '=='  eqeqeq
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/func-call-spacing.vue
+   5:26  warning  Unexpected whitespace between function name and paren  vue/func-call-spacing
+  14:17  warning  Unexpected whitespace between function name and paren  func-call-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/keyword-spacing.vue
+  13:9   warning  Expected space(s) after "if"        keyword-spacing
+  16:14  warning  Expected space(s) after "if"        keyword-spacing
+  19:14  warning  Expected space(s) after "if"        keyword-spacing
+  27:15  warning  Unexpected space(s) after "switch"  keyword-spacing
+  45:14  warning  Unexpected space(s) after "catch"   keyword-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/max-len.vue
+  23:1  error  This line has a comment length of 307. Maximum allowed is 200  vue/max-len
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/multiline-ternary.vue
+  11:11  warning  There should be no line break before or after '?'  vue/operator-linebreak
+  12:11  warning  There should be no line break before or after ':'  vue/operator-linebreak
+  21:11  warning  There should be no line break before or after '?'  vue/operator-linebreak
+  22:11  warning  There should be no line break before or after ':'  vue/operator-linebreak
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/no-irregular-whitespace.vue
+   7:19  error  Parsing error: control-character-in-input-stream  vue/no-parsing-error
+   7:20  error  Irregular whitespace not allowed                  vue/no-irregular-whitespace
+  17:22  error  Parsing error: control-character-in-input-stream  vue/no-parsing-error
+  19:17  error  Parsing error: control-character-in-input-stream  vue/no-parsing-error
+  19:18  error  Irregular whitespace not allowed                  vue/no-irregular-whitespace
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/object-shorthand.vue
+   5:38  warning  Expected property shorthand  vue/object-shorthand
+  41:9   warning  Expected property shorthand  object-shorthand
+  42:9   warning  Expected property shorthand  object-shorthand
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/object.vue
+   13:17  warning  A space is required after '{'                    vue/object-curly-spacing
+   13:43  warning  A space is required before '}'                   vue/object-curly-spacing
+   33:12  warning  A space is required after '{'                    vue/object-curly-spacing
+   33:38  warning  A space is required before '}'                   vue/object-curly-spacing
+   48:26  warning  Missing space before value for key 'opacity'     vue/key-spacing
+   49:25  warning  Extra space after key 'opacity'                  vue/key-spacing
+   82:14  warning  Missing space before value for key 'k1'          key-spacing
+   83:13  warning  Extra space after key 'k2'                       key-spacing
+   83:15  warning  Extra space before value for key 'k2'            key-spacing
+   85:15  warning  A space is required after '{'                    object-curly-spacing
+   85:16  warning  Expected property shorthand                      object-shorthand
+   85:22  warning  Expected property shorthand                      object-shorthand
+   85:35  warning  A space is required before '}'                   object-curly-spacing
+   96:21  warning  A space is required after '{'                    object-curly-spacing
+   96:26  warning  Missing space before value for key 'gp1'         key-spacing
+   96:35  warning  A space is required before '}'                   object-curly-spacing
+   97:21  warning  A space is required after '{'                    object-curly-spacing
+   97:26  warning  Missing space before value for key 'gp1'         key-spacing
+   97:41  warning  Missing space before value for key 'gp2'         key-spacing
+   97:48  warning  A space is required after '{'                    object-curly-spacing
+   97:54  warning  Missing space before value for key 'mini'        key-spacing
+   97:64  warning  Missing space before value for key 'num'         key-spacing
+   97:67  warning  A space is required before '}'                   object-curly-spacing
+   97:69  warning  A space is required before '}'                   object-curly-spacing
+   98:21  warning  A space is required after '{'                    object-curly-spacing
+   98:26  warning  Missing space before value for key 'gp1'         key-spacing
+   98:26  warning  A space is required after '{'                    object-curly-spacing
+   98:32  warning  Missing space before value for key 'key1'        key-spacing
+   98:41  warning  Missing space before value for key 'key2'        key-spacing
+   98:43  warning  A space is required before '}'                   object-curly-spacing
+   98:50  warning  Missing space before value for key 'gp2'         key-spacing
+   98:50  warning  A space is required after '{'                    object-curly-spacing
+   98:56  warning  Missing space before value for key 'key1'        key-spacing
+   98:65  warning  Missing space before value for key 'key2'        key-spacing
+   98:73  warning  Missing space before value for key 'obj'         key-spacing
+   98:73  warning  A space is required after '{'                    object-curly-spacing
+   98:79  warning  Missing space before value for key 'mini'        key-spacing
+   98:89  warning  Missing space before value for key 'num'         key-spacing
+   98:92  warning  A space is required before '}'                   object-curly-spacing
+   98:93  warning  A space is required before '}'                   object-curly-spacing
+   98:94  warning  A space is required before '}'                   object-curly-spacing
+  100:15  warning  Missing space before value for key 'gp1'         key-spacing
+  100:15  warning  A space is required after '{'                    object-curly-spacing
+  100:21  warning  Missing space before value for key 'key1'        key-spacing
+  100:30  warning  Missing space before value for key 'key2'        key-spacing
+  100:32  warning  A space is required before '}'                   object-curly-spacing
+  101:15  warning  Missing space before value for key 'gp2'         key-spacing
+  101:15  warning  A space is required after '{'                    object-curly-spacing
+  101:21  warning  Missing space before value for key 'key1'        key-spacing
+  101:30  warning  Missing space before value for key 'key2'        key-spacing
+  101:38  warning  Missing space before value for key 'obj'         key-spacing
+  101:38  warning  A space is required after '{'                    object-curly-spacing
+  101:44  warning  Missing space before value for key 'mini'        key-spacing
+  101:54  warning  Missing space before value for key 'num'         key-spacing
+  101:57  warning  A space is required before '}'                   object-curly-spacing
+  101:58  warning  A space is required before '}'                   object-curly-spacing
+  104:15  warning  Missing space before value for key 'gp1'         key-spacing
+  105:15  warning  Missing space before value for key 'gp2'         key-spacing
+  105:34  warning  A space is required after '{'                    object-curly-spacing
+  105:40  warning  Missing space before value for key 'mini'        key-spacing
+  105:50  warning  Missing space before value for key 'num'         key-spacing
+  105:53  warning  A space is required before '}'                   object-curly-spacing
+  106:15  warning  Missing space before value for key 'gp3'         key-spacing
+  106:15  warning  A space is required after '{'                    object-curly-spacing
+  106:21  warning  Missing space before value for key 'key1'        key-spacing
+  106:30  warning  Missing space before value for key 'key2'        key-spacing
+  106:38  warning  Missing space before value for key 'obj'         key-spacing
+  106:38  warning  A space is required after '{'                    object-curly-spacing
+  106:44  warning  Missing space before value for key 'mini'        key-spacing
+  106:54  warning  Missing space before value for key 'num'         key-spacing
+  106:57  warning  A space is required before '}'                   object-curly-spacing
+  106:58  warning  A space is required before '}'                   object-curly-spacing
+  111:13  warning  A space is required after '{'                    object-curly-spacing
+  111:37  warning  A space is required before '}'                   object-curly-spacing
+  126:10  warning  Expected a line break after this opening brace   object-curly-newline
+  126:31  warning  Expected a line break before this closing brace  object-curly-newline
+  128:23  warning  Expected a line break before this closing brace  object-curly-newline
+  128:23  warning  A space is required before '}'                   object-curly-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/strongly-recommended/attribute-hyphenation.vue
+  8:19  warning  Attribute 'myProp' must be hyphenated  vue/attribute-hyphenation
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/strongly-recommended/html-closing-bracket-newline.vue
+  11:9  warning  Expected no line breaks before closing bracket, but 1 line break found  vue/html-closing-bracket-newline
+  14:9  warning  Expected no line breaks before closing bracket, but 1 line break found  vue/html-closing-bracket-newline
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/strongly-recommended/html-end-tags.vue
+  13:3  warning  '<div>' should have end tag  vue/html-end-tags
+  14:5  warning  '<p>' should have end tag    vue/html-end-tags
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/strongly-recommended/html-quotes.vue
+   9:16  warning  Expected to be enclosed by double quotes  vue/html-quotes
+  10:16  warning  Expected to be enclosed by double quotes  vue/html-quotes
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/strongly-recommended/html-self-closing.vue
+   2:21  error    Unused eslint-disable directive (no problems were reported from 'vue/max-attributes-per-line')  vue/comment-directive
+   7:5   warning  Require self-closing on HTML void elements (<img>)                                              vue/html-self-closing
+   7:37  error    Parsing error: x-invalid-end-tag                                                                vue/no-parsing-error
+   8:5   warning  Require self-closing on HTML void elements (<br>)                                               vue/html-self-closing
+   8:9   error    Parsing error: x-invalid-end-tag                                                                vue/no-parsing-error
+   9:5   warning  Require self-closing on HTML void elements (<input>)                                            vue/html-self-closing
+   9:24  error    Parsing error: x-invalid-end-tag                                                                vue/no-parsing-error
+  12:5   warning  Disallow self-closing on HTML elements (<div/>)                                                 vue/html-self-closing
+  13:5   warning  Disallow self-closing on HTML elements (<span/>)                                                vue/html-self-closing
+  14:5   warning  Disallow self-closing on HTML elements (<p/>)                                                   vue/html-self-closing
+  17:5   warning  Require self-closing on Vue.js custom components (<my-component>)                               vue/html-self-closing
+  18:5   warning  Require self-closing on Vue.js custom components (<user-profile>)                               vue/html-self-closing
+  22:7   warning  Require self-closing on SVG elements (<circle>)                                                 vue/html-self-closing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/strongly-recommended/max-attributes-per-line.vue
+  5:10  warning  Expected a linebreak before this attribute           vue/first-attribute-linebreak
+  5:16  warning  'b' should be on a new line                          vue/max-attributes-per-line
+  5:22  warning  'c' should be on a new line                          vue/max-attributes-per-line
+  5:28  warning  'd' should be on a new line                          vue/max-attributes-per-line
+  6:1   warning  Expected indentation of 9 spaces but found 6 spaces  vue/html-indent
+  6:13  warning  'fff' should be on a new line                        vue/max-attributes-per-line
+  6:23  warning  'xx' should be on a new line                         vue/max-attributes-per-line
+  7:1   warning  Expected indentation of 9 spaces but found 6 spaces  vue/html-indent
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/strongly-recommended/multiline-html-element-content-newline.vue
+  56:10  warning  Expected 1 line break after opening tag (`<div>`), but no line breaks found    vue/multiline-html-element-content-newline
+  57:14  warning  Expected 1 line break before closing tag (`</div>`), but no line breaks found  vue/multiline-html-element-content-newline
+  59:10  warning  Expected 1 line break after opening tag (`<div>`), but no line breaks found    vue/multiline-html-element-content-newline
+  65:6   warning  Expected 1 line break after opening tag (`<div>`), but no line breaks found    vue/multiline-html-element-content-newline
+  65:25  warning  Expected 1 line break before closing tag (`</div>`), but no line breaks found  vue/multiline-html-element-content-newline
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/strongly-recommended/prop-name-casing.vue
+  13:7  error  Prop "greeting-text" is not in camelCase  vue/prop-name-casing
+  14:7  error  Prop "greeting_text" is not in camelCase  vue/prop-name-casing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/strongly-recommended/v-bind-style.vue
+  5:10  warning  Unexpected 'v-bind' before ':'  vue/v-bind-style
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/strongly-recommended/v-on-style.vue
+  4:10  warning  Expected '@' instead of 'v-on:'  vue/v-on-style
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/strongly-recommended/v-slot-style.vue
+   7:19  warning  Expected 'v-slot' instead of '#default'        vue/v-slot-style
+  17:17  warning  Expected 'v-slot' instead of 'v-slot:default'  vue/v-slot-style
+  22:17  warning  Expected 'v-slot' instead of '#default'        vue/v-slot-style
+  23:17  warning  Expected 'v-slot:one' instead of '#one'        vue/v-slot-style
+  24:17  warning  Expected 'v-slot:two' instead of '#two'        vue/v-slot-style
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/test/es6.js
+   5:1   error    Imported module should be assigned                   import/no-unassigned-import
+   5:1   warning  Unexpected empty named import block                  import/no-empty-named-blocks
+   5:16  error    Unable to resolve path to module 'mod'               import/no-unresolved
+   5:16  warning  'mod' imported multiple times                        import/no-duplicates
+   6:1   warning  Unexpected empty named import block                  import/no-empty-named-blocks
+   6:8   error    'Default' is defined but never used                  no-unused-vars
+   6:25  error    Unable to resolve path to module 'mod'               import/no-unresolved
+   6:25  warning  'mod' imported multiple times                        import/no-duplicates
+  12:1   warning  Unexpected var, use let or const instead             no-var
+  13:1   warning  Unexpected var, use let or const instead             no-var
+  24:7   error    'func' is assigned a value but never used            no-unused-vars
+  25:24  error    Identifier 'category_alias' is not in camel case     camelcase
+  25:24  error    'category_alias' is assigned a value but never used  no-unused-vars
+  25:43  error    'query' is not defined                               no-undef
+  26:11  error    Identifier 'category_id2' is not in camel case       camelcase
+  26:28  error    Identifier 'other_props' is not in camel case        camelcase
+  26:28  error    'other_props' is assigned a value but never used     no-unused-vars
+  26:44  error    'query' is not defined                               no-undef
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/test/vue2.vue
+  11:12  warning  Unexpected 'v-bind' before ':'                            vue/v-bind-style
+  20:12  error    `style` attributes are forbidden                          vue/no-static-inline-styles
+  21:12  error    Static inline `style` are forbidden                       vue/no-static-inline-styles
+  22:12  error    Static inline `style` are forbidden                       vue/no-static-inline-styles
+  23:39  error    Static inline `style` are forbidden                       vue/no-static-inline-styles
+  32:3   error    Imported module should be assigned                        import/no-unassigned-import
+  32:3   warning  Unexpected empty named import block                       import/no-empty-named-blocks
+  32:18  error    Unable to resolve path to module 'mod'                    import/no-unresolved
+  32:18  warning  'mod' imported multiple times                             import/no-duplicates
+  33:3   warning  Unexpected empty named import block                       import/no-empty-named-blocks
+  33:10  error    'Default' is defined but never used                       no-unused-vars
+  33:27  error    Unable to resolve path to module 'mod'                    import/no-unresolved
+  33:27  warning  'mod' imported multiple times                             import/no-duplicates
+  42:18  error    Boolean prop should only be defaulted to false            vue/no-boolean-default
+  50:5   warning  `data` property in component must be a function           vue/no-shared-component-data
+  51:7   error    'foo' of data found, but never used                       vue/no-unused-properties
+  51:12  warning  Strings must use doublequote                              quotes
+  59:11  error    You should not use an arrow function to define a watcher  vue/no-arrow-functions-in-watch
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/uncategorized/block-tag-newline.vue
+   2:11  warning  Expected 1 line break after '<template>', but 3 line breaks found     vue/block-tag-newline
+   8:1   warning  More than 2 blank lines not allowed                                   @stylistic/no-multiple-empty-lines
+  12:9   warning  Expected 1 line break  before '</template>', but 3 line breaks found  vue/block-tag-newline
+  17:9   warning  A line break is required after '<script>'                             vue/block-tag-newline
+  17:24  error    Required name property is not set                                     vue/require-name-property
+  17:26  warning  Missing whitespace after semicolon                                    semi-spacing
+  17:27  warning  A line break is required before '</script>'                           vue/block-tag-newline
+  19:1   warning  `<style>` is empty. Empty block is not allowed                        vue/no-empty-component-block
+  21:11  warning  A line break is required after '<my-block>'                           vue/block-tag-newline
+  21:24  warning  A line break is required before '</my-block>'                         vue/block-tag-newline
+  23:1   warning  Too many blank lines at the end of file. Max of 1 allowed             @stylistic/no-multiple-empty-lines
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/uncategorized/html-comment-content-newline.vue
+  12:9   warning  Unexpected line breaks after '<!--'                                            vue/html-comment-content-newline
+  13:25  warning  Unexpected line breaks before '-->'                                            vue/html-comment-content-newline
+  15:9   warning  Expected line break after '<!--'                                               vue/html-comment-content-newline
+  16:14  warning  Expected line break before '-->'                                               vue/html-comment-content-newline
+  18:10  warning  Expected 1 line break after opening tag (`<div>`), but no line breaks found    vue/multiline-html-element-content-newline
+  18:14  warning  Expected line break after '<!--'                                               vue/html-comment-content-newline
+  19:14  warning  Expected line break before '-->'                                               vue/html-comment-content-newline
+  19:18  warning  Expected 1 line break before closing tag (`</div>`), but no line breaks found  vue/multiline-html-element-content-newline
+  22:11  warning  Expected line break after '<!--'                                               vue/html-comment-content-newline
+  23:7   warning  Expected relative indentation of 2 spaces but found 4 spaces                   vue/html-comment-indent
+  23:18  warning  Expected line break before '-->'                                               vue/html-comment-content-newline
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/uncategorized/html-comment-content-spacing.vue
+  13:7   warning  Expected space after '<!--'  vue/html-comment-content-spacing
+  13:12  warning  Expected space before '-->'  vue/html-comment-content-spacing
+  14:7   warning  Expected space after '<!--'  vue/html-comment-content-spacing
+  14:14  warning  Expected space before '-->'  vue/html-comment-content-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/uncategorized/html-comment-indent.vue
+  21:5  warning  Expected relative indentation of 2 spaces but found 0 spaces     vue/html-comment-indent
+  22:5  warning  Expected relative indentation of 2 spaces but found 4 spaces     vue/html-comment-indent
+  26:5  warning  Expected relative indentation of 0 spaces but found 2 spaces     vue/html-comment-indent
+  28:7  warning  Expected relative indentation of 2 spaces but found 0 spaces     vue/html-comment-indent
+  29:1  warning  Expected base point indentation of 6 spaces, but found 4 spaces  vue/html-comment-indent
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/uncategorized/new-line-between-multi-line-property.vue
+  22:1  warning  More than 2 blank lines not allowed                        @stylistic/no-multiple-empty-lines
+  51:1  warning  Too many blank lines at the end of file. Max of 1 allowed  @stylistic/no-multiple-empty-lines
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/uncategorized/no-boolean-default.vue
+  10:18  error  Boolean prop should only be defaulted to false  vue/no-boolean-default
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/uncategorized/no-static-inline-styles.vue
+  4:10  error  `style` attributes are forbidden     vue/no-static-inline-styles
+  5:10  error  Static inline `style` are forbidden  vue/no-static-inline-styles
+  6:10  error  Static inline `style` are forbidden  vue/no-static-inline-styles
+  7:37  error  Static inline `style` are forbidden  vue/no-static-inline-styles
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/uncategorized/no-unsupported-features.vue
+   8:13  error  'v-model' directives require no argument                              vue/no-v-model-argument
+   8:21  error  Argument on `v-model` is not supported until Vue.js "3.0.0"           vue/no-unsupported-features
+  10:3   error  The template root requires exactly one element                        vue/no-multiple-template-root
+  10:12  error  'v-model' directives don't support the modifier 'foo'                 vue/no-custom-modifiers-on-v-model
+  10:12  error  'v-model' directives don't support the modifier 'bar'                 vue/no-custom-modifiers-on-v-model
+  10:20  error  Custom modifiers on `v-model` are not supported until Vue.js "3.0.0"  vue/no-unsupported-features
+  10:24  error  Custom modifiers on `v-model` are not supported until Vue.js "3.0.0"  vue/no-unsupported-features
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/uncategorized/no-useless-mustaches.vue
+  4:5  warning  Unexpected mustache interpolation with a string literal value  vue/no-useless-mustaches
+  5:5  warning  Unexpected mustache interpolation with a string literal value  vue/no-useless-mustaches
+  6:5  warning  Unexpected mustache interpolation with a string literal value  vue/no-useless-mustaches
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/uncategorized/no-useless-v-bind.vue
+  4:10  warning  Unexpected `v-bind` with a string literal value  vue/no-useless-v-bind
+  5:10  warning  Unexpected `v-bind` with a string literal value  vue/no-useless-v-bind
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/uncategorized/prefer-separate-static-class.vue
+  4:10  warning  Unexpected `v-bind` with a string literal value                      vue/no-useless-v-bind
+  4:18  warning  Static class "static-class" should be in a static `class` attribute  vue/prefer-separate-static-class
+  5:20  warning  Static class "static-class" should be in a static `class` attribute  vue/prefer-separate-static-class
+  6:19  warning  Static class "static-class" should be in a static `class` attribute  vue/prefer-separate-static-class
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/uncategorized/v-on-handler-style.vue
+  12:21  warning  Prefer inline handler over method handler in v-on   vue/v-on-handler-style
+  13:21  warning  Prefer inline handler over inline function in v-on  vue/v-on-handler-style
+  14:21  warning  Prefer inline handler over inline function in v-on  vue/v-on-handler-style
+
+✖ 341 problems (73 errors, 268 warnings)
+  0 errors and 242 warnings potentially fixable with the `--fix` option.
+

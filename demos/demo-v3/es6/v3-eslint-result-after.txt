@@ -1,0 +1,129 @@
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/layout-formatting/no-extra-parens-01.js
+   9:7   warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  11:5   warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  13:11  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  15:6   warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/layout-formatting/no-extra-parens-02.js
+  12:10  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  16:14  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  16:24  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  19:6   warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  21:10  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  21:20  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/layout-formatting/no-extra-parens-03.js
+  7:10  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  8:9   warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  9:5   warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/layout-formatting/no-extra-parens-04.js
+   8:1   warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  10:1   warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  12:7   warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  14:13  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/layout-formatting/no-extra-parens-05.js
+  10:16  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/layout-formatting/no-extra-parens-06.js
+  10:16  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/layout-formatting/no-extra-parens-07.js
+  10:1  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  12:5  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  14:7  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/layout-formatting/no-extra-parens-08.js
+   8:13  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  10:14  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  12:1   warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/layout-formatting/no-extra-parens-09.js
+  10:13  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  12:13  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  14:13  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  16:14  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/layout-formatting/no-extra-parens-10.js
+   8:43  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+   9:28  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  10:23  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/layout-formatting/no-extra-parens-11.js
+  6:5  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+  7:9  warning  Unnecessary parentheses around expression  @stylistic/no-extra-parens
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/layout-formatting/no-tabs.js
+   9:7   error  Unexpected tab character  no-tabs
+  11:3   error  Unexpected tab character  no-tabs
+  14:15  error  Unexpected tab character  no-tabs
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/layout-formatting/object-curly-newline.js
+  22:9   warning  Unexpected line break after this opening brace   object-curly-newline
+  24:10  warning  Expected a line break after this opening brace   object-curly-newline
+  25:11  warning  Expected a line break before this closing brace  object-curly-newline
+  49:5   warning  Expected a line break after this opening brace   object-curly-newline
+  50:4   warning  Expected a line break before this closing brace  object-curly-newline
+  66:8   warning  Expected a line break after this opening brace   object-curly-newline
+  67:14  warning  Expected a line break before this closing brace  object-curly-newline
+  70:8   warning  Expected a line break after this opening brace   object-curly-newline
+  70:14  warning  Expected a line break before this closing brace  object-curly-newline
+  72:15  warning  Expected a line break before this closing brace  object-curly-newline
+  73:8   warning  Expected a line break after this opening brace   object-curly-newline
+  73:21  warning  Expected a line break before this closing brace  object-curly-newline
+  74:8   warning  Expected a line break after this opening brace   object-curly-newline
+  75:8   warning  Expected a line break before this closing brace  object-curly-newline
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/possible-problems/array-callback-return-01.js
+  13:45  error  Array.prototype.reduce() expects a return value from arrow function                   array-callback-return
+  17:35  error  Array.from() expects a value to be returned at the end of arrow function              array-callback-return
+  23:27  error  Array.prototype.filter() expects a value to be returned at the end of arrow function  array-callback-return
+  33:3   error  Array.prototype.map() expects a return value from function                            array-callback-return
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/possible-problems/array-callback-return-02.js
+  12:3   error  Array.prototype.forEach() expects no useless return value from function        array-callback-return
+  17:5   error  Array.prototype.forEach() expects no useless return value from function        array-callback-return
+  22:18  error  Array.prototype.forEach() expects no useless return value from arrow function  array-callback-return
+  25:3   error  Array.prototype.forEach() expects no useless return value from arrow function  array-callback-return
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/suggestions/camelcase.js
+  15:8   error  Identifier 'aa_hello' is not in camel case                    camelcase
+  16:7   error  Identifier 'my_favorite_color' is not in camel case           camelcase
+  21:3   error  Identifier 'my_pref' is not in camel case                     camelcase
+  24:5   error  Identifier 'my_pref' is not in camel case                     camelcase
+  30:22  error  Identifier 'category_alias' is not in camel case              camelcase
+  31:9   error  Identifier 'category_id2' is not in camel case                camelcase
+  31:26  error  Identifier 'other_props' is not in camel case                 camelcase
+  35:10  error  Identifier 'snake_cased' is not in camel case                 camelcase
+  36:8   error  Identifier 'default_import' is not in camel case              camelcase
+  37:13  error  Identifier 'namespaced_import' is not in camel case           camelcase
+  42:10  error  Identifier 'UNSAFE_componentWillMount2' is not in camel case  camelcase
+  43:10  error  Identifier 'test_componentWillMount' is not in camel case     camelcase
+  44:10  error  Identifier 'test_componentWill2' is not in camel case         camelcase
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/suggestions/new-cap.js
+  46:18  error  A constructor name should not start with a lowercase letter  new-cap
+  49:17  error  A constructor name should not start with a lowercase letter  new-cap
+  52:18  error  A constructor name should not start with a lowercase letter  new-cap
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/suggestions/no-unused-expressions.js
+  13:1  error  Expected an assignment or function call and instead saw an expression  no-unused-expressions
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/suggestions/no-var.js
+  2:1  warning  Unexpected var, use let or const instead  no-var
+  3:1  warning  Unexpected var, use let or const instead  no-var
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/test/import.js
+   9:1   warning  Unexpected empty named import block  import/no-empty-named-blocks
+   9:16  warning  'mod' imported multiple times        import/no-duplicates
+  10:1   warning  Unexpected empty named import block  import/no-empty-named-blocks
+  10:25  warning  'mod' imported multiple times        import/no-duplicates
+
+✖ 82 problems (28 errors, 54 warnings)
+  0 errors and 52 warnings potentially fixable with the `--fix` option.
+
+
+[@stylistic/eslint-plugin]: You are using deprecated option("enforceForArrowConditionals") in "no-extra-parens", please use "ignoredNodes" instead.
+[@stylistic/eslint-plugin]: You are using deprecated option("enforceForNewInMemberExpressions") in "no-extra-parens", please use "ignoredNodes" instead.

@@ -1,0 +1,999 @@
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/demo/import-demo.ts
+  15:1  warning  Prefer using a top-level type-only import instead of inline type specifiers  import/consistent-type-specifier-style
+  16:1  warning  Prefer using a top-level type-only import instead of inline type specifiers  import/consistent-type-specifier-style
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/block-spacing.ts
+  13:16  warning  Requires a space after '{'   block-spacing
+  13:29  warning  Requires a space before '}'  block-spacing
+  14:20  warning  Requires a space before '}'  block-spacing
+  15:16  warning  Requires a space after '{'   block-spacing
+  20:10  warning  Requires a space after '{'   block-spacing
+  20:24  warning  Requires a space before '}'  block-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/brace-style.ts
+  12:1  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  17:1  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  22:1  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  24:1  warning  Closing curly brace appears on the same line as the subsequent block           brace-style
+  25:1  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  30:1  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  32:3  warning  Opening curly brace does not appear on the same line as controlling statement  brace-style
+  39:1  warning  Closing curly brace appears on the same line as the subsequent block           brace-style
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/comma-dangle.ts
+  23:15  warning  Unexpected trailing comma                                                                                                                                           comma-dangle
+  26:4   warning  Unexpected trailing comma                                                                                                                                           comma-dangle
+  30:4   warning  Missing trailing comma                                                                                                                                              comma-dangle
+  37:14  warning  Missing trailing comma                                                                                                                                              comma-dangle
+  40:36  warning  Unexpected trailing comma                                                                                                                                           comma-dangle
+  44:14  warning  Missing trailing comma                                                                                                                                              comma-dangle
+  49:18  warning  Unexpected trailing comma                                                                                                                                           comma-dangle
+  52:9   warning  Unexpected trailing comma                                                                                                                                           comma-dangle
+  53:13  warning  Unexpected trailing comma                                                                                                                                           comma-dangle
+  57:10  warning  Unexpected trailing comma                                                                                                                                           comma-dangle
+  62:12  warning  Unexpected trailing comma                                                                                                                                           comma-dangle
+  70:1   error    Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/comma-spacing.ts
+  18:13  warning  There should be no space before ','                                   comma-spacing
+  18:13  warning  A space is required after ','                                         comma-spacing
+  19:14  warning  There should be no space before ','                                   comma-spacing
+  20:25  warning  There should be no space before ','                                   comma-spacing
+  20:25  warning  A space is required after ','                                         comma-spacing
+  21:7   warning  There should be no space before ','                                   comma-spacing
+  21:7   warning  A space is required after ','                                         comma-spacing
+  22:11  warning  There should be no space before ','                                   comma-spacing
+  22:11  warning  A space is required after ','                                         comma-spacing
+  23:16  warning  There should be no space before ','                                   comma-spacing
+  23:16  warning  A space is required after ','                                         comma-spacing
+  24:3   warning  There should be no space before ','                                   comma-spacing
+  24:3   warning  A space is required after ','                                         comma-spacing
+  26:13  warning  There should be no space before ','                                   comma-spacing
+  26:13  warning  A space is required after ','                                         comma-spacing
+  26:22  warning  There should be no space before ','                                   comma-spacing
+  27:5   error    Variable name `bax` must have one of the following prefixes: is, has  @typescript-eslint/naming-convention
+  28:14  warning  There should be no space before ','                                   comma-spacing
+  28:14  warning  A space is required after ','                                         comma-spacing
+  29:14  warning  There should be no space before ','                                   comma-spacing
+  29:15  warning  A space is required after ','                                         comma-spacing
+  30:16  warning  There should be no space before ','                                   comma-spacing
+  30:16  warning  A space is required after ','                                         comma-spacing
+  32:12  warning  There should be no space before ','                                   comma-spacing
+  32:12  warning  A space is required after ','                                         comma-spacing
+  32:24  warning  There should be no space before ','                                   comma-spacing
+  32:24  warning  A space is required after ','                                         comma-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/func-call-spacing.ts
+  12:5  warning  Unexpected whitespace between function name and paren  func-call-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/indent.ts
+   4:1  warning  Unused eslint-disable directive (no problems were reported from 'no-undefined')
+  18:1  warning  Expected indentation of 2 spaces but found 4                                     indent
+  19:1  warning  Expected indentation of 4 spaces but found 8                                     indent
+  20:1  warning  Expected indentation of 4 spaces but found 8                                     indent
+  21:1  warning  Expected indentation of 6 spaces but found 12                                    indent
+  22:1  warning  Expected indentation of 4 spaces but found 8                                     indent
+  23:1  warning  Expected indentation of 2 spaces but found 4                                     indent
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/key-spacing.ts
+  10:18  warning  Extra space after key 'foo'               key-spacing
+  14:19  warning  Missing space before value for key 'foo'  key-spacing
+  20:6   warning  Extra space before value for key 'bat'    key-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/no-extra-parens.ts
+  8:1  error  Inline configuration for rule "no-extra-parens" is invalid:
+	Value ["all",{"nestedConditionalExpressions":true}] should NOT have more than 1 items.
+	Value {"nestedConditionalExpressions":true} should NOT have additional properties.
+		Unexpected property "nestedConditionalExpressions". Expected properties: "conditionalAssign", "ternaryOperandBinaryExpressions", "nestedBinaryExpressions", "returnAssign", "ignoreJSX", "enforceForArrowConditionals", "enforceForSequenceExpressions", "enforceForNewInMemberExpressions", "enforceForFunctionPrototypeMethods", "allowParensAfterCommentPattern".
+	Value ["all",{"nestedConditionalExpressions":true}] should match some schema in anyOf.
+  no-extra-parens
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/no-extra-semi.ts
+   8:13  warning  Unnecessary semicolon  no-extra-semi
+   8:14  warning  Unnecessary semicolon  no-extra-semi
+   8:15  warning  Unnecessary semicolon  no-extra-semi
+  12:2   warning  Unnecessary semicolon  no-extra-semi
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/no-type-alias.ts
+    4:1   warning  Unused eslint-disable directive (no problems were reported from 'no-undefined')
+   16:13  error    Type aliases are not allowed                                                     @typescript-eslint/no-type-alias
+   17:12  error    Type aliases are not allowed                                                     @typescript-eslint/no-type-alias
+  103:18  error    Aliases in intersection types are not allowed                                    @typescript-eslint/no-type-alias
+  103:27  error    Aliases in intersection types are not allowed                                    @typescript-eslint/no-type-alias
+  113:21  error    Type callbacks are not allowed                                                   @typescript-eslint/no-type-alias
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/semi.ts
+  11:22  warning  Missing semicolon                                               semi
+  13:8   error    Unsafe member access .method on a type that cannot be resolved  @typescript-eslint/no-unsafe-member-access
+  15:2   warning  Missing semicolon                                               semi
+  20:17  warning  Missing semicolon                                               semi
+  22:24  warning  Missing semicolon                                               semi
+  24:28  warning  Missing semicolon                                               semi
+  27:10  warning  Missing semicolon                                               semi
+  28:23  warning  Missing semicolon                                               semi
+  29:24  warning  Missing semicolon                                               semi
+  36:3   error    Missing return type on function                                 @typescript-eslint/explicit-module-boundary-types
+  42:50  warning  Missing semicolon                                               semi
+  43:67  warning  Missing semicolon                                               semi
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/space-before-blocks.ts
+  23:13  warning  Missing space before opening brace  space-before-blocks
+  27:7   warning  Missing space before opening brace  space-before-blocks
+  31:8   warning  Missing space before opening brace  space-before-blocks
+  35:16  warning  Missing space before opening brace  space-before-blocks
+  39:10  warning  Missing space before opening brace  space-before-blocks
+  40:16  warning  Missing space before opening brace  space-before-blocks
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/space-before-function-paren.ts
+  14:13  warning  Unexpected space before function parentheses  space-before-function-paren
+  18:19  warning  Unexpected space before function parentheses  space-before-function-paren
+  22:23  warning  Unexpected space before function parentheses  space-before-function-paren
+  27:14  warning  Unexpected space before function parentheses  space-before-function-paren
+  33:6   warning  Unexpected space before function parentheses  space-before-function-paren
+  46:16  warning  Missing space before function parentheses     space-before-function-paren
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/space-infix-ops.ts
+  17:2   warning  Operator '+' must be spaced  space-infix-ops
+  19:2   warning  Operator '+' must be spaced  space-infix-ops
+  21:3   warning  Operator '+' must be spaced  space-infix-ops
+  23:2   warning  Operator '?' must be spaced  space-infix-ops
+  23:4   warning  Operator ':' must be spaced  space-infix-ops
+  25:8   warning  Operator '=' must be spaced  space-infix-ops
+  27:8   warning  Operator '=' must be spaced  space-infix-ops
+  27:12  warning  Operator '=' must be spaced  space-infix-ops
+  29:15  warning  Operator '=' must be spaced  space-infix-ops
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/class-methods-use-this.ts
+  103:11  error  Private class member 'privateMethod' is defined but never used    @typescript-eslint/no-unused-private-class-members
+  104:11  error  Private class member 'privateProperty' is defined but never used  @typescript-eslint/no-unused-private-class-members
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/default-param-last.ts
+  11:12  error  Default parameters should be last                   @typescript-eslint/default-param-last
+  12:23  error  Default parameters should be last                   @typescript-eslint/default-param-last
+  13:23  error  Default parameters should be last                   @typescript-eslint/default-param-last
+  17:5   error  Default parameters should be last                   @typescript-eslint/default-param-last
+  18:13  error  Private class member 'b' is defined but never used  @typescript-eslint/no-unused-private-class-members
+  24:5   error  Default parameters should be last                   @typescript-eslint/default-param-last
+  25:13  error  Private class member 'b' is defined but never used  @typescript-eslint/no-unused-private-class-members
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/dot-notation.ts
+   7:11  error    Class Property name `priv_prop` must match one of the following formats: strictCamelCase       @typescript-eslint/naming-convention
+   7:11  error    Private class member 'priv_prop' is defined but never used                                     @typescript-eslint/no-unused-private-class-members
+   8:13  error    Class Property name `protected_prop` must match one of the following formats: strictCamelCase  @typescript-eslint/naming-convention
+  13:3   warning  ["priv_prop"] is better written in dot notation                                                @typescript-eslint/dot-notation
+  14:3   warning  ["protected_prop"] is better written in dot notation                                           @typescript-eslint/dot-notation
+  15:3   warning  ["hello"] is better written in dot notation                                                    @typescript-eslint/dot-notation
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-array-constructor.ts
+  5:14  warning  The array literal notation [] is preferable  @typescript-eslint/no-array-constructor
+  6:14  warning  The array literal notation [] is preferable  @typescript-eslint/no-array-constructor
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-dupe-class-members.ts
+  9:3  error  Duplicate name 'foo'  @typescript-eslint/no-dupe-class-members
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-empty-function.ts
+  15:36  error  Unexpected empty method 'greet'  @typescript-eslint/no-empty-function
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-implied-eval.ts
+   9:12  error  Implied eval. Consider passing a function                                           @typescript-eslint/no-implied-eval
+  11:13  error  Implied eval. Consider passing a function                                           @typescript-eslint/no-implied-eval
+  13:1   error  Unsafe call of a type that could not be resolved                                    @typescript-eslint/no-unsafe-call
+  13:14  error  Implied eval. Consider passing a function                                           @typescript-eslint/no-implied-eval
+  15:1   error  Unsafe call of a type that could not be resolved                                    @typescript-eslint/no-unsafe-call
+  15:12  error  Implied eval. Consider passing a function                                           @typescript-eslint/no-implied-eval
+  17:19  error  Implied eval. Consider passing a function                                           @typescript-eslint/no-implied-eval
+  19:20  error  Implied eval. Consider passing a function                                           @typescript-eslint/no-implied-eval
+  22:12  error  Implied eval. Consider passing a function                                           @typescript-eslint/no-implied-eval
+  27:12  error  Implied eval. Consider passing a function                                           @typescript-eslint/no-implied-eval
+  27:12  error  Unsafe argument of type error typed assigned to a parameter of type `TimerHandler`  @typescript-eslint/no-unsafe-argument
+  29:12  error  Implied eval. Do not use the Function constructor to create functions               @typescript-eslint/no-implied-eval
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-loop-func.ts
+  9:14  error  Function declared in a loop contains unsafe references to variable(s) 'i'  @typescript-eslint/no-loop-func
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-loss-of-precision.ts
+   5:20  error  This number literal will lose precision at runtime  @typescript-eslint/no-loss-of-precision
+   9:22  error  This number literal will lose precision at runtime  @typescript-eslint/no-loss-of-precision
+  10:22  error  This number literal will lose precision at runtime  @typescript-eslint/no-loss-of-precision
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-redeclare.ts
+  12:7  error  'x' is already defined  @typescript-eslint/no-redeclare
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-shadow.ts
+  20:9   error  'age' is already declared in the upper scope on line 17 column 7  @typescript-eslint/no-shadow
+  26:10  error  'Foo' is already declared in the upper scope on line 27 column 6  @typescript-eslint/no-shadow
+  26:17  error  Type aliases are not allowed                                      @typescript-eslint/no-type-alias
+  27:12  error  Type aliases are not allowed                                      @typescript-eslint/no-type-alias
+  30:5   error  Unnecessary conditional, value is always truthy                   @typescript-eslint/no-unnecessary-condition
+  31:9   error  'b' is already declared in the upper scope on line 34 column 10   @typescript-eslint/no-shadow
+  39:12  error  Type aliases are not allowed                                      @typescript-eslint/no-type-alias
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-unused-expressions.ts
+   6:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/naming-convention')
+  17:1  error    Expected an assignment or function call and instead saw an expression                                    @typescript-eslint/no-unused-expressions
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-unused-private-class-members.ts
+  8:11  error  Private class member 'bar' is defined but never used  @typescript-eslint/no-unused-private-class-members
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-use-before-define.ts
+   8:13  error  'myVar' was used before it was defined                                            @typescript-eslint/no-use-before-define
+  18:11  error  'Foo' was used before it was defined                                              @typescript-eslint/no-use-before-define
+  19:7   error  Unsafe assignment of an error typed value                                         @typescript-eslint/no-unsafe-assignment
+  19:11  error  'Foo' was used before it was defined                                              @typescript-eslint/no-use-before-define
+  21:3   error  Enum Member name `FOO` must match one of the following formats: StrictPascalCase  @typescript-eslint/naming-convention
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/only-throw-error.ts
+   4:1  warning  Unused eslint-disable directive (no problems were reported from 'no-undefined')
+  37:7  error    Expected an error object to be thrown                                            @typescript-eslint/only-throw-error
+  39:7  error    Expected an error object to be thrown                                            @typescript-eslint/only-throw-error
+  41:7  error    Do not throw undefined                                                           @typescript-eslint/only-throw-error
+  46:7  error    Expected an error object to be thrown                                            @typescript-eslint/only-throw-error
+  56:7  error    Expected an error object to be thrown                                            @typescript-eslint/only-throw-error
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/prefer-promise-reject-errors.ts
+  29:1   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
+  32:1   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
+  34:34  error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
+  38:3   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
+  42:1   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
+  45:1   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/array-type.ts
+  11:10  warning  Array type using 'Readonly<string[]>' is forbidden. Use 'readonly string[]' instead     @typescript-eslint/array-type
+  13:10  warning  Array type using 'Array<string>' is forbidden. Use 'string[]' instead                   @typescript-eslint/array-type
+  14:10  warning  Array type using 'ReadonlyArray<string>' is forbidden. Use 'readonly string[]' instead  @typescript-eslint/array-type
+  15:19  warning  Array type using 'Array<string>' is forbidden. Use 'string[]' instead                   @typescript-eslint/array-type
+  17:10  warning  Array type using 'Array<T>' is forbidden. Use 'T[]' instead                             @typescript-eslint/array-type
+  18:10  warning  Array type using 'Array<T>' is forbidden. Use 'T[]' instead                             @typescript-eslint/array-type
+  19:10  warning  Array type using 'Array<T>' is forbidden. Use 'T[]' instead                             @typescript-eslint/array-type
+  27:10  warning  Array type using 'Array<MyType>' is forbidden. Use 'MyType[]' instead                   @typescript-eslint/array-type
+  28:10  warning  Array type using 'Array<string>' is forbidden. Use 'string[]' instead                   @typescript-eslint/array-type
+  29:10  warning  Array type using 'ReadonlyArray<string>' is forbidden. Use 'readonly string[]' instead  @typescript-eslint/array-type
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/ban-tslint-comment.ts
+   4:1   warning  tslint comment detected: "/* tslint:disable */"                              @typescript-eslint/ban-tslint-comment
+   5:1   warning  tslint comment detected: "/* tslint:enable */"                               @typescript-eslint/ban-tslint-comment
+   6:1   warning  tslint comment detected: "/* tslint:disable:rule1 rule2 rule3... */"         @typescript-eslint/ban-tslint-comment
+   7:1   warning  tslint comment detected: "/* tslint:enable:rule1 rule2 rule3... */"          @typescript-eslint/ban-tslint-comment
+   8:1   warning  tslint comment detected: "// tslint:disable-next-line"                       @typescript-eslint/ban-tslint-comment
+   9:1   error    Unsafe call of a type that could not be resolved                             @typescript-eslint/no-unsafe-call
+   9:13  warning  tslint comment detected: "// tslint:disable-line"                            @typescript-eslint/ban-tslint-comment
+  10:1   warning  tslint comment detected: "// tslint:disable-next-line:rule1 rule2 rule3..."  @typescript-eslint/ban-tslint-comment
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/consistent-generic-constructors.ts
+   8:7   warning  The generic type arguments should be specified as part of the type annotation  @typescript-eslint/consistent-generic-constructors
+   9:7   error    Unsafe assignment of an error typed value                                      @typescript-eslint/no-unsafe-assignment
+   9:34  error    Unsafe construction of a type that could not be resolved                       @typescript-eslint/no-unsafe-call
+  10:7   warning  The generic type arguments should be specified as part of the type annotation  @typescript-eslint/consistent-generic-constructors
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/consistent-indexed-object-style.ts
+   9:1   warning  A record is preferred over an index signature  @typescript-eslint/consistent-indexed-object-style
+  13:27  warning  A record is preferred over an index signature  @typescript-eslint/consistent-indexed-object-style
+  17:19  warning  A record is preferred over an index signature  @typescript-eslint/consistent-indexed-object-style
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/consistent-type-assertions.ts
+  15:11  error  Always prefer const x: T = { ... }    @typescript-eslint/consistent-type-assertions
+  18:10  error  Always prefer const x: T = { ... }    @typescript-eslint/consistent-type-assertions
+  21:11  error  Always prefer const x: T[] = [ ... ]  @typescript-eslint/consistent-type-assertions
+  24:10  error  Always prefer const x: T[] = [ ... ]  @typescript-eslint/consistent-type-assertions
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/consistent-type-definitions.ts
+  12:10  error  Type aliases are not allowed                                                                                                                                                                                                                                                                                                                                                               @typescript-eslint/no-type-alias
+  13:21  error  The `{}` ("empty object") type allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowObjectTypes' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/consistent-type-exports.ts
+  8:1  warning  Type export T is not a value and should be exported using `export type`  @typescript-eslint/consistent-type-exports
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/consistent-type-imports.ts
+  14:10  error    Type aliases are not allowed                                              @typescript-eslint/no-type-alias
+  18:1   warning  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+  19:1   warning  All imports in the declaration are only used as types. Use `import type`  @typescript-eslint/consistent-type-imports
+  20:10  error    Type aliases are not allowed                                              @typescript-eslint/no-type-alias
+  26:10  error    Type aliases are not allowed                                              @typescript-eslint/no-type-alias
+  32:10  error    Type aliases are not allowed                                              @typescript-eslint/no-type-alias
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/method-signature-style.ts
+  25:3  warning  Shorthand method signature is forbidden. Use a function property instead  @typescript-eslint/method-signature-style
+  28:3  warning  Shorthand method signature is forbidden. Use a function property instead  @typescript-eslint/method-signature-style
+  31:3  warning  Shorthand method signature is forbidden. Use a function property instead  @typescript-eslint/method-signature-style
+  32:3  warning  Shorthand method signature is forbidden. Use a function property instead  @typescript-eslint/method-signature-style
+  33:3  warning  Shorthand method signature is forbidden. Use a function property instead  @typescript-eslint/method-signature-style
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-confusing-void-expression.ts
+   7:1   warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/consistent-return')
+  16:18  warning  Placing a void expression inside another expression is forbidden. Move it to its own statement instead              @typescript-eslint/no-confusing-void-expression
+  17:13  warning  Placing a void expression inside another expression is forbidden. Move it to its own statement instead              @typescript-eslint/no-confusing-void-expression
+  22:12  warning  Returning a void expression from a function is forbidden. Please move it before the `return` statement              @typescript-eslint/no-confusing-void-expression
+  30:23  warning  Returning a void expression from an arrow function shorthand is forbidden. Please add braces to the arrow function  @typescript-eslint/no-confusing-void-expression
+  36:28  warning  Placing a void expression inside another expression is forbidden. Move it to its own statement instead              @typescript-eslint/no-confusing-void-expression
+  41:17  warning  Placing a void expression inside another expression is forbidden. Move it to its own statement instead              @typescript-eslint/no-confusing-void-expression
+  48:18  warning  Placing a void expression inside another expression is forbidden. Move it to its own statement instead              @typescript-eslint/no-confusing-void-expression
+  54:10  warning  Returning a void expression from a function is forbidden. Please remove the `return` statement                      @typescript-eslint/no-confusing-void-expression
+  61:15  warning  Returning a void expression from an arrow function shorthand is forbidden. Please add braces to the arrow function  @typescript-eslint/no-confusing-void-expression
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-duplicate-type-constituents.ts
+   8:17  warning  Union type constituent is duplicated with "A"                   @typescript-eslint/no-duplicate-type-constituents
+  10:20  warning  Union type constituent is duplicated with string                @typescript-eslint/no-duplicate-type-constituents
+  12:22  warning  Expected a semicolon                                            @stylistic/member-delimiter-style
+  12:27  warning  Intersection type constituent is duplicated with { a: string }  @typescript-eslint/no-duplicate-type-constituents
+  12:38  warning  Expected a semicolon                                            @stylistic/member-delimiter-style
+  14:23  warning  Union type constituent is duplicated with [1, 2, 3]             @typescript-eslint/no-duplicate-type-constituents
+  16:16  error    Type aliases are not allowed                                    @typescript-eslint/no-type-alias
+  17:16  error    Type aliases are not allowed                                    @typescript-eslint/no-type-alias
+  18:21  warning  Union type constituent is duplicated with StringA               @typescript-eslint/no-duplicate-type-constituents
+  20:26  warning  Explicit undefined is unnecessary on an optional parameter      @typescript-eslint/no-duplicate-type-constituents
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-dynamic-delete.ts
+   8:39  warning  Expected a semicolon                                               @stylistic/member-delimiter-style
+  26:18  warning  Do not delete dynamically computed property keys                   @typescript-eslint/no-dynamic-delete
+  27:18  warning  Do not delete dynamically computed property keys                   @typescript-eslint/no-dynamic-delete
+  27:18  error    The type of computed name [name.toUpperCase()] cannot be resolved  @typescript-eslint/no-unsafe-member-access
+  27:18  error    Unsafe call of a type that could not be resolved                   @typescript-eslint/no-unsafe-call
+  27:18  error    `name` is deprecated                                               @typescript-eslint/no-deprecated
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-empty-interface.ts
+   7:11  warning  An empty interface is equivalent to `{}`                                                                                                                                                                                                                                                                                                                                                  @typescript-eslint/no-empty-interface
+   7:11  error    An empty interface declaration allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowInterfaces' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+  10:11  warning  An empty interface is equivalent to `{}`                                                                                                                                                                                                                                                                                                                                                  @typescript-eslint/no-empty-interface
+  10:11  error    An empty interface declaration allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowInterfaces' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+  11:11  warning  An interface declaring no members is equivalent to its supertype                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-empty-interface
+  11:11  error    An interface declaring no members is equivalent to its supertype                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-empty-object-type
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-explicit-any.ts
+  13:18  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  16:28  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  21:21  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  26:17  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  31:8   error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  32:9   error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  36:21  error  Type parameter T is used only once in the class signature  @typescript-eslint/no-unnecessary-type-parameters
+  36:25  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  37:21  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  43:20  error  Type aliases are not allowed                               @typescript-eslint/no-type-alias
+  43:20  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  60:24  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  61:33  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  62:30  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  63:38  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  65:31  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  67:23  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  68:31  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  70:13  error  Type callbacks are not allowed                             @typescript-eslint/no-type-alias
+  70:23  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  71:27  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  74:13  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  77:17  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+  80:14  error  Unexpected any. Specify a different type                   @typescript-eslint/no-explicit-any
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-extra-non-null-assertion.ts
+  12:17  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  12:17  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  12:17  warning  Forbidden extra non-null assertion                                                 @typescript-eslint/no-extra-non-null-assertion
+  15:25  warning  Expected a semicolon                                                               @stylistic/member-delimiter-style
+  16:7   error    Unsafe assignment of an error typed value                                          @typescript-eslint/no-unsafe-assignment
+  16:13  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  16:13  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  16:13  warning  Forbidden extra non-null assertion                                                 @typescript-eslint/no-extra-non-null-assertion
+  16:13  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  16:13  warning  Forbidden extra non-null assertion                                                 @typescript-eslint/no-extra-non-null-assertion
+  19:23  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  19:23  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  19:23  warning  Forbidden extra non-null assertion                                                 @typescript-eslint/no-extra-non-null-assertion
+  19:23  warning  Forbidden extra non-null assertion                                                 @typescript-eslint/no-extra-non-null-assertion
+  22:31  warning  Expected a semicolon                                                               @stylistic/member-delimiter-style
+  23:10  warning  Forbidden extra non-null assertion                                                 @typescript-eslint/no-extra-non-null-assertion
+  23:14  error    Unnecessary optional chain on a non-nullish value                                  @typescript-eslint/no-unnecessary-condition
+  30:20  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  30:20  warning  Forbidden extra non-null assertion                                                 @typescript-eslint/no-extra-non-null-assertion
+  38:18  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  38:18  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  38:18  warning  Forbidden extra non-null assertion                                                 @typescript-eslint/no-extra-non-null-assertion
+  42:14  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  42:14  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  42:14  warning  Forbidden extra non-null assertion                                                 @typescript-eslint/no-extra-non-null-assertion
+  45:7   error    Variable name `condition` must have one of the following prefixes: is, has         @typescript-eslint/naming-convention
+  46:27  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  46:27  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  46:27  warning  Forbidden extra non-null assertion                                                 @typescript-eslint/no-extra-non-null-assertion
+  46:28  error    Unnecessary conditional, value is always truthy                                    @typescript-eslint/no-unnecessary-condition
+  49:20  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  49:20  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  49:20  warning  Forbidden extra non-null assertion                                                 @typescript-eslint/no-extra-non-null-assertion
+  53:22  warning  This assertion is unnecessary since it does not change the type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+  61:39  error    Unnecessary optional chain on a non-nullish value                                  @typescript-eslint/no-unnecessary-condition
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-import-type-side-effects.ts
+   9:1  warning  TypeScript will only remove the inline type specifiers which will leave behind a side effect import at runtime. Convert this to a top-level type qualifier to properly remove the entire import  @typescript-eslint/no-import-type-side-effects
+  10:1  warning  TypeScript will only remove the inline type specifiers which will leave behind a side effect import at runtime. Convert this to a top-level type qualifier to properly remove the entire import  @typescript-eslint/no-import-type-side-effects
+  11:1  warning  TypeScript will only remove the inline type specifiers which will leave behind a side effect import at runtime. Convert this to a top-level type qualifier to properly remove the entire import  @typescript-eslint/no-import-type-side-effects
+  12:1  warning  TypeScript will only remove the inline type specifiers which will leave behind a side effect import at runtime. Convert this to a top-level type qualifier to properly remove the entire import  @typescript-eslint/no-import-type-side-effects
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-inferrable-types.ts
+   5:1   warning  Unused eslint-disable directive (no problems were reported from 'no-undefined')
+  14:7   warning  Type bigint trivially inferred from a bigint literal, remove type annotation        @typescript-eslint/no-inferrable-types
+  15:7   warning  Type bigint trivially inferred from a bigint literal, remove type annotation        @typescript-eslint/no-inferrable-types
+  16:7   warning  Type boolean trivially inferred from a boolean literal, remove type annotation      @typescript-eslint/no-inferrable-types
+  16:7   error    Variable name `a` must have one of the following prefixes: is, has                  @typescript-eslint/naming-convention
+  17:7   warning  Type boolean trivially inferred from a boolean literal, remove type annotation      @typescript-eslint/no-inferrable-types
+  17:7   error    Variable name `a` must have one of the following prefixes: is, has                  @typescript-eslint/naming-convention
+  18:7   warning  Type boolean trivially inferred from a boolean literal, remove type annotation      @typescript-eslint/no-inferrable-types
+  18:7   error    Variable name `a` must have one of the following prefixes: is, has                  @typescript-eslint/naming-convention
+  19:7   warning  Type null trivially inferred from a null literal, remove type annotation            @typescript-eslint/no-inferrable-types
+  20:7   warning  Type number trivially inferred from a number literal, remove type annotation        @typescript-eslint/no-inferrable-types
+  21:7   warning  Type number trivially inferred from a number literal, remove type annotation        @typescript-eslint/no-inferrable-types
+  22:7   warning  Type number trivially inferred from a number literal, remove type annotation        @typescript-eslint/no-inferrable-types
+  23:7   warning  Type number trivially inferred from a number literal, remove type annotation        @typescript-eslint/no-inferrable-types
+  24:7   warning  Type RegExp trivially inferred from a RegExp literal, remove type annotation        @typescript-eslint/no-inferrable-types
+  25:7   warning  Type RegExp trivially inferred from a RegExp literal, remove type annotation        @typescript-eslint/no-inferrable-types
+  26:7   warning  Type string trivially inferred from a string literal, remove type annotation        @typescript-eslint/no-inferrable-types
+  27:7   warning  Type string trivially inferred from a string literal, remove type annotation        @typescript-eslint/no-inferrable-types
+  28:7   warning  Type symbol trivially inferred from a symbol literal, remove type annotation        @typescript-eslint/no-inferrable-types
+  29:7   warning  Type undefined trivially inferred from a undefined literal, remove type annotation  @typescript-eslint/no-inferrable-types
+  30:7   warning  Type undefined trivially inferred from a undefined literal, remove type annotation  @typescript-eslint/no-inferrable-types
+  33:3   warning  Type number trivially inferred from a number literal, remove type annotation        @typescript-eslint/no-inferrable-types
+  36:13  warning  Type number trivially inferred from a number literal, remove type annotation        @typescript-eslint/no-inferrable-types
+  36:28  warning  Type boolean trivially inferred from a boolean literal, remove type annotation      @typescript-eslint/no-inferrable-types
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-meaningless-void-operator.ts
+  9:1  warning  void operator shouldn't be used on void; it should convey that a return value is being ignored  @typescript-eslint/no-meaningless-void-operator
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-unnecessary-boolean-literal-compare.ts
+   5:15  error  Variable name `someUndefinedCondition` must have one of the following prefixes: is, has      @typescript-eslint/naming-convention
+   7:7   error  Unnecessary conditional, value is always truthy                                              @typescript-eslint/no-unnecessary-condition
+  12:15  error  Variable name `someNullCondition` must have one of the following prefixes: is, has           @typescript-eslint/naming-convention
+  14:7   error  Unnecessary conditional, value is always falsy                                               @typescript-eslint/no-unnecessary-condition
+  14:7   error  Unexpected nullable boolean value in conditional. Please handle the nullish case explicitly  @typescript-eslint/strict-boolean-expressions
+  20:15  error  Variable name `someUndefinedCondition2` must have one of the following prefixes: is, has     @typescript-eslint/naming-convention
+  22:7   error  Unnecessary conditional, value is always truthy                                              @typescript-eslint/no-unnecessary-condition
+  27:15  error  Variable name `someNullCondition2` must have one of the following prefixes: is, has          @typescript-eslint/naming-convention
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-unnecessary-qualifier.ts
+  17:12  warning  Qualifier is unnecessary since 'B' is in scope  @typescript-eslint/no-unnecessary-qualifier
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-unnecessary-template-expression.ts
+   9:14  warning  Template literal expression is unnecessary and can be simplified                                        @typescript-eslint/no-unnecessary-template-expression
+   9:20  warning  Template literal expression is unnecessary and can be simplified                                        @typescript-eslint/no-unnecessary-template-expression
+  10:15  warning  Template literal expression is unnecessary and can be simplified                                        @typescript-eslint/no-unnecessary-template-expression
+  11:13  warning  Template literal expression is unnecessary and can be simplified                                        @typescript-eslint/no-unnecessary-template-expression
+  11:19  warning  Template literal expression is unnecessary and can be simplified                                        @typescript-eslint/no-unnecessary-template-expression
+  12:14  warning  Template literal expression is unnecessary and can be simplified                                        @typescript-eslint/no-unnecessary-template-expression
+  14:27  warning  Template literal expression is unnecessary and can be simplified                                        @typescript-eslint/no-unnecessary-template-expression
+  14:40  warning  Template literal expression is unnecessary and can be simplified                                        @typescript-eslint/no-unnecessary-template-expression
+  16:28  warning  Template literal expression is unnecessary and can be simplified                                        @typescript-eslint/no-unnecessary-template-expression
+  16:41  warning  Template literal expression is unnecessary and can be simplified                                        @typescript-eslint/no-unnecessary-template-expression
+  22:22  warning  Template literal expression is unnecessary and can be simplified                                        @typescript-eslint/no-unnecessary-template-expression
+  26:50  error    Type Property name `_brand` must match one of the following formats: strictCamelCase, StrictPascalCase  @typescript-eslint/naming-convention
+  27:30  warning  Template literal expression is unnecessary and can be simplified                                        @typescript-eslint/no-unnecessary-template-expression
+  28:42  error    Type Property name `_brand` must match one of the following formats: strictCamelCase, StrictPascalCase  @typescript-eslint/naming-convention
+  29:29  warning  Template literal expression is unnecessary and can be simplified                                        @typescript-eslint/no-unnecessary-template-expression
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-unnecessary-type-arguments.ts
+  11:12  error    Type parameter T is never used in the function signature                                                                                                                                                                                                                                                                                                                                  @typescript-eslint/no-unnecessary-type-parameters
+  12:3   warning  This is the default value for this type parameter, so it can be omitted                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unnecessary-type-arguments
+  15:12  error    Type parameter T is never used in the function signature                                                                                                                                                                                                                                                                                                                                  @typescript-eslint/no-unnecessary-type-parameters
+  15:24  error    Type parameter U is never used in the function signature                                                                                                                                                                                                                                                                                                                                  @typescript-eslint/no-unnecessary-type-parameters
+  16:11  warning  This is the default value for this type parameter, so it can be omitted                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unnecessary-type-arguments
+  19:9   error    Type parameter T is never used in the class signature                                                                                                                                                                                                                                                                                                                                     @typescript-eslint/no-unnecessary-type-parameters
+  25:11  error    An empty interface declaration allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowInterfaces' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+  26:25  warning  This is the default value for this type parameter, so it can be omitted                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unnecessary-type-arguments
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-unnecessary-type-assertion.ts
+  10:13  warning  This assertion is unnecessary since it does not change the type of the expression               @typescript-eslint/no-unnecessary-type-assertion
+  13:13  warning  This assertion is unnecessary since it does not change the type of the expression               @typescript-eslint/no-unnecessary-type-assertion
+  16:12  error    Type aliases are not allowed                                                                    @typescript-eslint/no-type-alias
+  17:7   error    Unsafe assignment of an error typed value                                                       @typescript-eslint/no-unsafe-assignment
+  17:13  error    Unsafe assertion to error typed detected: consider using a more specific type to ensure safety  @typescript-eslint/no-unsafe-type-assertion
+  20:12  error    Type aliases are not allowed                                                                    @typescript-eslint/no-type-alias
+  21:7   error    Unsafe assignment of an error typed value                                                       @typescript-eslint/no-unsafe-assignment
+  21:13  error    Unsafe assertion to error typed detected: consider using a more specific type to ensure safety  @typescript-eslint/no-unsafe-type-assertion
+  25:10  warning  This assertion is unnecessary since it does not change the type of the expression               @typescript-eslint/no-unnecessary-type-assertion
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-wrapper-object-types.ts
+  10:5   error    Variable name `myBoolean` must have one of the following prefixes: is, has                  @typescript-eslint/naming-convention
+  19:15  warning  Prefer using the primitive `bigint` as a type name, rather than the upper-cased `BigInt`    @typescript-eslint/no-wrapper-object-types
+  20:16  warning  Prefer using the primitive `boolean` as a type name, rather than the upper-cased `Boolean`  @typescript-eslint/no-wrapper-object-types
+  21:15  warning  Prefer using the primitive `number` as a type name, rather than the upper-cased `Number`    @typescript-eslint/no-wrapper-object-types
+  22:15  warning  Prefer using the primitive `string` as a type name, rather than the upper-cased `String`    @typescript-eslint/no-wrapper-object-types
+  23:15  warning  Prefer using the primitive `symbol` as a type name, rather than the upper-cased `Symbol`    @typescript-eslint/no-wrapper-object-types
+  25:15  warning  Prefer using the primitive `object` as a type name, rather than the upper-cased `Object`    @typescript-eslint/no-wrapper-object-types
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/non-nullable-type-assertion-style.ts
+   4:1   warning  Unused eslint-disable directive (no problems were reported from 'no-undefined')
+  19:21  warning  Use a ! assertion to more succinctly remove null and undefined from the type     @typescript-eslint/non-nullable-type-assertion-style
+  19:21  error    Unsafe type assertion: type 'string' is more narrow than the original type       @typescript-eslint/no-unsafe-type-assertion
+  20:25  warning  Use a ! assertion to more succinctly remove null and undefined from the type     @typescript-eslint/non-nullable-type-assertion-style
+  20:25  error    Unsafe type assertion: type 'string' is more narrow than the original type       @typescript-eslint/no-unsafe-type-assertion
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/prefer-as-const.ts
+  17:10  warning  Expected a `const` assertion instead of a literal type annotation  @typescript-eslint/prefer-as-const
+  18:12  warning  Expected a `const` instead of a literal type assertion             @typescript-eslint/prefer-as-const
+  19:27  warning  Expected a `const` instead of a literal type assertion             @typescript-eslint/prefer-as-const
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/prefer-function-type.ts
+  42:3   warning  Interface only has a call signature, you should use a function type instead                                                                         @typescript-eslint/prefer-function-type
+  45:25  warning  Type literal only has a call signature, you should use a function type instead                                                                      @typescript-eslint/prefer-function-type
+  51:18  warning  `this` refers to the function type 'ReturnsSelf', did you intend to use a generic `this` parameter like `<Self>(this: Self, ...) => Self` instead?  @typescript-eslint/prefer-function-type
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/prefer-includes.ts
+  21:1   warning  Use 'includes()' method instead                                  @typescript-eslint/prefer-includes
+  22:1   warning  Use 'includes()' method instead                                  @typescript-eslint/prefer-includes
+  23:1   warning  Use 'includes()' method instead                                  @typescript-eslint/prefer-includes
+  24:1   error    Unsafe call of a type that could not be resolved                 @typescript-eslint/no-unsafe-call
+  24:12  error    Unsafe member access .indexOf on a type that cannot be resolved  @typescript-eslint/no-unsafe-member-access
+  25:1   warning  Use 'includes()' method instead                                  @typescript-eslint/prefer-includes
+  26:1   warning  Use 'includes()' method instead                                  @typescript-eslint/prefer-includes
+  28:1   warning  Use `String#includes()` method with a string instead             @typescript-eslint/prefer-includes
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/prefer-namespace-keyword.ts
+   10:1   warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+   22:1   warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+   25:3   warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+   34:1   warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+   42:10  warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+   50:1   warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+   51:10  warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+   58:10  warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+   59:12  warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+   93:1   warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+  101:10  warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+  109:1   warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+  117:1   warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+  118:10  warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+  119:12  warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+  120:14  warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+  130:1   warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+  140:10  warning  Use 'namespace' instead of 'module' to declare custom TypeScript modules  @typescript-eslint/prefer-namespace-keyword
+  142:41  error    `substr` is deprecated. A legacy feature for browser compatibility        @typescript-eslint/no-deprecated
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/prefer-optional-chain.ts
+   4:1  warning  Unused eslint-disable directive (no problems were reported from 'no-undefined')
+  13:1  warning  Prefer using an optional chain expression instead, as it's more concise and easier to read  @typescript-eslint/prefer-optional-chain
+  14:1  warning  Prefer using an optional chain expression instead, as it's more concise and easier to read  @typescript-eslint/prefer-optional-chain
+  15:1  warning  Prefer using an optional chain expression instead, as it's more concise and easier to read  @typescript-eslint/prefer-optional-chain
+  18:1  warning  Prefer using an optional chain expression instead, as it's more concise and easier to read  @typescript-eslint/prefer-optional-chain
+  18:2  warning  Prefer using an optional chain expression instead, as it's more concise and easier to read  @typescript-eslint/prefer-optional-chain
+  18:3  warning  Prefer using an optional chain expression instead, as it's more concise and easier to read  @typescript-eslint/prefer-optional-chain
+  19:1  warning  Prefer using an optional chain expression instead, as it's more concise and easier to read  @typescript-eslint/prefer-optional-chain
+  19:2  warning  Prefer using an optional chain expression instead, as it's more concise and easier to read  @typescript-eslint/prefer-optional-chain
+  19:3  warning  Prefer using an optional chain expression instead, as it's more concise and easier to read  @typescript-eslint/prefer-optional-chain
+  22:1  warning  Prefer using an optional chain expression instead, as it's more concise and easier to read  @typescript-eslint/prefer-optional-chain
+  23:1  warning  Prefer using an optional chain expression instead, as it's more concise and easier to read  @typescript-eslint/prefer-optional-chain
+  24:1  warning  Prefer using an optional chain expression instead, as it's more concise and easier to read  @typescript-eslint/prefer-optional-chain
+  27:1  warning  Prefer using an optional chain expression instead, as it's more concise and easier to read  @typescript-eslint/prefer-optional-chain
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/prefer-readonly.ts
+  10:11  error  Private class member 'neverModifiedMember' is defined but never used         @typescript-eslint/no-unused-private-class-members
+  11:11  error  Private class member 'onlyModifiedInConstructor' is defined but never used   @typescript-eslint/no-unused-private-class-members
+  12:3   error  Private class member '#neverModifiedPrivateField' is defined but never used  @typescript-eslint/no-unused-private-class-members
+  17:13  error  Private class member 'neverModifiedParameter' is defined but never used      @typescript-eslint/no-unused-private-class-members
+  22:11  error  Private class member 'onClick' is defined but never used                     @typescript-eslint/no-unused-private-class-members
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/prefer-reduce-type-parameter.ts
+  2:53  warning  Unnecessary assertion: Array#reduce accepts a type parameter for the default value  @typescript-eslint/prefer-reduce-type-parameter
+  9:3   warning  Unnecessary assertion: Array#reduce accepts a type parameter for the default value  @typescript-eslint/prefer-reduce-type-parameter
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/prefer-regexp-exec.ts
+   6:13  warning  Use the `RegExp#exec()` method instead  @typescript-eslint/prefer-regexp-exec
+   8:31  warning  Use the `RegExp#exec()` method instead  @typescript-eslint/prefer-regexp-exec
+  12:6   warning  Use the `RegExp#exec()` method instead  @typescript-eslint/prefer-regexp-exec
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/prefer-string-starts-ends-with.ts
+  18:1  warning  Use 'String#startsWith' method instead    @typescript-eslint/prefer-string-starts-ends-with
+  27:1  warning  Use the 'String#endsWith' method instead  @typescript-eslint/prefer-string-starts-ends-with
+  32:1  warning  Use 'String#startsWith' method instead    @typescript-eslint/prefer-string-starts-ends-with
+  33:1  warning  Use 'String#startsWith' method instead    @typescript-eslint/prefer-string-starts-ends-with
+  34:1  warning  Use 'String#startsWith' method instead    @typescript-eslint/prefer-string-starts-ends-with
+  35:1  warning  Use the 'String#endsWith' method instead  @typescript-eslint/prefer-string-starts-ends-with
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/promise-function-async.ts
+   7:40  warning  Functions that return promises must be async                                                                                                                                     @typescript-eslint/promise-function-async
+   9:1   warning  Functions that return promises must be async                                                                                                                                     @typescript-eslint/promise-function-async
+  13:1   warning  Functions that return promises must be async. Consider adding an explicit return type annotation if the function is intended to return a union of promise and non-promise types  @typescript-eslint/promise-function-async
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/adjacent-overload-signatures.ts
+  14:23  error  This overload and the one on line 13 can be combined into one signature taking `string | number`           @typescript-eslint/unified-signatures
+  16:3   error  All foo signatures should be adjacent                                                                      @typescript-eslint/adjacent-overload-signatures
+  16:23  error  This overload and the one on line 13 can be combined into one signature taking `string | string | number`  @typescript-eslint/unified-signatures
+  16:23  error  This overload and the one on line 14 can be combined into one signature taking `number | string | number`  @typescript-eslint/unified-signatures
+  21:7   error  This overload and the one on line 20 can be combined into one signature taking `string | number`           @typescript-eslint/unified-signatures
+  23:3   error  All foo signatures should be adjacent                                                                      @typescript-eslint/adjacent-overload-signatures
+  23:7   error  This overload and the one on line 20 can be combined into one signature taking `string | string | number`  @typescript-eslint/unified-signatures
+  23:7   error  This overload and the one on line 21 can be combined into one signature taking `number | string | number`  @typescript-eslint/unified-signatures
+  28:7   error  This overload and the one on line 27 can be combined into one signature taking `string | number`           @typescript-eslint/unified-signatures
+  30:3   error  All foo signatures should be adjacent                                                                      @typescript-eslint/adjacent-overload-signatures
+  30:7   error  This overload and the one on line 27 can be combined into one signature taking `string | string | number`  @typescript-eslint/unified-signatures
+  30:7   error  This overload and the one on line 28 can be combined into one signature taking `number | string | number`  @typescript-eslint/unified-signatures
+  35:7   error  These overloads can be combined into one signature taking `string | number`                                @typescript-eslint/unified-signatures
+  37:3   error  All foo signatures should be adjacent                                                                      @typescript-eslint/adjacent-overload-signatures
+  41:21  error  This overload and the one on line 40 can be combined into one signature taking `string | number`           @typescript-eslint/unified-signatures
+  43:1   error  All foo signatures should be adjacent                                                                      @typescript-eslint/adjacent-overload-signatures
+  43:21  error  This overload and the one on line 40 can be combined into one signature taking `string | string | number`  @typescript-eslint/unified-signatures
+  43:21  error  This overload and the one on line 41 can be combined into one signature taking `number | string | number`  @typescript-eslint/unified-signatures
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/explicit-function-return-type.ts
+   24:1   error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+   25:15  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+   26:19  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+   26:19  error  Missing return type on function  @typescript-eslint/explicit-module-boundary-types
+   34:20  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+   36:18  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+   41:3   error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+   84:26  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+   87:10  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+   96:30  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+   97:30  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+  102:31  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+  105:37  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+  107:31  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+  114:1   error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+  118:23  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+  122:17  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+  124:14  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/explicit-module-boundary-types.ts
+   48:26  error  Argument 'a' should be typed                         @typescript-eslint/explicit-module-boundary-types
+   48:29  error  Argument 'b' should be typed                         @typescript-eslint/explicit-module-boundary-types
+   53:8   error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
+   58:23  error  Argument 'base' should be typed                      @typescript-eslint/explicit-module-boundary-types
+   58:29  error  Argument 'exponent' should be typed                  @typescript-eslint/explicit-module-boundary-types
+   58:39  error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
+   64:22  error  Argument 'str1' should be typed                      @typescript-eslint/explicit-module-boundary-types
+   64:28  error  Argument 'str2' should be typed                      @typescript-eslint/explicit-module-boundary-types
+   69:3   error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
+   76:3   error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
+   76:23  error  Argument 'config' should be typed                    @typescript-eslint/explicit-module-boundary-types
+   99:16  error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
+   99:42  error  Argument 'value' should be typed                     @typescript-eslint/explicit-module-boundary-types
+  104:28  error  Argument 'data' should be typed with a non-any type  @typescript-eslint/explicit-module-boundary-types
+  114:8   error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/no-extraneous-class.ts
+   9:7  error  Unexpected class with only a constructor      @typescript-eslint/no-extraneous-class
+  15:7  error  Unexpected empty class                        @typescript-eslint/no-extraneous-class
+  17:7  error  Unexpected class with only static properties  @typescript-eslint/no-extraneous-class
+  22:7  error  Unexpected class with only static properties  @typescript-eslint/no-extraneous-class
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/no-namespace.ts
+  10:1  error  ES2015 module syntax is preferred over namespaces  @typescript-eslint/no-namespace
+  11:1  error  ES2015 module syntax is preferred over namespaces  @typescript-eslint/no-namespace
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/no-require-imports.ts
+  14:14  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  15:18  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  16:15  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  20:13  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  21:13  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  25:14  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  27:11  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  28:11  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  29:13  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/no-unnecessary-parameter-property-assignment.ts
+  16:13  error  Private class member 'email' is defined but never used                               @typescript-eslint/no-unused-private-class-members
+  20:5   error  This assignment is unnecessary since it is already assigned by a parameter property  @typescript-eslint/no-unnecessary-parameter-property-assignment
+  21:5   error  This assignment is unnecessary since it is already assigned by a parameter property  @typescript-eslint/no-unnecessary-parameter-property-assignment
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/no-unsafe-function-type.ts
+  31:23  error  The `Function` type accepts any function-like value.
+Prefer explicitly defining any function parameters and return type  @typescript-eslint/no-unsafe-function-type
+  34:28  error  The `Function` type accepts any function-like value.
+Prefer explicitly defining any function parameters and return type  @typescript-eslint/no-unsafe-function-type
+  39:25  error  The `Function` type accepts any function-like value.
+Prefer explicitly defining any function parameters and return type  @typescript-eslint/no-unsafe-function-type
+  45:12  error  The `Function` type accepts any function-like value.
+Prefer explicitly defining any function parameters and return type  @typescript-eslint/no-unsafe-function-type
+  49:23  error  The `Function` type accepts any function-like value.
+Prefer explicitly defining any function parameters and return type  @typescript-eslint/no-unsafe-function-type
+  53:19  error  The `Function` type accepts any function-like value.
+Prefer explicitly defining any function parameters and return type  @typescript-eslint/no-unsafe-function-type
+  55:24  error  The `Function` type accepts any function-like value.
+Prefer explicitly defining any function parameters and return type  @typescript-eslint/no-unsafe-function-type
+  61:27  error  The `Function` type accepts any function-like value.
+Prefer explicitly defining any function parameters and return type  @typescript-eslint/no-unsafe-function-type
+  64:22  error  The `Function` type accepts any function-like value.
+Prefer explicitly defining any function parameters and return type  @typescript-eslint/no-unsafe-function-type
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/parameter-properties.ts
+  16:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
+  20:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
+  20:23  error  Private class member 'name' is defined but never used  @typescript-eslint/no-unused-private-class-members
+  24:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
+  28:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
+  32:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
+  32:32  error  Private class member 'name' is defined but never used  @typescript-eslint/no-unused-private-class-members
+  36:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
+  40:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
+  44:11  error  Private class member 'name' is defined but never used  @typescript-eslint/no-unused-private-class-members
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/prefer-for-of.ts
+  11:1  error  Expected a `for-of` loop instead of a `for` loop with this simple iteration  @typescript-eslint/prefer-for-of
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/prefer-literal-enum-member.ts
+  23:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  24:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  25:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  26:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  32:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  33:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  34:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  35:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  36:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  37:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  38:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  44:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  45:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  46:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  47:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  48:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  49:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+  50:3  error  Explicit enum value must only be a literal value (string or number)  @typescript-eslint/prefer-literal-enum-member
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/unified-signatures.ts
+  10:12  error  This overload and the one on line 9 can be combined into one signature taking `number | string | number`  @typescript-eslint/unified-signatures
+  11:12  error  This overload and the one on line 9 can be combined into one signature taking `number | string | string`  @typescript-eslint/unified-signatures
+  11:12  error  This overload and the one on line 10 can be combined into one signature taking `number | string`          @typescript-eslint/unified-signatures
+  14:12  error  These overloads can be combined into one signature with a rest parameter                                  @typescript-eslint/unified-signatures
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/stylistic/member-delimiter-style.ts
+  11:17  warning  Expected a semicolon  @stylistic/member-delimiter-style
+  12:20  warning  Expected a semicolon  @stylistic/member-delimiter-style
+  17:18  warning  Expected a semicolon  @stylistic/member-delimiter-style
+  18:21  warning  Expected a semicolon  @stylistic/member-delimiter-style
+  24:20  warning  Expected a semicolon  @stylistic/member-delimiter-style
+  28:30  warning  Expected a semicolon  @stylistic/member-delimiter-style
+  28:46  warning  Expected a semicolon  @stylistic/member-delimiter-style
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/stylistic/type-annotation-spacing.ts
+  14:8   warning  Expected a space after the ':'    @stylistic/type-annotation-spacing
+  17:9   warning  Unexpected space before the ':'   @stylistic/type-annotation-spacing
+  20:9   warning  Expected a space after the ':'    @stylistic/type-annotation-spacing
+  20:9   warning  Unexpected space before the ':'   @stylistic/type-annotation-spacing
+  26:26  warning  Expected a space after the '=>'   @stylistic/type-annotation-spacing
+  26:26  warning  Expected a space before the '=>'  @stylistic/type-annotation-spacing
+  29:26  warning  Expected a space before the '=>'  @stylistic/type-annotation-spacing
+  32:27  warning  Expected a space after the '=>'   @stylistic/type-annotation-spacing
+  35:15  warning  Expected a space after the ':'    @stylistic/type-annotation-spacing
+  36:16  warning  Expected a space after the ':'    @stylistic/type-annotation-spacing
+  36:16  warning  Unexpected space before the ':'   @stylistic/type-annotation-spacing
+  37:16  warning  Unexpected space before the ':'   @stylistic/type-annotation-spacing
+  41:8   warning  Expected a space after the ':'    @stylistic/type-annotation-spacing
+  42:9   warning  Expected a space after the ':'    @stylistic/type-annotation-spacing
+  42:9   warning  Unexpected space before the ':'   @stylistic/type-annotation-spacing
+  43:9   warning  Unexpected space before the ':'   @stylistic/type-annotation-spacing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/suggestion/ban-ts-comment.ts
+  11:1  error  Do not use "@ts-expect-error" because it alters compilation errors  @typescript-eslint/ban-ts-comment
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/suggestion/class-literal-property-style.ts
+  11:21  warning  Literals should be exposed using readonly fields  @typescript-eslint/class-literal-property-style
+  15:16  warning  Literals should be exposed using readonly fields  @typescript-eslint/class-literal-property-style
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/suggestion/no-confusing-non-null-assertion.ts
+  16:21  error  Confusing combination of non-null assertion and equality test like `a! == b`, which looks very similar to `a !== b`  @typescript-eslint/no-confusing-non-null-assertion
+  17:21  error  Confusing combination of non-null assertion and equality test like `a! == b`, which looks very similar to `a !== b`  @typescript-eslint/no-confusing-non-null-assertion
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/suggestion/no-empty-object-type.ts
+  13:11  error  An interface declaring no members is equivalent to its supertype  @typescript-eslint/no-empty-object-type
+  14:11  error  An interface declaring no members is equivalent to its supertype  @typescript-eslint/no-empty-object-type
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/suggestion/no-non-null-asserted-nullish-coalescing.ts
+  11:1  error  The nullish coalescing operator is designed to handle undefined and null - using a non-null assertion is not needed  @typescript-eslint/no-non-null-asserted-nullish-coalescing
+  12:1  error  The nullish coalescing operator is designed to handle undefined and null - using a non-null assertion is not needed  @typescript-eslint/no-non-null-asserted-nullish-coalescing
+  13:1  error  The nullish coalescing operator is designed to handle undefined and null - using a non-null assertion is not needed  @typescript-eslint/no-non-null-asserted-nullish-coalescing
+  14:1  error  The nullish coalescing operator is designed to handle undefined and null - using a non-null assertion is not needed  @typescript-eslint/no-non-null-asserted-nullish-coalescing
+  17:1  error  The nullish coalescing operator is designed to handle undefined and null - using a non-null assertion is not needed  @typescript-eslint/no-non-null-asserted-nullish-coalescing
+  21:1  error  The nullish coalescing operator is designed to handle undefined and null - using a non-null assertion is not needed  @typescript-eslint/no-non-null-asserted-nullish-coalescing
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/suggestion/no-non-null-asserted-optional-chain.ts
+   9:1  error  Optional chain expressions can return undefined by design - using a non-null assertion is unsafe and wrong  @typescript-eslint/no-non-null-asserted-optional-chain
+  10:1  error  Optional chain expressions can return undefined by design - using a non-null assertion is unsafe and wrong  @typescript-eslint/no-non-null-asserted-optional-chain
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/suggestion/no-non-null-assertion.ts
+  17:21  error  Forbidden non-null assertion                                      @typescript-eslint/no-non-null-assertion
+  17:39  error  Unsafe member access .includes on a type that cannot be resolved  @typescript-eslint/no-unsafe-member-access
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/suggestion/no-unnecessary-type-constraint.ts
+  11:11  error  An empty interface declaration allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowInterfaces' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead   @typescript-eslint/no-empty-object-type
+  11:18  error  Constraining the generic type `T` to `any` does nothing and is unnecessary                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-unnecessary-type-constraint
+  13:11  error  An empty interface declaration allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowInterfaces' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead   @typescript-eslint/no-empty-object-type
+  13:22  error  Constraining the generic type `T` to `unknown` does nothing and is unnecessary                                                                                                                                                                                                                                                                                                             @typescript-eslint/no-unnecessary-type-constraint
+  15:13  error  Constraining the generic type `T` to `any` does nothing and is unnecessary                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-unnecessary-type-constraint
+  15:30  error  The `{}` ("empty object") type allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowObjectTypes' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+  17:17  error  Constraining the generic type `T` to `unknown` does nothing and is unnecessary                                                                                                                                                                                                                                                                                                             @typescript-eslint/no-unnecessary-type-constraint
+  17:38  error  The `{}` ("empty object") type allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowObjectTypes' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+  19:14  error  Type parameter T is never used in the class signature                                                                                                                                                                                                                                                                                                                                      @typescript-eslint/no-unnecessary-type-parameters
+  19:14  error  Constraining the generic type `T` to `any` does nothing and is unnecessary                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-unnecessary-type-constraint
+  20:10  error  Type parameter U is never used in the function signature                                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unnecessary-type-parameters
+  20:10  error  Constraining the generic type `U` to `any` does nothing and is unnecessary                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-unnecessary-type-constraint
+  23:18  error  Type parameter T is never used in the function signature                                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unnecessary-type-parameters
+  23:18  error  Constraining the generic type `T` to `any` does nothing and is unnecessary                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-unnecessary-type-constraint
+  25:18  error  Type parameter T is never used in the function signature                                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unnecessary-type-parameters
+  25:18  error  Constraining the generic type `T` to `any` does nothing and is unnecessary                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-unnecessary-type-constraint
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/suggestion/prefer-enum-initializers.ts
+   9:3  error  The value of the member 'Close' should be explicitly defined  @typescript-eslint/prefer-enum-initializers
+  13:3  error  The value of the member 'Up' should be explicitly defined     @typescript-eslint/prefer-enum-initializers
+  14:3  error  The value of the member 'Down' should be explicitly defined   @typescript-eslint/prefer-enum-initializers
+  18:3  error  The value of the member 'Red' should be explicitly defined    @typescript-eslint/prefer-enum-initializers
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/await-thenable.ts
+  14:1  error  Unexpected `await` of a non-Promise (non-"Thenable") value  @typescript-eslint/await-thenable
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/naming-convention.ts
+   15:5   error  Variable name `CONST_NUM2` must match one of the following formats: strictCamelCase, StrictPascalCase               @typescript-eslint/naming-convention
+   16:5   error  Variable name `var_num2` must match one of the following formats: strictCamelCase, StrictPascalCase                 @typescript-eslint/naming-convention
+   17:5   error  Variable name `varNUm2` must match one of the following formats: strictCamelCase, StrictPascalCase                  @typescript-eslint/naming-convention
+   21:7   error  Variable name `var_num` must match one of the following formats: strictCamelCase, StrictPascalCase, UPPER_CASE      @typescript-eslint/naming-convention
+   22:7   error  Variable name `varNUm` must match one of the following formats: strictCamelCase, StrictPascalCase, UPPER_CASE       @typescript-eslint/naming-convention
+   25:7   error  Variable name `isactive` trimmed as `active` must match one of the following formats: StrictPascalCase              @typescript-eslint/naming-convention
+   26:7   error  Variable name `is_active` trimmed as `_active` must match one of the following formats: StrictPascalCase            @typescript-eslint/naming-convention
+   29:9   error  Variable name `is_active` must match one of the following formats: strictCamelCase, StrictPascalCase, UPPER_CASE    @typescript-eslint/naming-convention
+   37:3   error  Object Literal Property name `var_num` must match one of the following formats: strictCamelCase, StrictPascalCase   @typescript-eslint/naming-convention
+   38:3   error  Object Literal Property name `func_num` must match one of the following formats: strictCamelCase, StrictPascalCase  @typescript-eslint/naming-convention
+   39:3   error  Object Literal Property name `_active` must match one of the following formats: strictCamelCase, StrictPascalCase   @typescript-eslint/naming-convention
+   46:10  error  Function name `func_num` must match one of the following formats: strictCamelCase, StrictPascalCase                 @typescript-eslint/naming-convention
+   52:34  error  Parameter name `user_id` must match one of the following formats: camelCase                                         @typescript-eslint/naming-convention
+   59:7   error  Class name `userService` must match one of the following formats: StrictPascalCase                                  @typescript-eslint/naming-convention
+   60:7   error  Class name `user` must match one of the following formats: StrictPascalCase                                         @typescript-eslint/naming-convention
+   61:7   error  Class name `user_service` must match one of the following formats: StrictPascalCase                                 @typescript-eslint/naming-convention
+   67:3   error  Class Property name `name_addr` must match one of the following formats: strictCamelCase                            @typescript-eslint/naming-convention
+   68:11  error  Class Property name `name_str` must match one of the following formats: strictCamelCase                             @typescript-eslint/naming-convention
+   70:11  error  Class Property name `_nameStr` must not have a leading underscore                                                   @typescript-eslint/naming-convention
+   89:11  error  Interface name `IUser` must not match the RegExp: /^I[A-Z]/u                                                        @typescript-eslint/naming-convention
+  100:6   error  Enum name `user` must match one of the following formats: StrictPascalCase                                          @typescript-eslint/naming-convention
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-array-delete.ts
+  13:1  error  Using the `delete` operator with an array expression is unsafe  @typescript-eslint/no-array-delete
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-base-to-string.ts
+  11:6   error  '{}' will use Object's default stringification format ('[object Object]') when stringified                                    @typescript-eslint/no-base-to-string
+  15:1   error  'value' will use Object's default stringification format ('[object Object]') when stringified                                 @typescript-eslint/no-base-to-string
+  18:11  error  'value' will use Object's default stringification format ('[object Object]') when stringified                                 @typescript-eslint/no-base-to-string
+  19:8   error  '{}' will use Object's default stringification format ('[object Object]') when stringified                                    @typescript-eslint/no-base-to-string
+  20:2   error  '{}' will use Object's default stringification format ('[object Object]') when stringified                                    @typescript-eslint/no-base-to-string
+  21:2   error  '{}' will use Object's default stringification format ('[object Object]') when stringified                                    @typescript-eslint/no-base-to-string
+  24:1   error  Using `join()` for [{}, new MyClass()] will use Object's default stringification format ('[object Object]') when stringified  @typescript-eslint/no-base-to-string
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-deprecated.ts
+  19:7  error  `apiV1` is deprecated. Use apiV2 instead  @typescript-eslint/no-deprecated
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-misused-promises.ts
+  23:5   error  Expected non-Promise value in a boolean conditional                                                                    @typescript-eslint/no-misused-promises
+  27:13  error  Expected non-Promise value in a boolean conditional                                                                    @typescript-eslint/no-misused-promises
+  29:18  error  Expected a non-Promise value to be returned                                                                            @typescript-eslint/no-misused-promises
+  31:7   error  Expected non-Promise value in a boolean conditional                                                                    @typescript-eslint/no-misused-promises
+  45:24  error  Using the spread operator on Promise in an object can cause unexpected behavior. Did you forget to await the promise?  @typescript-eslint/no-misused-spread
+  45:27  error  Expected a non-Promise value to be spread in an object                                                                 @typescript-eslint/no-misused-promises
+  49:19  error  Promise returned in function argument where a void return was expected                                                 @typescript-eslint/no-misused-promises
+  58:19  error  Promise returned in function argument where a void return was expected                                                 @typescript-eslint/no-misused-promises
+  63:36  error  Promise returned in function argument where a void return was expected                                                 @typescript-eslint/no-misused-promises
+  73:3   error  Promise-returning method provided where a void return was expected by extended/implemented type 'MySyncInterface'      @typescript-eslint/no-misused-promises
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-misused-spread.ts
+   4:1   warning  Unused eslint-disable directive (no problems were reported from 'no-extra-parens')
+  11:25  error    Using the spread operator on Promise in an object can cause unexpected behavior. Did you forget to await the promise?                                                                                                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-misused-spread
+  14:27  error    Using the spread operator on a function without additional properties can cause unexpected behavior. Did you forget to call the function?                                                                                                                                                                                                                                                                                                                                                                             @typescript-eslint/no-misused-spread
+  17:21  error    Using the spread operator on a Map in an object will result in an empty object. Did you mean to use `Object.fromEntries(map)` instead?                                                                                                                                                                                                                                                                                                                                                                                @typescript-eslint/no-misused-spread
+  20:21  error    Using the spread operator on a string can mishandle special characters, as can `.split("")`.
+- `...` produces Unicode code points, which will decompose complex emojis into individual emojis
+- .split("") produces UTF-16 code units, which breaks rich characters in many languages
+Consider using `Intl.Segmenter` for locale-aware string decomposition.
+Otherwise, if you don't need to preserve emojis or other non-Ascii characters, disable this lint rule on this line or configure the 'allow' rule option  @typescript-eslint/no-misused-spread
+  47:6   warning  Unnecessary parentheses around expression                                                                                                                                                                                                                                                                                                                                                                                                                                                                             @stylistic/no-extra-parens
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-unnecessary-condition.ts
+   5:1   warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/consistent-return')
+  11:7   error    Unnecessary conditional, value is always truthy                                                          @typescript-eslint/no-unnecessary-condition
+  18:7   error    Unnecessary conditional, value is always truthy                                                          @typescript-eslint/no-unnecessary-condition
+  25:13  error    Unnecessary optional chain on a non-nullish value                                                        @typescript-eslint/no-unnecessary-condition
+  32:15  error    Unnecessary conditional, value is always truthy                                                          @typescript-eslint/no-unnecessary-condition
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-unnecessary-type-conversion.ts
+   9:1  error  Passing a string to String() does not change the type or value of the string            @typescript-eslint/no-unnecessary-type-conversion
+  10:7  error  Calling a string's .toString() method does not change the type or value of the string   @typescript-eslint/no-unnecessary-type-conversion
+  11:1  error  Concatenating '' with a string does not change the type or value of the string          @typescript-eslint/no-unnecessary-type-conversion
+  12:6  error  Concatenating a string with '' does not change the type or value of the string          @typescript-eslint/no-unnecessary-type-conversion
+  14:1  error  Passing a number to Number() does not change the type or value of the number            @typescript-eslint/no-unnecessary-type-conversion
+  15:1  error  Using the unary + operator on a number does not change the type or value of the number  @typescript-eslint/no-unnecessary-type-conversion
+  16:1  error  Using ~~ on an integer does not change the type or value of the number                  @typescript-eslint/no-unnecessary-type-conversion
+  18:1  error  Passing a boolean to Boolean() does not change the type or value of the boolean         @typescript-eslint/no-unnecessary-type-conversion
+  19:1  error  Using !! on a boolean does not change the type or value of the boolean                  @typescript-eslint/no-unnecessary-type-conversion
+  21:1  error  Passing a bigint to BigInt() does not change the type or value of the bigint            @typescript-eslint/no-unnecessary-type-conversion
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-unnecessary-type-parameters.ts
+   7:17  error  Type parameter A is used only once in the function signature                                           @typescript-eslint/no-unnecessary-type-parameters
+  11:10  error  Function name `parseJSON` must match one of the following formats: strictCamelCase, StrictPascalCase   @typescript-eslint/naming-convention
+  11:20  error  Type parameter T is used only once in the function signature                                           @typescript-eslint/no-unnecessary-type-parameters
+  15:27  error  Type parameter K is used only once in the function signature                                           @typescript-eslint/no-unnecessary-type-parameters
+  25:10  error  Function name `parseJSON2` must match one of the following formats: strictCamelCase, StrictPascalCase  @typescript-eslint/naming-convention
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-unsafe-call.ts
+  13:1  error  Unsafe call of an `any` typed value          @typescript-eslint/no-unsafe-call
+  14:1  error  Unsafe call of an `any` typed value          @typescript-eslint/no-unsafe-call
+  16:1  error  Unsafe call of an `any` typed value          @typescript-eslint/no-unsafe-call
+  17:1  error  Unsafe call of an `any` typed value          @typescript-eslint/no-unsafe-call
+  19:1  error  Unsafe construction of an `any` typed value  @typescript-eslint/no-unsafe-call
+  20:1  error  Unsafe construction of an `any` typed value  @typescript-eslint/no-unsafe-call
+  22:1  error  Unsafe use of an `any` typed template tag    @typescript-eslint/no-unsafe-call
+  23:1  error  Unsafe use of an `any` typed template tag    @typescript-eslint/no-unsafe-call
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-unsafe-enum-comparison.ts
+  13:1  error  The two values in this comparison do not have a shared enum type  @typescript-eslint/no-unsafe-enum-comparison
+  23:1  error  The two values in this comparison do not have a shared enum type  @typescript-eslint/no-unsafe-enum-comparison
+  28:1  error  The two values in this comparison do not have a shared enum type  @typescript-eslint/no-unsafe-enum-comparison
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-unsafe-member-access.ts
+  11:8   error  Unsafe member access .a on an `any` value          @typescript-eslint/no-unsafe-member-access
+  12:8   error  Unsafe member access .a on an `any` value          @typescript-eslint/no-unsafe-member-access
+  13:8   error  Unsafe member access ["a"] on an `any` value       @typescript-eslint/no-unsafe-member-access
+  14:8   error  Unsafe member access ["a"] on an `any` value       @typescript-eslint/no-unsafe-member-access
+  16:16  error  Unsafe member access .a on an `any` value          @typescript-eslint/no-unsafe-member-access
+  17:16  error  Unsafe member access ["a"] on an `any` value       @typescript-eslint/no-unsafe-member-access
+  20:16  error  Unsafe member access [key] on an `any` value       @typescript-eslint/no-unsafe-member-access
+  24:5   error  Computed name [anyVar] resolves to an `any` value  @typescript-eslint/no-unsafe-member-access
+  25:11  error  Computed name [anyVar] resolves to an `any` value  @typescript-eslint/no-unsafe-member-access
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-unsafe-type-assertion.ts
+  12:12  error  Unsafe type assertion: type 'number' is more narrow than the original type  @typescript-eslint/no-unsafe-type-assertion
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-unsafe-unary-minus.ts
+   7:13  error  Argument of unary negation should be assignable to number | bigint but is MyType[] instead        @typescript-eslint/no-unsafe-unary-minus
+  10:13  error  Argument of unary negation should be assignable to number | bigint but is () => void instead      @typescript-eslint/no-unsafe-unary-minus
+  16:13  error  Argument of unary negation should be assignable to number | bigint but is (() => void)[] instead  @typescript-eslint/no-unsafe-unary-minus
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/prefer-find.ts
+  4:1  error  Prefer .find(...) instead of .filter(...)[0]  @typescript-eslint/prefer-find
+  6:1  error  Prefer .find(...) instead of .filter(...)[0]  @typescript-eslint/prefer-find
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/prefer-nullish-coalescing.ts
+   10:1   warning  Unused eslint-disable directive (no problems were reported from 'no-undefined')
+   31:1   error    Prefer using nullish coalescing operator (`??`) instead of a ternary expression, as it is simpler to read       @typescript-eslint/prefer-nullish-coalescing
+   32:1   error    Prefer using nullish coalescing operator (`??`) instead of a ternary expression, as it is simpler to read       @typescript-eslint/prefer-nullish-coalescing
+   33:1   error    Prefer using nullish coalescing operator (`??`) instead of a ternary expression, as it is simpler to read       @typescript-eslint/prefer-nullish-coalescing
+   34:1   error    Prefer using nullish coalescing operator (`??`) instead of a ternary expression, as it is simpler to read       @typescript-eslint/prefer-nullish-coalescing
+   40:1   error    Prefer using nullish coalescing operator (`??`) instead of a ternary expression, as it is simpler to read       @typescript-eslint/prefer-nullish-coalescing
+   41:1   error    Prefer using nullish coalescing operator (`??`) instead of a ternary expression, as it is simpler to read       @typescript-eslint/prefer-nullish-coalescing
+   45:1   error    Prefer using nullish coalescing operator (`??`) instead of a ternary expression, as it is simpler to read       @typescript-eslint/prefer-nullish-coalescing
+   46:1   error    Prefer using nullish coalescing operator (`??`) instead of a ternary expression, as it is simpler to read       @typescript-eslint/prefer-nullish-coalescing
+   64:3   error    Prefer using nullish coalescing operator (`??=`) instead of an assignment expression, as it is simpler to read  @typescript-eslint/prefer-nullish-coalescing
+   91:10  error    Prefer using nullish coalescing operator (`??`) instead of a logical or (`||`), as it is a safer operator       @typescript-eslint/prefer-nullish-coalescing
+   91:15  error    Prefer using nullish coalescing operator (`??`) instead of a logical or (`||`), as it is a safer operator       @typescript-eslint/prefer-nullish-coalescing
+  100:7   error    Variable name `x` must have one of the following prefixes: is, has                                              @typescript-eslint/naming-convention
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/related-getter-setter-pairs.ts
+  7:16  error  `get()` type should be assignable to its equivalent `set()` type  @typescript-eslint/related-getter-setter-pairs
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/use-unknown-in-catch-callback-variable.ts
+  10:51  error  Prefer the safe `: unknown` for a `catch` callback variable           @typescript-eslint/use-unknown-in-catch-callback-variable
+  14:52  error  Prefer the safe `: unknown` for a `catch` callback variable           @typescript-eslint/use-unknown-in-catch-callback-variable
+  18:52  error  Prefer the safe `: unknown` for a `catch` callback variable           @typescript-eslint/use-unknown-in-catch-callback-variable
+  26:3   error  Prefer the safe `: unknown` for a `then` rejection callback variable  @typescript-eslint/use-unknown-in-catch-callback-variable
+
+✖ 737 problems (404 errors, 333 warnings)
+  0 errors and 311 warnings potentially fixable with the `--fix` option.
+

@@ -1,0 +1,116 @@
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/helpful-warnings/no-deprecated.js
+  2:10  error  Deprecated: need to restart the experiment                      import/no-deprecated
+  2:20  error  Deprecated: 废弃函数（Deprecated 标识必须首行） TomDoc 风格的废弃标签（Deprecated）  import/no-deprecated
+  5:10  error  Deprecated: need to restart the experiment                      import/no-deprecated
+  9:10  error  Deprecated: 废弃函数（Deprecated 标识必须首行） TomDoc 风格的废弃标签（Deprecated）  import/no-deprecated
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/helpful-warnings/no-empty-named-blocks.js
+  7:1  warning  Unexpected empty named import block  import/no-empty-named-blocks
+  8:1  warning  Unexpected empty named import block  import/no-empty-named-blocks
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/helpful-warnings/no-mutable-exports.js
+  6:8  error  Exporting mutable 'var' binding, use 'const' instead  import/no-mutable-exports
+  7:8  error  Exporting mutable 'let' binding, use 'const' instead  import/no-mutable-exports
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/helpful-warnings/no-named-as-default-member.js
+   9:13  error  Caution: `foo` also has a named export `bar`. Check if you meant to write `import {bar} from '../utils/no-named-as-default.js'` instead   import/no-named-as-default-member
+  12:14  error  Caution: `foo2` also has a named export `bar`. Check if you meant to write `import {bar} from '../utils/no-named-as-default.js'` instead  import/no-named-as-default-member
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/helpful-warnings/no-named-as-default.js
+  11:8  error  Using exported name 'bar' as identifier for default import  import/no-named-as-default
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/module-systems/no-amd.js
+  6:1  error  Expected imports instead of AMD define()   import/no-amd
+  7:1  error  Expected imports instead of AMD require()  import/no-amd
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/module-systems/no-import-module-exports.js
+  12:1  error  Cannot use import declarations in modules that export using CommonJS (module.exports = 'foo' or exports.bar = 'hi')  import/no-import-module-exports
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/static-analysis/default.js
+  4:8  error  No default export found in imported module "../utils/utils-math.js"  import/default
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/static-analysis/enforce-node-protocol-usage.js
+   7:16  warning  Prefer `fs` over `node:fs`                    import/enforce-node-protocol-usage
+   8:26  warning  Prefer `fs` over `node:fs`                    import/enforce-node-protocol-usage
+  11:21  warning  Prefer `fs/promises` over `node:fs/promises`  import/enforce-node-protocol-usage
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/static-analysis/named.js
+  2:10  error  hello not found in '../utils/utils.js'  import/named
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/static-analysis/no-absolute-path.js
+   6:16  warning  Do not import modules using an absolute path  import/no-absolute-path
+   7:16  warning  Do not import modules using an absolute path  import/no-absolute-path
+   9:20  warning  Do not import modules using an absolute path  import/no-absolute-path
+  10:20  warning  Do not import modules using an absolute path  import/no-absolute-path
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/static-analysis/no-cycle-a.js
+  2:1  error  Dependency cycle detected  import/no-cycle
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/static-analysis/no-cycle-b.js
+  2:1  error  Dependency cycle detected  import/no-cycle
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/static-analysis/no-dynamic-require.js
+   6:13  error  Calls to require() should use string literals  import/no-dynamic-require
+  10:14  error  Calls to require() should use string literals  import/no-dynamic-require
+  11:15  error  Calls to require() should use string literals  import/no-dynamic-require
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/static-analysis/no-unresolved.js
+  2:19  error  Unable to resolve path to module '../utils/utils2.js'                 import/no-unresolved
+  6:22  error  Unable to resolve path to module '../utils/utils3.js'                 import/no-unresolved
+  9:23  error  Casing of ../utils/UTILS.js does not match the underlying filesystem  import/no-unresolved
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/static-analysis/no-useless-path-segments.js
+   6:8  warning  Useless path segments for "./../my-project/pages/about.js", should be "../my-project/pages/about.js"  import/no-useless-path-segments
+   7:8  warning  Useless path segments for "./../my-project/pages/about", should be "../my-project/pages/about"        import/no-useless-path-segments
+  10:8  warning  Useless path segments for "./pages//about", should be "./pages/about"                                 import/no-useless-path-segments
+  11:8  warning  Useless path segments for "./pages/", should be "./pages"                                             import/no-useless-path-segments
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/style-guide/dynamic-import-chunkname.js
+   9:1  error  dynamic imports require a block comment padded with spaces - /* foo */   import/dynamic-import-chunkname
+  10:1  error  dynamic imports require a "webpack" comment with valid syntax            import/dynamic-import-chunkname
+  19:1  error  dynamic imports require a "webpack" comment with valid syntax            import/dynamic-import-chunkname
+  25:1  error  dynamic imports require a /* foo */ style comment, not a // foo comment  import/dynamic-import-chunkname
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/style-guide/exports-last.js
+  4:1  error  Export statements should appear at the end of the file  import/exports-last
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/style-guide/extensions.js
+   6:17  error  Missing file extension for "./foo"        import/extensions
+   8:17  error  Missing file extension for "./bar"        import/extensions
+  10:23  error  Missing file extension for "./Component"  import/extensions
+  18:18  error  Missing file extension for "@/foo"        import/extensions
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/style-guide/first.js
+  7:1  warning  Import in body of module; reorder to top  import/first
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/style-guide/group-exports.js
+   7:1  error  Multiple named export declarations; consolidate all named exports into a single export declaration  import/group-exports
+  11:1  error  Multiple named export declarations; consolidate all named exports into a single export declaration  import/group-exports
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/style-guide/no-duplicates.js
+  2:19  warning  '/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/utils/utils.js' imported multiple times  import/no-duplicates
+  3:28  warning  '/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/utils/utils.js' imported multiple times  import/no-duplicates
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/style-guide/no-named-default.js
+  6:21  error  Use default import syntax to import 'welcome2'  import/no-named-default
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/style-guide/no-namespace.js
+  11:8   warning  Unexpected namespace import  import/no-namespace
+  12:24  warning  Unexpected namespace import  import/no-namespace
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/style-guide/no-unassigned-import.js
+  6:1  error  Imported module should be assigned  import/no-unassigned-import
+  7:1  error  Imported module should be assigned  import/no-unassigned-import
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/utils/utils-math.js
+  3:27  error  Arrow function should not return assignment  no-return-assign
+  9:27  error  Arrow function should not return assignment  no-return-assign
+
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/import/utils/utils.js
+   7:27  error  Arrow function should not return assignment  no-return-assign
+  13:27  error  Arrow function should not return assignment  no-return-assign
+
+✖ 58 problems (40 errors, 18 warnings)
+  0 errors and 14 warnings potentially fixable with the `--fix` option.
+

@@ -1,0 +1,23 @@
+Legend: production dependency, optional only, dev only
+
+@houheaven/eslint-config-helper@2.1.14 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/packages/v2-legacy
+│
+│   devDependencies:
+└── eslint@8.57.1
+
+@houheaven/eslint-config-helper@3.4.6 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/packages/v3-flat
+│
+│   devDependencies:
+└── eslint@9.39.5
+
+demo-v2@1.0.0 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v2 (PRIVATE)
+│
+│   devDependencies:
+└── eslint@8.57.1
+
+demo-v3@1.0.0 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3 (PRIVATE)
+│
+│   devDependencies:
+└── eslint@9.39.4
+
+4 packages in 6 projects
