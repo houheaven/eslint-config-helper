@@ -6,6 +6,7 @@
 /* eslint-disable @typescript-eslint/no-empty-function */
 /* eslint-disable @typescript-eslint/parameter-properties */
 /* eslint-disable @typescript-eslint/explicit-function-return-type */
+/* eslint-disable @typescript-eslint/no-unused-private-class-members */
 
 function f(a = 0, b: number) {}
 function f(a: number, b = 0, c: number) {}
