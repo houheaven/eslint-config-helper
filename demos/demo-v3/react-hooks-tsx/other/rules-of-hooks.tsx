@@ -18,7 +18,6 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable import/group-exports */
 /* eslint-disable react/boolean-prop-naming */
-/* eslint-disable react/function-component-definition */
 
 import React, { useEffect, useState } from "react";
 

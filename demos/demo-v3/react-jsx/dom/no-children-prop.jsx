@@ -11,11 +11,8 @@
 //   （render props 是合法且常用的模式）
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable react/prop-types */
 /* eslint-disable arrow-parens */
-/* eslint-disable react/function-component-definition */
-/* eslint-disable react/jsx-one-expression-per-line */
 
 import React from "react";
 

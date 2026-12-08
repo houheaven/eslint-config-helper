@@ -17,7 +17,6 @@
 
 /* eslint-disable no-unused-vars */
 /* eslint-disable react/no-multi-comp */
-/* eslint-disable max-classes-per-file */
 
 import React from "react";
 

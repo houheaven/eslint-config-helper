@@ -3,7 +3,7 @@
 
 <template>
   <!-- ✗ BAD -->
-  <div v-if="$scopedSlots.default"><slot></slot></div>
+  <div v-if="$scopedSlots.default"><slot /></div>
 </template>
 
 <script>

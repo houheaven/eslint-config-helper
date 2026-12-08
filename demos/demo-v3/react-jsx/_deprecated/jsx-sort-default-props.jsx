@@ -14,8 +14,6 @@
 
 /* eslint react/jsx-sort-default-props: ["error", { ignoreCase: false }] */
 /* eslint-disable react/sort-default-props */
-/* eslint-disable react/function-component-definition */
-/* eslint-disable react/jsx-one-expression-per-line */
 /* eslint-disable react/prop-types */
 /* eslint-disable object-curly-newline */
 

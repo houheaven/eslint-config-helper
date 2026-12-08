@@ -3,7 +3,6 @@
 
 /* eslint-disable camelcase */
 /* eslint-disable prefer-const */
-/* eslint-disable max-classes-per-file */
 /* eslint-disable @typescript-eslint/no-redeclare */
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable @typescript-eslint/no-extraneous-class */

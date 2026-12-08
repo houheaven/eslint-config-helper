@@ -15,7 +15,6 @@
 /* eslint-disable prefer-arrow-callback */
 /* eslint-disable react/display-name */
 /* eslint-disable react/jsx-props-no-spreading */
-/* eslint-disable @typescript-eslint/naming-convention */
 /* eslint-disable object-curly-newline */
 
 import React from "react";
@@ -36,7 +35,7 @@ const BadInput1 = React.forwardRef<HTMLInputElement, React.InputHTMLAttributes<H
 });
 
 // ❌ 错误示例：命名 forwardRef 组件同样不能省略 ref 参数
-const BadInput2 = React.forwardRef<HTMLInputElement, React.InputHTMLAttributes<HTMLInputElement>>(function BadInput2(props) {
+const BadInput2 = React.forwardRef<HTMLInputElement, React.InputHTMLAttributes<HTMLInputElement>>(function BadInput2Render(props) {
   return <input {...props} />;
 });
 

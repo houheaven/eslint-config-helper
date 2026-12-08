@@ -11,8 +11,6 @@
 // - 用 this.xxx() 或 props.xxx 引用即视为已使用
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
-
 import React from "react";
 
 class Demo extends React.Component {

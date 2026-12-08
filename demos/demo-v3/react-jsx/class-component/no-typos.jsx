@@ -12,7 +12,6 @@
 //   （全小写）这类误写；以及应为 static 的方法忘记 static 关键字。
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable react/sort-comp */
 
 import React from "react";

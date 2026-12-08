@@ -1,7 +1,6 @@
 
 // @ts-nocheck: 关闭 TS 检查，只显示 ESLint 报错
 
-/* eslint-disable no-undefined */
 /* eslint-disable @typescript-eslint/no-shadow */
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable @typescript-eslint/no-explicit-any */

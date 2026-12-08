@@ -14,7 +14,6 @@
 // ==========================================================
 
 /* eslint-disable import/no-unresolved */
-/* eslint-disable max-classes-per-file */
 /* eslint-disable react/no-multi-comp */
 
 import React from "react";

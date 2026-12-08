@@ -13,10 +13,6 @@
 // - sandbox="" 表示最严格（默认拒绝一切能力）
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
-/* eslint-disable react/function-component-definition */
-/* eslint-disable react/jsx-sort-props */
-
 import React from "react";
 
 function Demo() {

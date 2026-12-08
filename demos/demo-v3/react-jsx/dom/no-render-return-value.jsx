@@ -11,7 +11,6 @@
 
 /* eslint-disable import/no-unresolved */
 /* eslint-disable react/no-deprecated */
-/* eslint-disable react/function-component-definition */
 /* eslint-disable object-curly-newline */
 
 import React from "react";

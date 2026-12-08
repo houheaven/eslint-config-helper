@@ -13,11 +13,9 @@
 // ==========================================================
 
 /* eslint react-hooks/fbt: ["warn"] */
-
 /* eslint-disable @stylistic/member-delimiter-style */
 /* eslint-disable @typescript-eslint/explicit-function-return-type */
 /* eslint-disable @typescript-eslint/explicit-module-boundary-types */
-/* eslint-disable react/function-component-definition */
 /* eslint-disable import/prefer-default-export */
 
 import React from "react";

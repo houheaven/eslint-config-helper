@@ -13,7 +13,6 @@
 /* eslint-disable @typescript-eslint/explicit-function-return-type */
 /* eslint-disable @typescript-eslint/explicit-module-boundary-types */
 /* eslint-disable import/group-exports */
-/* eslint-disable react/function-component-definition */
 /* eslint-disable react-hooks/set-state-in-effect */
 
 import React, { useEffect, useMemo, useState } from "react";

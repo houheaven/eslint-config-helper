@@ -12,9 +12,7 @@
 // - propNamePattern: 可选，指定允许的 render prop 命名模式
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable react/prop-types */
-/* eslint-disable react/function-component-definition */
 /* eslint-disable arrow-parens */
 /* eslint-disable object-curly-newline */
 /* eslint-disable react/jsx-no-bind */

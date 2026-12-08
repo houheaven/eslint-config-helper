@@ -1,6 +1,6 @@
 
 <script>
-/* ✗ BAD */
+  /* ✗ BAD */
   export default {
     name: "demo",
     computed: {

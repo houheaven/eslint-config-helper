@@ -14,7 +14,6 @@
 //   （默认 false，仅在 React 16.3+ 会把 UNSAFE_ 生命周期视作不安全）
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable camelcase */
 /* eslint-disable react/sort-comp */
 

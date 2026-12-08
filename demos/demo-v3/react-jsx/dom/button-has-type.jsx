@@ -12,9 +12,6 @@
 // - reset:   false 禁止 <button type="reset">（清空表单，误触发风险高）
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
-/* eslint-disable react/function-component-definition */
-
 import React from "react";
 
 function Demo() {

@@ -14,7 +14,6 @@
 // 让示例只保留 no-will-update-set-state 的报错。
 // ==========================================================
 
-/* eslint-disable max-classes-per-file */
 /* eslint-disable react/no-unsafe */
 /* eslint-disable camelcase */
 /* eslint-disable react/no-multi-comp */

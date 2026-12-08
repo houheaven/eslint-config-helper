@@ -11,9 +11,7 @@
 // - 该规则无 options
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable arrow-parens */
-/* eslint-disable react/function-component-definition */
 
 import React from "react";
 

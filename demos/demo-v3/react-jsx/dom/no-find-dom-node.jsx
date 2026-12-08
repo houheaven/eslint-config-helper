@@ -12,7 +12,6 @@
 
 /* eslint-disable import/no-unresolved */
 /* eslint-disable react/no-multi-comp */
-/* eslint-disable max-classes-per-file */
 /* eslint-disable object-curly-newline */
 
 import React from "react";

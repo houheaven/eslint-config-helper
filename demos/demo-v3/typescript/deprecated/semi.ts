@@ -1,7 +1,6 @@
 
 // @ts-nocheck: 关闭 TS 检查，只显示 ESLint 报错
 
-/* eslint-disable max-classes-per-file */
 /* eslint-disable import/group-exports */
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable @typescript-eslint/no-unnecessary-condition */

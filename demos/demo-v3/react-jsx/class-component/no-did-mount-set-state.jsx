@@ -11,7 +11,6 @@
 //   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/no-did-mount-set-state.md
 // ==========================================================
 
-/* eslint-disable max-classes-per-file */
 /* eslint-disable react/no-multi-comp */
 /* eslint-disable object-curly-newline */
 

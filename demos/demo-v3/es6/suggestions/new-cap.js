@@ -1,6 +1,4 @@
 
-/* eslint-disable max-classes-per-file */
-
 function Sum(a, b) {
   return a + b;
 }

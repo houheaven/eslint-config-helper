@@ -11,8 +11,6 @@
 // - "只在 setState 里被写、从不被读取"会被视为 unused
 // ==========================================================
 
-/* eslint-disable react/jsx-one-expression-per-line */
-
 import React from "react";
 
 class Demo extends React.Component {

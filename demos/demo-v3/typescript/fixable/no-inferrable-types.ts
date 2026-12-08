@@ -2,13 +2,14 @@
 // @ts-nocheck: 关闭 TS 检查，只显示 ESLint 报错
 
 /* eslint-disable no-void */
-/* eslint-disable no-undefined */
 /* eslint-disable prefer-regex-literals */
 /* eslint-disable require-unicode-regexp */
 /* eslint-disable @typescript-eslint/no-shadow */
 /* eslint-disable @typescript-eslint/no-redeclare */
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable @typescript-eslint/no-empty-function */
+/* eslint-disable @typescript-eslint/no-meaningless-void-operator */
+/* eslint-disable @typescript-eslint/naming-convention */
 /* eslint-disable @typescript-eslint/explicit-function-return-type */
 
 const a: bigint = 10n;
