@@ -142,7 +142,7 @@ module.exports = {
 
     // 每个文件强制 Class 类的最大数量
     // https://zh-hans.eslint.org/docs/latest/rules/max-classes-per-file
-    "max-classes-per-file": ["error", 1],
+    "max-classes-per-file": ["off", 1],
 
     // 要求构造器函数首字母大写
     // https://zh-hans.eslint.org/docs/latest/rules/new-cap
