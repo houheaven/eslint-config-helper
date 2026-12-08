@@ -292,8 +292,8 @@ importers:
         specifier: 4.4.6
         version: 4.4.6(@typescript-eslint/parser@8.57.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint-plugin-import@2.32.0)(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)
       eslint-plugin-html:
-        specifier: 8.1.4
-        version: 8.1.4
+        specifier: 8.2.1
+        version: 8.2.1
       eslint-plugin-import:
         specifier: 2.32.0
         version: 2.32.0(@typescript-eslint/parser@8.57.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint-import-resolver-typescript@4.4.6)(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)
@@ -1295,6 +1295,10 @@ packages:
 
   eslint-plugin-html@8.1.4:
     resolution: {integrity: sha512-Eno3oPEj3s6AhvDJ5zHhnHPDvXp6LNFXuy3w51fNebOKYuTrfjOHUGwP+mOrGFpR6eOJkO1xkB8ivtbfMjbMjg==}
+    engines: {node: '>=16.0.0'}
+
+  eslint-plugin-html@8.2.1:
+    resolution: {integrity: sha512-Xn6QOifC3niiqDojZ/hgGRCj+YOefDHtT6ShwM65/+goFCNFcTTXUoXcjht+gvuds2I6r3tmM5XWQuTOOF5lhw==}
     engines: {node: '>=16.0.0'}
 
   eslint-plugin-import@2.32.0:
@@ -3630,6 +3634,10 @@ snapshots:
       - supports-color
 
   eslint-plugin-html@8.1.4:
+    dependencies:
+      htmlparser2: 10.1.0
+
+  eslint-plugin-html@8.2.1:
     dependencies:
       htmlparser2: 10.1.0
 
