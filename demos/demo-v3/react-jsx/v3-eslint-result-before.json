@@ -6490,31 +6490,14 @@
       "messages": [],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (2). Maximum allowed is 1.",
-          "line": 18,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 49,
-          "endColumn": 36,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 37,
+          "line": 36,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 47,
+          "endLine": 46,
           "endColumn": 2,
           "suppressions": [
             {
@@ -6527,16 +6510,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break after this opening brace.",
-          "line": 49,
+          "line": 48,
           "column": 8,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakAfterOpeningBrace",
-          "endLine": 49,
+          "endLine": 48,
           "endColumn": 9,
           "fix": {
             "range": [
-              1332,
-              1332
+              1290,
+              1290
             ],
             "text": "\n"
           },
@@ -6551,16 +6534,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break before this closing brace.",
-          "line": 49,
+          "line": 48,
           "column": 34,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakBeforeClosingBrace",
-          "endLine": 49,
+          "endLine": 48,
           "endColumn": 35,
           "fix": {
             "range": [
-              1357,
-              1357
+              1315,
+              1315
             ],
             "text": "\n"
           },
@@ -8029,31 +8012,14 @@
       "messages": [],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (2). Maximum allowed is 1.",
-          "line": 18,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 58,
-          "endColumn": 3,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'id' is missing in props validation",
-          "line": 26,
+          "line": 25,
           "column": 19,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 26,
+          "endLine": 25,
           "endColumn": 21,
           "suppressions": [
             {
@@ -8066,11 +8032,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'id' is missing in props validation",
-          "line": 26,
+          "line": 25,
           "column": 37,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 26,
+          "endLine": 25,
           "endColumn": 39,
           "suppressions": [
             {
@@ -8083,11 +8049,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 43,
+          "line": 42,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 53,
+          "endLine": 52,
           "endColumn": 2,
           "suppressions": [
             {
@@ -12596,14 +12562,14 @@
         {
           "ruleId": null,
           "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 20,
+          "line": 19,
           "column": 1,
           "severity": 1,
           "nodeType": null,
           "fix": {
             "range": [
-              656,
-              712
+              614,
+              670
             ],
             "text": " "
           }
@@ -12612,52 +12578,35 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 47,
+          "line": 46,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 51,
+          "endLine": 50,
           "endColumn": 2
         },
         {
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 54,
+          "line": 53,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 58,
+          "endLine": 57,
           "endColumn": 2
         }
       ],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (3). Maximum allowed is 1.",
-          "line": 22,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 60,
-          "endColumn": 29,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 34,
+          "line": 33,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 43,
+          "endLine": 42,
           "endColumn": 2,
           "suppressions": [
             {
@@ -12670,11 +12619,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 47,
+          "line": 46,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 51,
+          "endLine": 50,
           "endColumn": 2,
           "suppressions": [
             {
@@ -12687,11 +12636,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'SecondClass' is defined but never used.",
-          "line": 47,
+          "line": 46,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 47,
+          "endLine": 46,
           "endColumn": 18,
           "suggestions": [
             {
@@ -12701,8 +12650,8 @@
               },
               "fix": {
                 "range": [
-                  1186,
-                  1280
+                  1144,
+                  1238
                 ],
                 "text": ""
               },
@@ -12720,11 +12669,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 54,
+          "line": 53,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 58,
+          "endLine": 57,
           "endColumn": 2,
           "suppressions": [
             {
@@ -12737,11 +12686,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'ThirdClass' is defined but never used.",
-          "line": 54,
+          "line": 53,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 54,
+          "endLine": 53,
           "endColumn": 17,
           "suggestions": [
             {
@@ -12751,8 +12700,8 @@
               },
               "fix": {
                 "range": [
-                  1303,
-                  1395
+                  1261,
+                  1353
                 ],
                 "text": ""
               },
@@ -12772,7 +12721,7 @@
       "warningCount": 2,
       "fixableErrorCount": 0,
       "fixableWarningCount": 2,
-      "source": "\n// ==========================================================\n// react/no-multi-comp 示例\n// ----------------------------------------------------------\n// 规则含义：单文件内禁止定义多个组件。\n//\n// 推荐配置：[\"error\", { ignoreStateless: true }]\n// - ignoreStateless: true  函数组件（无 state 的 SFC）不计入\n//   —— 允许把多个小的函数组件写在同一文件中；\n// - ignoreStateless: false 默认，函数组件也算，只允许一个组件\n//\n// 由于本项目已开启 ignoreStateless:true，\n// 想触发该规则就必须在同一文件里写 **多个 class 组件**。\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable no-unused-vars */\n/* eslint-disable max-classes-per-file */\n/* eslint-disable react/prefer-stateless-function */\n/* eslint-disable react/function-component-definition */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例 ----------------\n// 一个 class 组件 + 多个函数组件（函数组件被 ignoreStateless 豁免）\nfunction Header() {\n  return <header>header</header>;\n}\n\nfunction Footer() {\n  return <footer>footer</footer>;\n}\n\nclass OnlyOneClass extends React.Component {\n  render() {\n    return (\n      <div>\n        <Header />\n        <Footer />\n      </div>\n    );\n  }\n}\n\n// ---------------- ❌ 错误示例 ----------------\n// 同文件出现第二个 class 组件 —— 会被 no-multi-comp 报错\nclass SecondClass extends React.Component {\n  render() {\n    return <span>second</span>;\n  }\n}\n\n// ❌ 第三个 class 组件也会报\nclass ThirdClass extends React.Component {\n  render() {\n    return <span>third</span>;\n  }\n}\n\nexport default OnlyOneClass;\n",
+      "source": "\n// ==========================================================\n// react/no-multi-comp 示例\n// ----------------------------------------------------------\n// 规则含义：单文件内禁止定义多个组件。\n//\n// 推荐配置：[\"error\", { ignoreStateless: true }]\n// - ignoreStateless: true  函数组件（无 state 的 SFC）不计入\n//   —— 允许把多个小的函数组件写在同一文件中；\n// - ignoreStateless: false 默认，函数组件也算，只允许一个组件\n//\n// 由于本项目已开启 ignoreStateless:true，\n// 想触发该规则就必须在同一文件里写 **多个 class 组件**。\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable no-unused-vars */\n/* eslint-disable react/prefer-stateless-function */\n/* eslint-disable react/function-component-definition */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例 ----------------\n// 一个 class 组件 + 多个函数组件（函数组件被 ignoreStateless 豁免）\nfunction Header() {\n  return <header>header</header>;\n}\n\nfunction Footer() {\n  return <footer>footer</footer>;\n}\n\nclass OnlyOneClass extends React.Component {\n  render() {\n    return (\n      <div>\n        <Header />\n        <Footer />\n      </div>\n    );\n  }\n}\n\n// ---------------- ❌ 错误示例 ----------------\n// 同文件出现第二个 class 组件 —— 会被 no-multi-comp 报错\nclass SecondClass extends React.Component {\n  render() {\n    return <span>second</span>;\n  }\n}\n\n// ❌ 第三个 class 组件也会报\nclass ThirdClass extends React.Component {\n  render() {\n    return <span>third</span>;\n  }\n}\n\nexport default OnlyOneClass;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -26530,41 +26479,24 @@
           "ruleId": "react/no-will-update-set-state",
           "severity": 2,
           "message": "Do not use setState in UNSAFE_componentWillUpdate",
-          "line": 40,
+          "line": 39,
           "column": 5,
           "nodeType": "MemberExpression",
           "messageId": "noSetState",
-          "endLine": 40,
+          "endLine": 39,
           "endColumn": 18
         }
       ],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (2). Maximum allowed is 1.",
-          "line": 22,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 51,
-          "endColumn": 3,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 36,
+          "line": 35,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 46,
+          "endLine": 45,
           "endColumn": 2,
           "suppressions": [
             {
@@ -26577,11 +26509,11 @@
           "ruleId": "react/no-unsafe",
           "severity": 2,
           "message": "UNSAFE_componentWillUpdate is unsafe for use in async rendering. Update the component to use componentDidUpdate instead. See https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html.",
-          "line": 39,
+          "line": 38,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "unsafeMethod",
-          "endLine": 41,
+          "endLine": 40,
           "endColumn": 4,
           "suppressions": [
             {
@@ -26594,11 +26526,11 @@
           "ruleId": "camelcase",
           "severity": 2,
           "message": "Identifier 'UNSAFE_componentWillUpdate' is not in camel case.",
-          "line": 39,
+          "line": 38,
           "column": 3,
           "nodeType": "Identifier",
           "messageId": "notCamelCase",
-          "endLine": 39,
+          "endLine": 38,
           "endColumn": 29,
           "suppressions": [
             {
@@ -26613,7 +26545,7 @@
       "warningCount": 0,
       "fixableErrorCount": 0,
       "fixableWarningCount": 0,
-      "source": "\n// ==========================================================\n// react/no-will-update-set-state 示例\n// ----------------------------------------------------------\n// 规则含义：禁止在 componentWillUpdate（或其 UNSAFE_ 别名）中\n// 调用 setState。该生命周期已被 React 官方标为 UNSAFE_，\n// 且在其中 setState 会立即触发再一次 update，造成循环。\n//\n// 推荐配置：[\"error\"]\n//   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/no-will-update-set-state.md\n//\n// 注意：本项目同时开启了 react/no-unsafe，UNSAFE_componentWillUpdate\n// 会额外触发 no-unsafe 报错，因此我们在这里 disable no-unsafe，\n// 让示例只保留 no-will-update-set-state 的报错。\n// ==========================================================\n\n/* eslint-disable max-classes-per-file */\n/* eslint-disable react/no-unsafe */\n/* eslint-disable camelcase */\n/* eslint-disable react/no-multi-comp */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例 ----------------\n// 不实现 componentWillUpdate，也不在其中 setState\nclass GoodExample extends React.Component {\n  state = { value: 0 };\n\n  render() {\n    return <div>{this.state.value}</div>;\n  }\n}\n\n// ---------------- ❌ 错误示例 ----------------\n// UNSAFE_componentWillUpdate 里 setState —— 会形成循环 update\nclass BadExample extends React.Component {\n  state = { value: 0 };\n\n  UNSAFE_componentWillUpdate() {\n    this.setState({ value: 1 });\n  }\n\n  render() {\n    return <div>{this.state.value}</div>;\n  }\n}\n\nexport {\n  GoodExample,\n  BadExample,\n};\n",
+      "source": "\n// ==========================================================\n// react/no-will-update-set-state 示例\n// ----------------------------------------------------------\n// 规则含义：禁止在 componentWillUpdate（或其 UNSAFE_ 别名）中\n// 调用 setState。该生命周期已被 React 官方标为 UNSAFE_，\n// 且在其中 setState 会立即触发再一次 update，造成循环。\n//\n// 推荐配置：[\"error\"]\n//   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/no-will-update-set-state.md\n//\n// 注意：本项目同时开启了 react/no-unsafe，UNSAFE_componentWillUpdate\n// 会额外触发 no-unsafe 报错，因此我们在这里 disable no-unsafe，\n// 让示例只保留 no-will-update-set-state 的报错。\n// ==========================================================\n\n/* eslint-disable react/no-unsafe */\n/* eslint-disable camelcase */\n/* eslint-disable react/no-multi-comp */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例 ----------------\n// 不实现 componentWillUpdate，也不在其中 setState\nclass GoodExample extends React.Component {\n  state = { value: 0 };\n\n  render() {\n    return <div>{this.state.value}</div>;\n  }\n}\n\n// ---------------- ❌ 错误示例 ----------------\n// UNSAFE_componentWillUpdate 里 setState —— 会形成循环 update\nclass BadExample extends React.Component {\n  state = { value: 0 };\n\n  UNSAFE_componentWillUpdate() {\n    this.setState({ value: 1 });\n  }\n\n  render() {\n    return <div>{this.state.value}</div>;\n  }\n}\n\nexport {\n  GoodExample,\n  BadExample,\n};\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -29639,41 +29571,24 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 40,
+          "line": 39,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 44,
+          "endLine": 43,
           "endColumn": 2
         }
       ],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (3). Maximum allowed is 1.",
-          "line": 20,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 46,
-          "endColumn": 28,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 32,
+          "line": 31,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 36,
+          "endLine": 35,
           "endColumn": 2,
           "suppressions": [
             {
@@ -29686,11 +29601,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'OkPure' is defined but never used.",
-          "line": 32,
+          "line": 31,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 32,
+          "endLine": 31,
           "endColumn": 13,
           "suggestions": [
             {
@@ -29700,8 +29615,8 @@
               },
               "fix": {
                 "range": [
-                  996,
-                  1099
+                  954,
+                  1057
                 ],
                 "text": ""
               },
@@ -29719,11 +29634,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'label' is missing in props validation",
-          "line": 34,
+          "line": 33,
           "column": 29,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 34,
+          "endLine": 33,
           "endColumn": 34,
           "suppressions": [
             {
@@ -29736,11 +29651,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 40,
+          "line": 39,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 44,
+          "endLine": 43,
           "endColumn": 2,
           "suppressions": [
             {
@@ -29753,11 +29668,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'BadStateless' is defined but never used.",
-          "line": 40,
+          "line": 39,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 40,
+          "endLine": 39,
           "endColumn": 19,
           "suggestions": [
             {
@@ -29767,8 +29682,8 @@
               },
               "fix": {
                 "range": [
-                  1208,
-                  1313
+                  1166,
+                  1271
                 ],
                 "text": ""
               },
@@ -29786,11 +29701,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'label' is missing in props validation",
-          "line": 42,
+          "line": 41,
           "column": 29,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 42,
+          "endLine": 41,
           "endColumn": 34,
           "suppressions": [
             {
@@ -29805,7 +29720,7 @@
       "warningCount": 0,
       "fixableErrorCount": 0,
       "fixableWarningCount": 0,
-      "source": "\n// ==========================================================\n// react/prefer-stateless-function 示例\n// ----------------------------------------------------------\n// 规则含义：如果 class 组件里没有用到 state / 生命周期 / refs，\n// 就应该改写为函数组件（无 state 的 SFC）以简化实现。\n//\n// 推荐配置：[\"warn\", { ignorePureComponents: true }]\n// - ignorePureComponents: true  继承自 React.PureComponent 的类不算\n//   —— 因为 PureComponent 自带 shallowCompare，无法用函数组件平替；\n// - ignorePureComponents: false（默认） PureComponent 也会被检查。\n// 本项目使用 warn 级别，避免存量 class 组件被迫全改。\n// ==========================================================\n\n/* eslint-disable no-unused-vars */\n/* eslint-disable react/prop-types */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable max-classes-per-file */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：确实需要 state ----------------\nclass OkWithState extends React.Component {\n  state = { count: 0 };\n\n  render() {\n    return <div>{this.state.count}</div>;\n  }\n}\n\n// ✅ 正确示例：PureComponent 被 ignorePureComponents:true 豁免\nclass OkPure extends React.PureComponent {\n  render() {\n    return <div>{this.props.label}</div>;\n  }\n}\n\n// ---------------- ❌ 错误示例：无 state / 生命周期 / refs ----------------\n// 只是渲染一个 props —— 完全可以写成函数组件，class 是多余的\nclass BadStateless extends React.Component {\n  render() {\n    return <div>{this.props.label}</div>;\n  }\n}\n\nexport default OkWithState;\n",
+      "source": "\n// ==========================================================\n// react/prefer-stateless-function 示例\n// ----------------------------------------------------------\n// 规则含义：如果 class 组件里没有用到 state / 生命周期 / refs，\n// 就应该改写为函数组件（无 state 的 SFC）以简化实现。\n//\n// 推荐配置：[\"warn\", { ignorePureComponents: true }]\n// - ignorePureComponents: true  继承自 React.PureComponent 的类不算\n//   —— 因为 PureComponent 自带 shallowCompare，无法用函数组件平替；\n// - ignorePureComponents: false（默认） PureComponent 也会被检查。\n// 本项目使用 warn 级别，避免存量 class 组件被迫全改。\n// ==========================================================\n\n/* eslint-disable no-unused-vars */\n/* eslint-disable react/prop-types */\n/* eslint-disable react/no-multi-comp */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：确实需要 state ----------------\nclass OkWithState extends React.Component {\n  state = { count: 0 };\n\n  render() {\n    return <div>{this.state.count}</div>;\n  }\n}\n\n// ✅ 正确示例：PureComponent 被 ignorePureComponents:true 豁免\nclass OkPure extends React.PureComponent {\n  render() {\n    return <div>{this.props.label}</div>;\n  }\n}\n\n// ---------------- ❌ 错误示例：无 state / 生命周期 / refs ----------------\n// 只是渲染一个 props —— 完全可以写成函数组件，class 是多余的\nclass BadStateless extends React.Component {\n  render() {\n    return <div>{this.props.label}</div>;\n  }\n}\n\nexport default OkWithState;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -31275,52 +31190,35 @@
           "ruleId": "react/require-render-return",
           "severity": 2,
           "message": "Your render method should have a return statement",
-          "line": 38,
+          "line": 37,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "noRenderReturn",
-          "endLine": 41,
+          "endLine": 40,
           "endColumn": 4
         },
         {
           "ruleId": "react/require-render-return",
           "severity": 2,
           "message": "Your render method should have a return statement",
-          "line": 46,
+          "line": 45,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "noRenderReturn",
-          "endLine": 49,
+          "endLine": 48,
           "endColumn": 4
         }
       ],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (4). Maximum allowed is 1.",
-          "line": 20,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 52,
-          "endColumn": 25,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 23,
+          "line": 22,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 27,
+          "endLine": 26,
           "endColumn": 2,
           "suppressions": [
             {
@@ -31333,11 +31231,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 30,
+          "line": 29,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 34,
+          "endLine": 33,
           "endColumn": 2,
           "suppressions": [
             {
@@ -31350,11 +31248,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 30,
+          "line": 29,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 34,
+          "endLine": 33,
           "endColumn": 2,
           "suppressions": [
             {
@@ -31367,11 +31265,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'OkReturnNull' is defined but never used.",
-          "line": 30,
+          "line": 29,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 30,
+          "endLine": 29,
           "endColumn": 19,
           "suggestions": [
             {
@@ -31381,8 +31279,8 @@
               },
               "fix": {
                 "range": [
-                  930,
-                  1010
+                  888,
+                  968
                 ],
                 "text": ""
               },
@@ -31400,11 +31298,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 37,
+          "line": 36,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 42,
+          "endLine": 41,
           "endColumn": 2,
           "suppressions": [
             {
@@ -31417,11 +31315,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 37,
+          "line": 36,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 42,
+          "endLine": 41,
           "endColumn": 2,
           "suppressions": [
             {
@@ -31434,11 +31332,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'BadNoReturn' is defined but never used.",
-          "line": 37,
+          "line": 36,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 37,
+          "endLine": 36,
           "endColumn": 18,
           "suggestions": [
             {
@@ -31448,8 +31346,8 @@
               },
               "fix": {
                 "range": [
-                  1073,
-                  1205
+                  1031,
+                  1163
                 ],
                 "text": ""
               },
@@ -31467,11 +31365,11 @@
           "ruleId": "no-unused-expressions",
           "severity": 2,
           "message": "Expected an assignment or function call and instead saw an expression.",
-          "line": 40,
+          "line": 39,
           "column": 5,
           "nodeType": "ExpressionStatement",
           "messageId": "unusedExpression",
-          "endLine": 40,
+          "endLine": 39,
           "endColumn": 20,
           "suppressions": [
             {
@@ -31484,11 +31382,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 45,
+          "line": 44,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 50,
+          "endLine": 49,
           "endColumn": 2,
           "suppressions": [
             {
@@ -31501,11 +31399,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 45,
+          "line": 44,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 50,
+          "endLine": 49,
           "endColumn": 2,
           "suppressions": [
             {
@@ -31518,11 +31416,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'BadOnlySideEffect' is defined but never used.",
-          "line": 45,
+          "line": 44,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 45,
+          "endLine": 44,
           "endColumn": 24,
           "suggestions": [
             {
@@ -31532,8 +31430,8 @@
               },
               "fix": {
                 "range": [
-                  1245,
-                  1365
+                  1203,
+                  1323
                 ],
                 "text": ""
               },
@@ -31553,7 +31451,7 @@
       "warningCount": 1,
       "fixableErrorCount": 0,
       "fixableWarningCount": 1,
-      "source": "\n// ==========================================================\n// react/require-render-return 示例\n// ----------------------------------------------------------\n// 规则含义：class 组件的 render 方法必须显式 return 一个值\n// （JSX / null / false 都行），否则会被判定为忘写 return。\n//\n// 推荐配置：[\"error\"]（本规则无 options）\n// 官方文档：\n//   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/require-render-return.md\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable no-unused-vars */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable react/prefer-stateless-function */\n/* eslint-disable max-classes-per-file */\n/* eslint-disable no-unused-expressions */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：render 显式 return ----------------\nclass OkReturn extends React.Component {\n  render() {\n    return <div>ok</div>;\n  }\n}\n\n// ✅ 正确示例：return null 同样被认为\"显式 return\"\nclass OkReturnNull extends React.Component {\n  render() {\n    return null;\n  }\n}\n\n// ---------------- ❌ 错误示例：render 没有 return ----------------\nclass BadNoReturn extends React.Component {\n  render() {\n    // 忘了写 return，只留一个 JSX 表达式 —— 组件会渲染 undefined\n    <div>bad</div>;\n  }\n}\n\n// ❌ 错误示例：render 里只写了个字符串表达式，没 return\nclass BadOnlySideEffect extends React.Component {\n  render() {\n    // 表达式后就退出 —— render 必须返回可渲染内容\n    \"no return\";\n  }\n}\n\nexport default OkReturn;\n",
+      "source": "\n// ==========================================================\n// react/require-render-return 示例\n// ----------------------------------------------------------\n// 规则含义：class 组件的 render 方法必须显式 return 一个值\n// （JSX / null / false 都行），否则会被判定为忘写 return。\n//\n// 推荐配置：[\"error\"]（本规则无 options）\n// 官方文档：\n//   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/require-render-return.md\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable no-unused-vars */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable react/prefer-stateless-function */\n/* eslint-disable no-unused-expressions */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：render 显式 return ----------------\nclass OkReturn extends React.Component {\n  render() {\n    return <div>ok</div>;\n  }\n}\n\n// ✅ 正确示例：return null 同样被认为\"显式 return\"\nclass OkReturnNull extends React.Component {\n  render() {\n    return null;\n  }\n}\n\n// ---------------- ❌ 错误示例：render 没有 return ----------------\nclass BadNoReturn extends React.Component {\n  render() {\n    // 忘了写 return，只留一个 JSX 表达式 —— 组件会渲染 undefined\n    <div>bad</div>;\n  }\n}\n\n// ❌ 错误示例：render 里只写了个字符串表达式，没 return\nclass BadOnlySideEffect extends React.Component {\n  render() {\n    // 表达式后就退出 —— render 必须返回可渲染内容\n    \"no return\";\n  }\n}\n\nexport default OkReturn;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -33008,41 +32906,24 @@
           "ruleId": "react/sort-comp",
           "severity": 2,
           "message": "render should be placed after componentDidMount",
-          "line": 55,
+          "line": 54,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "unsortedProps",
-          "endLine": 57,
+          "endLine": 56,
           "endColumn": 4
         }
       ],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (2). Maximum allowed is 1.",
-          "line": 28,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 69,
-          "endColumn": 24,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "react/state-in-constructor",
           "severity": 2,
           "message": "State initialization should be in a class property",
-          "line": 36,
+          "line": 35,
           "column": 5,
           "nodeType": "AssignmentExpression",
           "messageId": "stateInitClassProp",
-          "endLine": 36,
+          "endLine": 35,
           "endColumn": 30,
           "suppressions": [
             {
@@ -33055,11 +32936,11 @@
           "ruleId": "react/no-unused-state",
           "severity": 2,
           "message": "Unused state field: 'count'",
-          "line": 36,
+          "line": 35,
           "column": 20,
           "nodeType": "Property",
           "messageId": "unusedStateField",
-          "endLine": 36,
+          "endLine": 35,
           "endColumn": 28,
           "suppressions": [
             {
@@ -33072,11 +32953,11 @@
           "ruleId": "react/no-unused-class-component-methods",
           "severity": 2,
           "message": "Unused method or property \"handleClick\" of class \"OkOrder\"",
-          "line": 43,
+          "line": 42,
           "column": 3,
           "nodeType": "Identifier",
           "messageId": "unusedWithClass",
-          "endLine": 43,
+          "endLine": 42,
           "endColumn": 14,
           "suppressions": [
             {
@@ -33089,11 +32970,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'label' is missing in props validation",
-          "line": 48,
+          "line": 47,
           "column": 29,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 48,
+          "endLine": 47,
           "endColumn": 34,
           "suppressions": [
             {
@@ -33106,11 +32987,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 53,
+          "line": 52,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 67,
+          "endLine": 66,
           "endColumn": 2,
           "suppressions": [
             {
@@ -33123,11 +33004,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'BadOrder' is defined but never used.",
-          "line": 53,
+          "line": 52,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 53,
+          "endLine": 52,
           "endColumn": 15,
           "suggestions": [
             {
@@ -33137,8 +33018,8 @@
               },
               "fix": {
                 "range": [
-                  1505,
-                  1766
+                  1463,
+                  1724
                 ],
                 "text": ""
               },
@@ -33156,11 +33037,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'label' is missing in props validation",
-          "line": 56,
+          "line": 55,
           "column": 29,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 56,
+          "endLine": 55,
           "endColumn": 34,
           "suppressions": [
             {
@@ -33173,11 +33054,11 @@
           "ruleId": "react/state-in-constructor",
           "severity": 2,
           "message": "State initialization should be in a class property",
-          "line": 61,
+          "line": 60,
           "column": 5,
           "nodeType": "AssignmentExpression",
           "messageId": "stateInitClassProp",
-          "endLine": 61,
+          "endLine": 60,
           "endColumn": 30,
           "suppressions": [
             {
@@ -33190,11 +33071,11 @@
           "ruleId": "react/no-unused-state",
           "severity": 2,
           "message": "Unused state field: 'count'",
-          "line": 61,
+          "line": 60,
           "column": 20,
           "nodeType": "Property",
           "messageId": "unusedStateField",
-          "endLine": 61,
+          "endLine": 60,
           "endColumn": 28,
           "suppressions": [
             {
@@ -33209,7 +33090,7 @@
       "warningCount": 0,
       "fixableErrorCount": 0,
       "fixableWarningCount": 0,
-      "source": "\n// ==========================================================\n// react/sort-comp 示例\n// ----------------------------------------------------------\n// 规则含义：class 组件里静态方法、生命周期、handler、render\n// 的书写顺序应遵循一致约定。\n//\n// 推荐配置（默认 order）：\n//   [\"static-methods\", \"lifecycle\", \"everything-else\", \"render\"]\n// - static-methods    静态方法（getDerivedStateFromProps 等）\n// - lifecycle         constructor / componentDidMount / componentWillUnmount ...\n// - everything-else   业务方法（handleXxx / renderXxx 等）\n// - render            render() 必须放在最后\n//\n// 本项目使用 warn 级别，减少存量文件的重排压力。\n// 官方文档：\n//   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/sort-comp.md\n// ==========================================================\n\n/* eslint-disable no-unused-vars */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable max-classes-per-file */\n/* eslint-disable react/no-unused-class-component-methods */\n/* eslint-disable react/state-in-constructor */\n/* eslint-disable react/no-unused-state */\n/* eslint-disable react/prop-types */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：static -> lifecycle -> handlers -> render ----------------\nclass OkOrder extends React.Component {\n  static defaultProps = { label: \"ok\" };\n\n  constructor(props) {\n    super(props);\n    this.state = { count: 0 };\n  }\n\n  componentDidMount() {\n    // ok\n  }\n\n  handleClick = () => {\n    // ok\n  };\n\n  render() {\n    return <div>{this.props.label}</div>;\n  }\n}\n\n// ---------------- ❌ 错误示例：render 出现在生命周期之前 ----------------\nclass BadOrder extends React.Component {\n  // render 应该放最后 —— 这里被塞到了 constructor 之前\n  render() {\n    return <div>{this.props.label}</div>;\n  }\n\n  constructor(props) {\n    super(props);\n    this.state = { count: 0 };\n  }\n\n  componentDidMount() {\n    // bad\n  }\n}\n\nexport default OkOrder;\n",
+      "source": "\n// ==========================================================\n// react/sort-comp 示例\n// ----------------------------------------------------------\n// 规则含义：class 组件里静态方法、生命周期、handler、render\n// 的书写顺序应遵循一致约定。\n//\n// 推荐配置（默认 order）：\n//   [\"static-methods\", \"lifecycle\", \"everything-else\", \"render\"]\n// - static-methods    静态方法（getDerivedStateFromProps 等）\n// - lifecycle         constructor / componentDidMount / componentWillUnmount ...\n// - everything-else   业务方法（handleXxx / renderXxx 等）\n// - render            render() 必须放在最后\n//\n// 本项目使用 warn 级别，减少存量文件的重排压力。\n// 官方文档：\n//   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/sort-comp.md\n// ==========================================================\n\n/* eslint-disable no-unused-vars */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable react/no-unused-class-component-methods */\n/* eslint-disable react/state-in-constructor */\n/* eslint-disable react/no-unused-state */\n/* eslint-disable react/prop-types */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：static -> lifecycle -> handlers -> render ----------------\nclass OkOrder extends React.Component {\n  static defaultProps = { label: \"ok\" };\n\n  constructor(props) {\n    super(props);\n    this.state = { count: 0 };\n  }\n\n  componentDidMount() {\n    // ok\n  }\n\n  handleClick = () => {\n    // ok\n  };\n\n  render() {\n    return <div>{this.props.label}</div>;\n  }\n}\n\n// ---------------- ❌ 错误示例：render 出现在生命周期之前 ----------------\nclass BadOrder extends React.Component {\n  // render 应该放最后 —— 这里被塞到了 constructor 之前\n  render() {\n    return <div>{this.props.label}</div>;\n  }\n\n  constructor(props) {\n    super(props);\n    this.state = { count: 0 };\n  }\n\n  componentDidMount() {\n    // bad\n  }\n}\n\nexport default OkOrder;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -34664,41 +34545,24 @@
           "ruleId": "react/state-in-constructor",
           "severity": 2,
           "message": "State initialization should be in a class property",
-          "line": 38,
+          "line": 37,
           "column": 5,
           "nodeType": "AssignmentExpression",
           "messageId": "stateInitClassProp",
-          "endLine": 38,
+          "endLine": 37,
           "endColumn": 30
         }
       ],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (2). Maximum allowed is 1.",
-          "line": 22,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 46,
-          "endColumn": 29,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 34,
+          "line": 33,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 44,
+          "endLine": 43,
           "endColumn": 2,
           "suppressions": [
             {
@@ -34711,11 +34575,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'BadInConstructor' is defined but never used.",
-          "line": 34,
+          "line": 33,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 34,
+          "endLine": 33,
           "endColumn": 23,
           "suggestions": [
             {
@@ -34725,8 +34589,8 @@
               },
               "fix": {
                 "range": [
-                  1055,
-                  1289
+                  1013,
+                  1247
                 ],
                 "text": ""
               },
@@ -34746,7 +34610,7 @@
       "warningCount": 0,
       "fixableErrorCount": 0,
       "fixableWarningCount": 0,
-      "source": "\n// ==========================================================\n// react/state-in-constructor 示例\n// ----------------------------------------------------------\n// 规则含义：class 组件的 state 只能通过 class field\n// 或者 constructor 里赋值来初始化，二选一。\n//\n// 推荐配置：[\"error\", \"never\"]（本项目采用）\n// - \"never\"   要求使用 class field（state = { ... }）\n//             禁止在 constructor 里写 this.state = { ... }；\n// - \"always\"（默认） 反过来，只允许 constructor 里赋值。\n//\n// 本项目沿用 Airbnb / React 官方文档倾向：class field。\n// 官方文档：\n//   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/state-in-constructor.md\n// ==========================================================\n\n/* eslint-disable no-unused-vars */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable max-classes-per-file */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：class field 初始化 state ----------------\nclass OkClassField extends React.Component {\n  state = { count: 0 };\n\n  render() {\n    return <div>{this.state.count}</div>;\n  }\n}\n\n// ---------------- ❌ 错误示例：在 constructor 中赋值 this.state ----------------\nclass BadInConstructor extends React.Component {\n  constructor(props) {\n    super(props);\n    // 本项目配置为 \"never\"，禁止 constructor 里初始化 state\n    this.state = { count: 0 };\n  }\n\n  render() {\n    return <div>{this.state.count}</div>;\n  }\n}\n\nexport default OkClassField;\n",
+      "source": "\n// ==========================================================\n// react/state-in-constructor 示例\n// ----------------------------------------------------------\n// 规则含义：class 组件的 state 只能通过 class field\n// 或者 constructor 里赋值来初始化，二选一。\n//\n// 推荐配置：[\"error\", \"never\"]（本项目采用）\n// - \"never\"   要求使用 class field（state = { ... }）\n//             禁止在 constructor 里写 this.state = { ... }；\n// - \"always\"（默认） 反过来，只允许 constructor 里赋值。\n//\n// 本项目沿用 Airbnb / React 官方文档倾向：class field。\n// 官方文档：\n//   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/state-in-constructor.md\n// ==========================================================\n\n/* eslint-disable no-unused-vars */\n/* eslint-disable react/no-multi-comp */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：class field 初始化 state ----------------\nclass OkClassField extends React.Component {\n  state = { count: 0 };\n\n  render() {\n    return <div>{this.state.count}</div>;\n  }\n}\n\n// ---------------- ❌ 错误示例：在 constructor 中赋值 this.state ----------------\nclass BadInConstructor extends React.Component {\n  constructor(props) {\n    super(props);\n    // 本项目配置为 \"never\"，禁止 constructor 里初始化 state\n    this.state = { count: 0 };\n  }\n\n  render() {\n    return <div>{this.state.count}</div>;\n  }\n}\n\nexport default OkClassField;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -36201,41 +36065,24 @@
           "ruleId": "react/static-property-placement",
           "severity": 2,
           "message": "'defaultProps' should be declared as a static class property.",
-          "line": 44,
+          "line": 43,
           "column": 1,
           "nodeType": "MemberExpression",
           "messageId": "notStaticClassProp",
-          "endLine": 44,
+          "endLine": 43,
           "endColumn": 26
         }
       ],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (2). Maximum allowed is 1.",
-          "line": 25,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 46,
-          "endColumn": 28,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 28,
+          "line": 27,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 34,
+          "endLine": 33,
           "endColumn": 2,
           "suppressions": [
             {
@@ -36248,11 +36095,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'label' is missing in props validation",
-          "line": 32,
+          "line": 31,
           "column": 29,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 32,
+          "endLine": 31,
           "endColumn": 34,
           "suppressions": [
             {
@@ -36265,11 +36112,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 37,
+          "line": 36,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 41,
+          "endLine": 40,
           "endColumn": 2,
           "suppressions": [
             {
@@ -36282,11 +36129,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 37,
+          "line": 36,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 41,
+          "endLine": 40,
           "endColumn": 2,
           "suppressions": [
             {
@@ -36299,11 +36146,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'label' is missing in props validation",
-          "line": 39,
+          "line": 38,
           "column": 29,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 39,
+          "endLine": 38,
           "endColumn": 34,
           "suppressions": [
             {
@@ -36318,7 +36165,7 @@
       "warningCount": 0,
       "fixableErrorCount": 0,
       "fixableWarningCount": 0,
-      "source": "\n// ==========================================================\n// react/static-property-placement 示例\n// ----------------------------------------------------------\n// 规则含义：defaultProps / propTypes / contextType 这类静态\n// 属性的书写位置必须统一。\n//\n// 推荐配置：[\"error\", \"static public field\"]（本项目采用）\n// - \"static public field\"（默认，推荐）\n//     写在 class 内部：`static defaultProps = { ... };`\n// - \"property assignment\"\n//     写在 class 外部：`Foo.defaultProps = { ... };`\n// - \"static getter\"\n//     以 static getter 形式：`static get defaultProps() { ... }`\n//\n// 官方文档：\n//   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/static-property-placement.md\n// ==========================================================\n\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable max-classes-per-file */\n/* eslint-disable react/prop-types */\n/* eslint-disable react/prefer-stateless-function */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：static public field ----------------\nclass OkPlacement extends React.Component {\n  static defaultProps = { label: \"ok\" };\n\n  render() {\n    return <div>{this.props.label}</div>;\n  }\n}\n\n// ---------------- ❌ 错误示例：写在 class 外部 ----------------\nclass BadPlacement extends React.Component {\n  render() {\n    return <div>{this.props.label}</div>;\n  }\n}\n\n// 本项目要求写在 class 内部；这里以外部赋值形式定义 —— 会被规则拦截\nBadPlacement.defaultProps = { label: \"bad\" };\n\nexport default OkPlacement;\n",
+      "source": "\n// ==========================================================\n// react/static-property-placement 示例\n// ----------------------------------------------------------\n// 规则含义：defaultProps / propTypes / contextType 这类静态\n// 属性的书写位置必须统一。\n//\n// 推荐配置：[\"error\", \"static public field\"]（本项目采用）\n// - \"static public field\"（默认，推荐）\n//     写在 class 内部：`static defaultProps = { ... };`\n// - \"property assignment\"\n//     写在 class 外部：`Foo.defaultProps = { ... };`\n// - \"static getter\"\n//     以 static getter 形式：`static get defaultProps() { ... }`\n//\n// 官方文档：\n//   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/static-property-placement.md\n// ==========================================================\n\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable react/prop-types */\n/* eslint-disable react/prefer-stateless-function */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：static public field ----------------\nclass OkPlacement extends React.Component {\n  static defaultProps = { label: \"ok\" };\n\n  render() {\n    return <div>{this.props.label}</div>;\n  }\n}\n\n// ---------------- ❌ 错误示例：写在 class 外部 ----------------\nclass BadPlacement extends React.Component {\n  render() {\n    return <div>{this.props.label}</div>;\n  }\n}\n\n// 本项目要求写在 class 内部；这里以外部赋值形式定义 —— 会被规则拦截\nBadPlacement.defaultProps = { label: \"bad\" };\n\nexport default OkPlacement;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -50075,84 +49922,67 @@
           "ruleId": "react/no-deprecated",
           "severity": 2,
           "message": "componentWillMount is deprecated since React 16.9.0, use UNSAFE_componentWillMount instead, see https://reactjs.org/docs/react-component.html#unsafe_componentwillmount. Use https://github.com/reactjs/react-codemod#rename-unsafe-lifecycles to automatically update your components.",
-          "line": 35,
+          "line": 34,
           "column": 3,
           "nodeType": "Identifier",
           "messageId": "deprecated",
-          "endLine": 35,
+          "endLine": 34,
           "endColumn": 21
         },
         {
           "ruleId": "react/no-deprecated",
           "severity": 2,
           "message": "componentWillReceiveProps is deprecated since React 16.9.0, use UNSAFE_componentWillReceiveProps instead, see https://reactjs.org/docs/react-component.html#unsafe_componentwillreceiveprops. Use https://github.com/reactjs/react-codemod#rename-unsafe-lifecycles to automatically update your components.",
-          "line": 36,
+          "line": 35,
           "column": 3,
           "nodeType": "Identifier",
           "messageId": "deprecated",
-          "endLine": 36,
+          "endLine": 35,
           "endColumn": 28
         },
         {
           "ruleId": "react/no-deprecated",
           "severity": 2,
           "message": "componentWillUpdate is deprecated since React 16.9.0, use UNSAFE_componentWillUpdate instead, see https://reactjs.org/docs/react-component.html#unsafe_componentwillupdate. Use https://github.com/reactjs/react-codemod#rename-unsafe-lifecycles to automatically update your components.",
-          "line": 37,
+          "line": 36,
           "column": 3,
           "nodeType": "Identifier",
           "messageId": "deprecated",
-          "endLine": 37,
+          "endLine": 36,
           "endColumn": 22
         },
         {
           "ruleId": "react/no-deprecated",
           "severity": 2,
           "message": "ReactDOM.render is deprecated since React 18.0.0, use createRoot instead, see https://reactjs.org/link/switch-to-createroot",
-          "line": 43,
+          "line": 42,
           "column": 3,
           "nodeType": "MemberExpression",
           "messageId": "deprecated",
-          "endLine": 43,
+          "endLine": 42,
           "endColumn": 18
         },
         {
           "ruleId": "react/no-deprecated",
           "severity": 2,
           "message": "ReactDOM.unmountComponentAtNode is deprecated since React 18.0.0, use root.unmount instead, see https://reactjs.org/link/switch-to-createroot",
-          "line": 44,
+          "line": 43,
           "column": 3,
           "nodeType": "MemberExpression",
           "messageId": "deprecated",
-          "endLine": 44,
+          "endLine": 43,
           "endColumn": 34
         }
       ],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (2). Maximum allowed is 1.",
-          "line": 24,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 47,
-          "endColumn": 47,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "import/no-unresolved",
           "severity": 2,
           "message": "Unable to resolve path to module 'react-dom'.",
-          "line": 25,
+          "line": 24,
           "column": 22,
           "nodeType": "Literal",
-          "endLine": 25,
+          "endLine": 24,
           "endColumn": 33,
           "suppressions": [
             {
@@ -50165,11 +49995,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 34,
+          "line": 33,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 39,
+          "endLine": 38,
           "endColumn": 2,
           "suppressions": [
             {
@@ -50182,16 +50012,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break after this opening brace.",
-          "line": 47,
+          "line": 46,
           "column": 8,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakAfterOpeningBrace",
-          "endLine": 47,
+          "endLine": 46,
           "endColumn": 9,
           "fix": {
             "range": [
-              1505,
-              1505
+              1463,
+              1463
             ],
             "text": "\n"
           },
@@ -50206,16 +50036,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break before this closing brace.",
-          "line": 47,
+          "line": 46,
           "column": 45,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakBeforeClosingBrace",
-          "endLine": 47,
+          "endLine": 46,
           "endColumn": 46,
           "fix": {
             "range": [
-              1541,
-              1541
+              1499,
+              1499
             ],
             "text": "\n"
           },
@@ -50232,7 +50062,7 @@
       "warningCount": 0,
       "fixableErrorCount": 0,
       "fixableWarningCount": 0,
-      "source": "\n// ==========================================================\n// react/no-deprecated 示例\n// ----------------------------------------------------------\n// 规则含义：禁止使用当前 React 版本已废弃的 API。规则根据\n// eslint-plugin-react 的 settings.react.version 判断哪些 API 已弃用。\n//\n// 常见 deprecated 列表（截至 React 18/19）：\n// - React.render / React.unmountComponentAtNode（React 18 移到 react-dom/client）\n// - React.findDOMNode\n// - componentWillMount / componentWillReceiveProps / componentWillUpdate\n// - React.createFactory\n// - defaultProps（函数组件，React 18.3+）\n//\n// 推荐配置：[\"error\"]\n// - 官方 recommended，无 options\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable max-classes-per-file */\n/* eslint-disable object-curly-newline */\n\nimport React from \"react\";\nimport ReactDOM from \"react-dom\";\n\n// ---------------- ✅ 正确示例：使用当前 API ----------------\nclass OkComponent extends React.Component {\n  componentDidMount() { /* 现代生命周期 */ }\n  render() { return <div>ok</div>; }\n}\n\n// ---------------- ❌ 错误示例：使用已废弃的生命周期 ----------------\nclass BadComponent extends React.Component {\n  componentWillMount() { /* 已废弃 */ }\n  componentWillReceiveProps() { /* 已废弃 */ }\n  componentWillUpdate() { /* 已废弃 */ }\n  render() { return <div>bad</div>; }\n}\n\n// ❌ 错误示例：React 18 已移除的 ReactDOM.render / unmountComponentAtNode\nfunction initApp() {\n  ReactDOM.render(<OkComponent />, document.body);\n  ReactDOM.unmountComponentAtNode(document.body);\n}\n\nexport { OkComponent, BadComponent, initApp };\n",
+      "source": "\n// ==========================================================\n// react/no-deprecated 示例\n// ----------------------------------------------------------\n// 规则含义：禁止使用当前 React 版本已废弃的 API。规则根据\n// eslint-plugin-react 的 settings.react.version 判断哪些 API 已弃用。\n//\n// 常见 deprecated 列表（截至 React 18/19）：\n// - React.render / React.unmountComponentAtNode（React 18 移到 react-dom/client）\n// - React.findDOMNode\n// - componentWillMount / componentWillReceiveProps / componentWillUpdate\n// - React.createFactory\n// - defaultProps（函数组件，React 18.3+）\n//\n// 推荐配置：[\"error\"]\n// - 官方 recommended，无 options\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable object-curly-newline */\n\nimport React from \"react\";\nimport ReactDOM from \"react-dom\";\n\n// ---------------- ✅ 正确示例：使用当前 API ----------------\nclass OkComponent extends React.Component {\n  componentDidMount() { /* 现代生命周期 */ }\n  render() { return <div>ok</div>; }\n}\n\n// ---------------- ❌ 错误示例：使用已废弃的生命周期 ----------------\nclass BadComponent extends React.Component {\n  componentWillMount() { /* 已废弃 */ }\n  componentWillReceiveProps() { /* 已废弃 */ }\n  componentWillUpdate() { /* 已废弃 */ }\n  render() { return <div>bad</div>; }\n}\n\n// ❌ 错误示例：React 18 已移除的 ReactDOM.render / unmountComponentAtNode\nfunction initApp() {\n  ReactDOM.render(<OkComponent />, document.body);\n  ReactDOM.unmountComponentAtNode(document.body);\n}\n\nexport { OkComponent, BadComponent, initApp };\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -51687,40 +51517,23 @@
           "ruleId": "react/no-find-dom-node",
           "severity": 2,
           "message": "Do not use findDOMNode. It doesn’t work with function components and is deprecated in StrictMode. See https://reactjs.org/docs/react-dom.html#finddomnode",
-          "line": 39,
+          "line": 38,
           "column": 18,
           "nodeType": "MemberExpression",
           "messageId": "noFindDOMNode",
-          "endLine": 39,
+          "endLine": 38,
           "endColumn": 38
         }
       ],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (2). Maximum allowed is 1.",
-          "line": 18,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 47,
-          "endColumn": 38,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "import/no-unresolved",
           "severity": 2,
           "message": "Unable to resolve path to module 'react-dom'.",
-          "line": 19,
+          "line": 18,
           "column": 22,
           "nodeType": "Literal",
-          "endLine": 19,
+          "endLine": 18,
           "endColumn": 33,
           "suppressions": [
             {
@@ -51733,11 +51546,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 37,
+          "line": 36,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 45,
+          "endLine": 44,
           "endColumn": 2,
           "suppressions": [
             {
@@ -51750,16 +51563,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break after this opening brace.",
-          "line": 47,
+          "line": 46,
           "column": 8,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakAfterOpeningBrace",
-          "endLine": 47,
+          "endLine": 46,
           "endColumn": 9,
           "fix": {
             "range": [
-              1197,
-              1197
+              1155,
+              1155
             ],
             "text": "\n"
           },
@@ -51774,16 +51587,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break before this closing brace.",
-          "line": 47,
+          "line": 46,
           "column": 36,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakBeforeClosingBrace",
-          "endLine": 47,
+          "endLine": 46,
           "endColumn": 37,
           "fix": {
             "range": [
-              1224,
-              1224
+              1182,
+              1182
             ],
             "text": "\n"
           },
@@ -51800,7 +51613,7 @@
       "warningCount": 0,
       "fixableErrorCount": 0,
       "fixableWarningCount": 0,
-      "source": "\n// ==========================================================\n// react/no-find-dom-node 示例\n// ----------------------------------------------------------\n// 规则含义：禁止使用 ReactDOM.findDOMNode（React 18 已 deprecated、\n// React 19 已移除）。它会破坏抽象，让父组件反向查询子组件的 DOM，\n// 推荐改用 ref。\n//\n// 推荐配置：[\"error\"]\n// - 官方 recommended，无 options\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable max-classes-per-file */\n/* eslint-disable object-curly-newline */\n\nimport React from \"react\";\nimport ReactDOM from \"react-dom\";\n\n// ---------------- ✅ 正确示例：使用 ref ----------------\nclass OkComponent extends React.Component {\n  constructor(props) {\n    super(props);\n    this.divRef = React.createRef();\n  }\n  componentDidMount() {\n    // 直接用 ref 获取 DOM 节点\n    console.log(this.divRef.current);\n  }\n  render() {\n    return <div ref={this.divRef}>ok</div>;\n  }\n}\n\n// ---------------- ❌ 错误示例：使用 findDOMNode ----------------\nclass BadComponent extends React.Component {\n  componentDidMount() {\n    const node = ReactDOM.findDOMNode(this);\n    console.log(node);\n  }\n  render() {\n    return <div>bad</div>;\n  }\n}\n\nexport { OkComponent, BadComponent };\n",
+      "source": "\n// ==========================================================\n// react/no-find-dom-node 示例\n// ----------------------------------------------------------\n// 规则含义：禁止使用 ReactDOM.findDOMNode（React 18 已 deprecated、\n// React 19 已移除）。它会破坏抽象，让父组件反向查询子组件的 DOM，\n// 推荐改用 ref。\n//\n// 推荐配置：[\"error\"]\n// - 官方 recommended，无 options\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable object-curly-newline */\n\nimport React from \"react\";\nimport ReactDOM from \"react-dom\";\n\n// ---------------- ✅ 正确示例：使用 ref ----------------\nclass OkComponent extends React.Component {\n  constructor(props) {\n    super(props);\n    this.divRef = React.createRef();\n  }\n  componentDidMount() {\n    // 直接用 ref 获取 DOM 节点\n    console.log(this.divRef.current);\n  }\n  render() {\n    return <div ref={this.divRef}>ok</div>;\n  }\n}\n\n// ---------------- ❌ 错误示例：使用 findDOMNode ----------------\nclass BadComponent extends React.Component {\n  componentDidMount() {\n    const node = ReactDOM.findDOMNode(this);\n    console.log(node);\n  }\n  render() {\n    return <div>bad</div>;\n  }\n}\n\nexport { OkComponent, BadComponent };\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -58137,46 +57950,29 @@
           "ruleId": "react/require-optimization",
           "severity": 2,
           "message": "Component is not optimized. Please add a shouldComponentUpdate method.",
-          "line": 38,
+          "line": 37,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "noShouldComponentUpdate",
-          "endLine": 40,
+          "endLine": 39,
           "endColumn": 2
         }
       ],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (2). Maximum allowed is 1.",
-          "line": 25,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 47,
-          "endColumn": 55,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "prefer-arrow-callback",
           "severity": 1,
           "message": "Unexpected function expression.",
-          "line": 33,
+          "line": 32,
           "column": 25,
           "nodeType": "FunctionExpression",
           "messageId": "preferArrowCallback",
-          "endLine": 35,
+          "endLine": 34,
           "endColumn": 2,
           "fix": {
             "range": [
-              1019,
-              1040
+              977,
+              998
             ],
             "text": "() =>"
           },
@@ -58191,11 +57987,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 38,
+          "line": 37,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 40,
+          "endLine": 39,
           "endColumn": 2,
           "suppressions": [
             {
@@ -58208,11 +58004,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 38,
+          "line": 37,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 40,
+          "endLine": 39,
           "endColumn": 2,
           "suppressions": [
             {
@@ -58225,16 +58021,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break after this opening brace.",
-          "line": 47,
+          "line": 46,
           "column": 8,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakAfterOpeningBrace",
-          "endLine": 47,
+          "endLine": 46,
           "endColumn": 9,
           "fix": {
             "range": [
-              1299,
-              1299
+              1257,
+              1257
             ],
             "text": "\n"
           },
@@ -58249,16 +58045,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break before this closing brace.",
-          "line": 47,
+          "line": 46,
           "column": 53,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakBeforeClosingBrace",
-          "endLine": 47,
+          "endLine": 46,
           "endColumn": 54,
           "fix": {
             "range": [
-              1343,
-              1343
+              1301,
+              1301
             ],
             "text": "\n"
           },
@@ -58275,7 +58071,7 @@
       "warningCount": 2,
       "fixableErrorCount": 0,
       "fixableWarningCount": 2,
-      "source": "\n// ==========================================================\n// react/require-optimization 示例\n// ----------------------------------------------------------\n// 规则含义：要求类组件必须继承 PureComponent 或函数组件必须\n// 用 React.memo/shouldComponentUpdate 包装。\n//\n// 推荐配置：\"off\"\n// - 强制所有组件优化反而增加复杂度和内存开销\n// - 官方文档不推荐使用\n//\n// 本示例用文件级注释临时把规则打开，展示报错点。\n// 实际项目**不建议**启用。\n// ==========================================================\n\n/* eslint react/require-optimization: \"error\" */\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/function-component-definition */\n/* eslint-disable max-classes-per-file */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable react/prefer-stateless-function */\n/* eslint-disable prefer-arrow-callback */\n/* eslint-disable object-curly-newline */\n\nimport React, { memo, PureComponent } from \"react\";\n\n// ---------------- ✅ 正确示例：使用 PureComponent ----------------\nclass OkClass extends PureComponent {\n  render() { return <div>ok</div>; }\n}\n\n// ✅ 正确示例：函数组件用 memo 包裹\nconst OkFunction = memo(function OkFunction() {\n  return <div>ok</div>;\n});\n\n// ---------------- ❌ 错误示例：普通 Component 未做优化 ----------------\nclass BadClass extends React.Component {\n  render() { return <div>bad</div>; }\n}\n\n// ❌ 错误示例：函数组件未用 memo\nfunction BadFunction() {\n  return <div>bad</div>;\n}\n\nexport { OkClass, OkFunction, BadClass, BadFunction };\n",
+      "source": "\n// ==========================================================\n// react/require-optimization 示例\n// ----------------------------------------------------------\n// 规则含义：要求类组件必须继承 PureComponent 或函数组件必须\n// 用 React.memo/shouldComponentUpdate 包装。\n//\n// 推荐配置：\"off\"\n// - 强制所有组件优化反而增加复杂度和内存开销\n// - 官方文档不推荐使用\n//\n// 本示例用文件级注释临时把规则打开，展示报错点。\n// 实际项目**不建议**启用。\n// ==========================================================\n\n/* eslint react/require-optimization: \"error\" */\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/function-component-definition */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable react/prefer-stateless-function */\n/* eslint-disable prefer-arrow-callback */\n/* eslint-disable object-curly-newline */\n\nimport React, { memo, PureComponent } from \"react\";\n\n// ---------------- ✅ 正确示例：使用 PureComponent ----------------\nclass OkClass extends PureComponent {\n  render() { return <div>ok</div>; }\n}\n\n// ✅ 正确示例：函数组件用 memo 包裹\nconst OkFunction = memo(function OkFunction() {\n  return <div>ok</div>;\n});\n\n// ---------------- ❌ 错误示例：普通 Component 未做优化 ----------------\nclass BadClass extends React.Component {\n  render() { return <div>bad</div>; }\n}\n\n// ❌ 错误示例：函数组件未用 memo\nfunction BadFunction() {\n  return <div>bad</div>;\n}\n\nexport { OkClass, OkFunction, BadClass, BadFunction };\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -62822,16 +62618,16 @@
           "ruleId": "react/function-component-definition",
           "severity": 1,
           "message": "Function component is not a function declaration",
-          "line": 26,
+          "line": 25,
           "column": 14,
           "nodeType": "ArrowFunctionExpression",
           "messageId": "function-declaration",
-          "endLine": 26,
+          "endLine": 25,
           "endColumn": 45,
           "fix": {
             "range": [
-              884,
-              929
+              842,
+              887
             ],
             "text": "function OkFn({ name }) {\n  return <div>{name}</div>\n}"
           }
@@ -62840,16 +62636,16 @@
           "ruleId": "react/function-component-definition",
           "severity": 1,
           "message": "Function component is not a function declaration",
-          "line": 37,
+          "line": 36,
           "column": 15,
           "nodeType": "ArrowFunctionExpression",
           "messageId": "function-declaration",
-          "endLine": 37,
+          "endLine": 36,
           "endColumn": 49,
           "fix": {
             "range": [
-              1182,
-              1231
+              1140,
+              1189
             ],
             "text": "function BadFn(props) {\n  return <div>{props.name}</div>\n}"
           }
@@ -62857,31 +62653,14 @@
       ],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (2). Maximum allowed is 1.",
-          "line": 23,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 51,
-          "endColumn": 3,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'name' is missing in props validation",
-          "line": 26,
+          "line": 25,
           "column": 17,
           "nodeType": "Property",
           "messageId": "missingPropType",
-          "endLine": 26,
+          "endLine": 25,
           "endColumn": 21,
           "suppressions": [
             {
@@ -62894,11 +62673,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 29,
+          "line": 28,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 34,
+          "endLine": 33,
           "endColumn": 2,
           "suppressions": [
             {
@@ -62911,11 +62690,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'name' is missing in props validation",
-          "line": 31,
+          "line": 30,
           "column": 13,
           "nodeType": "Property",
           "messageId": "missingPropType",
-          "endLine": 31,
+          "endLine": 30,
           "endColumn": 17,
           "suppressions": [
             {
@@ -62928,16 +62707,16 @@
           "ruleId": "arrow-parens",
           "severity": 1,
           "message": "Unexpected parentheses around single function argument.",
-          "line": 37,
+          "line": 36,
           "column": 16,
           "nodeType": "ArrowFunctionExpression",
           "messageId": "unexpectedParens",
-          "endLine": 37,
+          "endLine": 36,
           "endColumn": 21,
           "fix": {
             "range": [
-              1196,
-              1203
+              1154,
+              1161
             ],
             "text": "props"
           },
@@ -62952,11 +62731,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'name' is missing in props validation",
-          "line": 37,
+          "line": 36,
           "column": 38,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 37,
+          "endLine": 36,
           "endColumn": 42,
           "suppressions": [
             {
@@ -62969,11 +62748,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 40,
+          "line": 39,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 44,
+          "endLine": 43,
           "endColumn": 2,
           "suppressions": [
             {
@@ -62986,11 +62765,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 40,
+          "line": 39,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 44,
+          "endLine": 43,
           "endColumn": 2,
           "suppressions": [
             {
@@ -63003,11 +62782,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'name' is missing in props validation",
-          "line": 42,
+          "line": 41,
           "column": 29,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 42,
+          "endLine": 41,
           "endColumn": 33,
           "suppressions": [
             {
@@ -63022,7 +62801,7 @@
       "warningCount": 2,
       "fixableErrorCount": 0,
       "fixableWarningCount": 2,
-      "source": "\n// ==========================================================\n// react/destructuring-assignment 示例\n// ----------------------------------------------------------\n// 规则含义：强制在组件内使用解构语法访问 props / state / context，\n// 避免 `props.name` / `this.props.name` 这样的散点访问。\n//\n// 推荐配置：[\"error\", \"always\"]\n// options（第 2 参数）:\n// - \"always\"（默认）：必须解构（函数组件签名解构 或 函数体/render 里解构均可）\n// - \"never\"           ：禁止解构\n// options（第 3 参数对象）:\n// - ignoreClassFields:      false 是否忽略 class 字段\n// - destructureInSignature: \"ignore\" | \"always\"（默认 ignore），是否要求签名处解构\n// ==========================================================\n\n/* eslint-disable max-classes-per-file */\n/* eslint-disable arrow-parens */\n/* eslint-disable react/prop-types */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable react/prefer-stateless-function */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：函数组件签名解构 ----------------\nconst OkFn = ({ name }) => <div>{name}</div>;\n\n// ---------------- ✅ 正确示例：class 组件在 render 内解构 ----------------\nclass OkClass extends React.Component {\n  render() {\n    const { name } = this.props;\n    return <div>{name}</div>;\n  }\n}\n\n// ---------------- ❌ 错误示例：函数组件直接使用 props.xxx ----------------\nconst BadFn = (props) => <div>{props.name}</div>;\n\n// ---------------- ❌ 错误示例：class 组件直接使用 this.props.xxx ----------------\nclass BadClass extends React.Component {\n  render() {\n    return <div>{this.props.name}</div>;\n  }\n}\n\nexport {\n  OkFn,\n  OkClass,\n  BadFn,\n  BadClass,\n};\n",
+      "source": "\n// ==========================================================\n// react/destructuring-assignment 示例\n// ----------------------------------------------------------\n// 规则含义：强制在组件内使用解构语法访问 props / state / context，\n// 避免 `props.name` / `this.props.name` 这样的散点访问。\n//\n// 推荐配置：[\"error\", \"always\"]\n// options（第 2 参数）:\n// - \"always\"（默认）：必须解构（函数组件签名解构 或 函数体/render 里解构均可）\n// - \"never\"           ：禁止解构\n// options（第 3 参数对象）:\n// - ignoreClassFields:      false 是否忽略 class 字段\n// - destructureInSignature: \"ignore\" | \"always\"（默认 ignore），是否要求签名处解构\n// ==========================================================\n\n/* eslint-disable arrow-parens */\n/* eslint-disable react/prop-types */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable react/prefer-stateless-function */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：函数组件签名解构 ----------------\nconst OkFn = ({ name }) => <div>{name}</div>;\n\n// ---------------- ✅ 正确示例：class 组件在 render 内解构 ----------------\nclass OkClass extends React.Component {\n  render() {\n    const { name } = this.props;\n    return <div>{name}</div>;\n  }\n}\n\n// ---------------- ❌ 错误示例：函数组件直接使用 props.xxx ----------------\nconst BadFn = (props) => <div>{props.name}</div>;\n\n// ---------------- ❌ 错误示例：class 组件直接使用 this.props.xxx ----------------\nclass BadClass extends React.Component {\n  render() {\n    return <div>{this.props.name}</div>;\n  }\n}\n\nexport {\n  OkFn,\n  OkClass,\n  BadFn,\n  BadClass,\n};\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -99228,16 +99007,16 @@
           "ruleId": "react/no-arrow-function-lifecycle",
           "severity": 1,
           "message": "componentDidMount is a React lifecycle method, and should not be an arrow function or in a class field. Use an instance method instead.",
-          "line": 42,
+          "line": 41,
           "column": 3,
           "nodeType": "PropertyDefinition",
           "messageId": "lifecycle",
-          "endLine": 44,
+          "endLine": 43,
           "endColumn": 5,
           "fix": {
             "range": [
-              1302,
-              1311
+              1260,
+              1269
             ],
             "text": "() "
           }
@@ -99246,16 +99025,16 @@
           "ruleId": "react/no-arrow-function-lifecycle",
           "severity": 1,
           "message": "shouldComponentUpdate is a React lifecycle method, and should not be an arrow function or in a class field. Use an instance method instead.",
-          "line": 47,
+          "line": 46,
           "column": 3,
           "nodeType": "PropertyDefinition",
           "messageId": "lifecycle",
-          "endLine": 47,
+          "endLine": 46,
           "endColumn": 38,
           "fix": {
             "range": [
-              1407,
-              1421
+              1365,
+              1379
             ],
             "text": "() { return true; }"
           }
@@ -99264,16 +99043,16 @@
           "ruleId": "react/no-arrow-function-lifecycle",
           "severity": 1,
           "message": "render is a React lifecycle method, and should not be an arrow function or in a class field. Use an instance method instead.",
-          "line": 50,
+          "line": 49,
           "column": 3,
           "nodeType": "PropertyDefinition",
           "messageId": "lifecycle",
-          "endLine": 50,
+          "endLine": 49,
           "endColumn": 33,
           "fix": {
             "range": [
-              1457,
-              1481
+              1415,
+              1439
             ],
             "text": "() { return <div>bad</div>; }"
           }
@@ -99281,31 +99060,14 @@
       ],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (2). Maximum allowed is 1.",
-          "line": 20,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 56,
-          "endColumn": 3,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 40,
+          "line": 39,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 51,
+          "endLine": 50,
           "endColumn": 2,
           "suppressions": [
             {
@@ -99320,7 +99082,7 @@
       "warningCount": 4,
       "fixableErrorCount": 0,
       "fixableWarningCount": 4,
-      "source": "\n// ==========================================================\n// react/no-arrow-function-lifecycle 示例\n// ----------------------------------------------------------\n// 规则含义：禁止把 React 类组件的生命周期方法/render 写成\n// class field 箭头函数（例如 `componentDidMount = () => {}`）。\n// 生命周期必须写成普通方法（`componentDidMount() {}`），否则：\n//   1) 每个实例都会创建独立函数引用，浪费内存；\n//   2) 子类无法 super.<lifecycle>() 复用父类逻辑；\n//   3) shouldComponentUpdate/render 上尤为致命，直接破坏浅比较。\n//\n// 推荐配置：[\"error\"]（无 options）\n//   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/no-arrow-function-lifecycle.md\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable max-classes-per-file */\n/* eslint-disable react/no-multi-comp */\n\nimport React from \"react\";\n\n// ---------------- 正确示例：生命周期使用普通方法定义 ----------------\nclass GoodDemo extends React.Component {\n  componentDidMount() {\n    // 使用普通方法：this 绑定由方法调用者传入，可被子类 super 调用\n    // 这里只做副作用（不 setState），避免与 react/no-did-mount-set-state 冲突\n    Math.random();\n  }\n\n  shouldComponentUpdate() {\n    return true;\n  }\n\n  render() {\n    return <div>good</div>;\n  }\n}\n\n// ---------------- 错误示例：生命周期用 class field 箭头函数 ----------------\nclass BadDemo extends React.Component {\n  // 错误：componentDidMount 被写成箭头函数字段\n  componentDidMount = () => {\n    Math.random();\n  };\n\n  // 错误：shouldComponentUpdate 被写成箭头函数字段（性能陷阱）\n  shouldComponentUpdate = () => true;\n\n  // 错误：render 也被写成箭头函数字段\n  render = () => <div>bad</div>;\n}\n\nexport {\n  GoodDemo,\n  BadDemo,\n};\n",
+      "source": "\n// ==========================================================\n// react/no-arrow-function-lifecycle 示例\n// ----------------------------------------------------------\n// 规则含义：禁止把 React 类组件的生命周期方法/render 写成\n// class field 箭头函数（例如 `componentDidMount = () => {}`）。\n// 生命周期必须写成普通方法（`componentDidMount() {}`），否则：\n//   1) 每个实例都会创建独立函数引用，浪费内存；\n//   2) 子类无法 super.<lifecycle>() 复用父类逻辑；\n//   3) shouldComponentUpdate/render 上尤为致命，直接破坏浅比较。\n//\n// 推荐配置：[\"error\"]（无 options）\n//   - 官方文档：https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/no-arrow-function-lifecycle.md\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/no-multi-comp */\n\nimport React from \"react\";\n\n// ---------------- 正确示例：生命周期使用普通方法定义 ----------------\nclass GoodDemo extends React.Component {\n  componentDidMount() {\n    // 使用普通方法：this 绑定由方法调用者传入，可被子类 super 调用\n    // 这里只做副作用（不 setState），避免与 react/no-did-mount-set-state 冲突\n    Math.random();\n  }\n\n  shouldComponentUpdate() {\n    return true;\n  }\n\n  render() {\n    return <div>good</div>;\n  }\n}\n\n// ---------------- 错误示例：生命周期用 class field 箭头函数 ----------------\nclass BadDemo extends React.Component {\n  // 错误：componentDidMount 被写成箭头函数字段\n  componentDidMount = () => {\n    Math.random();\n  };\n\n  // 错误：shouldComponentUpdate 被写成箭头函数字段（性能陷阱）\n  shouldComponentUpdate = () => true;\n\n  // 错误：render 也被写成箭头函数字段\n  render = () => <div>bad</div>;\n}\n\nexport {\n  GoodDemo,\n  BadDemo,\n};\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -115031,14 +114793,14 @@
         {
           "ruleId": null,
           "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 22,
+          "line": 21,
           "column": 1,
           "severity": 1,
           "nodeType": null,
           "fix": {
             "range": [
-              804,
-              860
+              762,
+              818
             ],
             "text": " "
           }
@@ -115047,68 +114809,51 @@
           "ruleId": "react/jsx-no-bind",
           "severity": 2,
           "message": "JSX props should not use arrow functions",
-          "line": 72,
+          "line": 71,
           "column": 31,
           "nodeType": "JSXAttribute",
           "messageId": "arrowFunc",
-          "endLine": 72,
+          "endLine": 71,
           "endColumn": 74
         },
         {
           "ruleId": "react/jsx-no-bind",
           "severity": 2,
           "message": "JSX props should not use .bind()",
-          "line": 75,
+          "line": 74,
           "column": 31,
           "nodeType": "JSXAttribute",
           "messageId": "bindCall",
-          "endLine": 75,
+          "endLine": 74,
           "endColumn": 68
         },
         {
           "ruleId": "react/jsx-no-bind",
           "severity": 2,
           "message": "JSX props should not use functions",
-          "line": 78,
+          "line": 77,
           "column": 31,
           "nodeType": "JSXAttribute",
           "messageId": "func",
-          "endLine": 78,
+          "endLine": 77,
           "endColumn": 82
         }
       ],
       "suppressedMessages": [
         {
-          "ruleId": "max-classes-per-file",
-          "severity": 2,
-          "message": "File has too many classes (2). Maximum allowed is 1.",
-          "line": 24,
-          "column": 1,
-          "nodeType": "Program",
-          "messageId": "maximumExceeded",
-          "endLine": 88,
-          "endColumn": 3,
-          "suppressions": [
-            {
-              "kind": "directive",
-              "justification": ""
-            }
-          ]
-        },
-        {
           "ruleId": "arrow-parens",
           "severity": 1,
           "message": "Unexpected parentheses around single function argument.",
-          "line": 42,
+          "line": 41,
           "column": 15,
           "nodeType": "ArrowFunctionExpression",
           "messageId": "unexpectedParens",
-          "endLine": 42,
+          "endLine": 41,
           "endColumn": 17,
           "fix": {
             "range": [
-              1318,
-              1322
+              1276,
+              1280
             ],
             "text": "el"
           },
@@ -115123,11 +114868,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 63,
+          "line": 62,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 82,
+          "endLine": 81,
           "endColumn": 2,
           "suppressions": [
             {
@@ -115140,16 +114885,16 @@
           "ruleId": "space-before-function-paren",
           "severity": 1,
           "message": "Unexpected space before function parentheses.",
-          "line": 78,
+          "line": 77,
           "column": 48,
           "nodeType": "FunctionExpression",
           "messageId": "unexpectedSpace",
-          "endLine": 78,
+          "endLine": 77,
           "endColumn": 49,
           "fix": {
             "range": [
-              2171,
-              2172
+              2129,
+              2130
             ],
             "text": ""
           },
@@ -115166,7 +114911,7 @@
       "warningCount": 2,
       "fixableErrorCount": 0,
       "fixableWarningCount": 2,
-      "source": "\n// ==========================================================\n// react/jsx-no-bind 示例\n// ----------------------------------------------------------\n// 规则含义：禁止在 JSX 属性上使用 `.bind(this)` 或箭头函数等\n// **每次渲染都会产生新引用**的写法，防止子组件浅比较失效、\n// 触发不必要的重渲染。\n//\n// 推荐配置：[\"error\", { ignoreRefs: true }]\n// - ignoreDOMComponents: false 是否只针对自定义组件（默认对 DOM 也检查）\n// - ignoreRefs:          true  忽略 ref={fn}（当前配置：ref 场景放行）\n// - allowArrowFunctions: false 是否允许箭头函数\n// - allowBind:           false 是否允许 .bind()\n// - allowFunctions:      false 是否允许函数表达式 / 函数声明\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable max-classes-per-file */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable arrow-parens */\n/* eslint-disable space-before-function-paren */\n/* eslint-disable react/function-component-definition */\n\nimport React, { useCallback, useRef } from \"react\";\n\n// ---------------- 正确示例（函数组件）：useCallback ----------------\nfunction OkFn() {\n  const inputRef = useRef(null);\n\n  // useCallback 结果引用稳定，符合规则\n  const handleClick = useCallback(() => {\n    console.log(\"clicked\");\n  }, []);\n\n  return (\n    <div>\n      {/* 正确：稳定引用 */}\n      <button type=\"button\" onClick={handleClick}>ok</button>\n\n      {/* 正确：ref 场景在 ignoreRefs:true 下允许箭头函数 */}\n      <input\n        ref={(el) => {\n          inputRef.current = el;\n        }}\n      />\n    </div>\n  );\n}\n\n// ---------------- 正确示例（类组件）：预先绑定的类方法 ----------------\nclass OkClass extends React.Component {\n  // 使用类属性箭头方法：this 已绑定，且引用稳定\n  handleClick = () => {\n    console.log(\"clicked\");\n  };\n\n  render() {\n    return <button type=\"button\" onClick={this.handleClick}>ok</button>;\n  }\n}\n\n// ---------------- 错误示例：内联箭头 + .bind ----------------\nclass BadClass extends React.Component {\n  handleClick() {\n    console.log(\"bad\");\n  }\n\n  render() {\n    return (\n      <div>\n        {/* 错误：内联箭头函数 */}\n        <button type=\"button\" onClick={() => console.log(\"inline arrow\")}>bad 1</button>\n\n        {/* 错误：.bind(this) */}\n        <button type=\"button\" onClick={this.handleClick.bind(this)}>bad 2</button>\n\n        {/* 错误：内联 function 表达式 */}\n        <button type=\"button\" onClick={function () { console.log(\"inline fn\"); }}>bad 3</button>\n      </div>\n    );\n  }\n}\n\nexport {\n  OkFn,\n  OkClass,\n  BadClass,\n};\n",
+      "source": "\n// ==========================================================\n// react/jsx-no-bind 示例\n// ----------------------------------------------------------\n// 规则含义：禁止在 JSX 属性上使用 `.bind(this)` 或箭头函数等\n// **每次渲染都会产生新引用**的写法，防止子组件浅比较失效、\n// 触发不必要的重渲染。\n//\n// 推荐配置：[\"error\", { ignoreRefs: true }]\n// - ignoreDOMComponents: false 是否只针对自定义组件（默认对 DOM 也检查）\n// - ignoreRefs:          true  忽略 ref={fn}（当前配置：ref 场景放行）\n// - allowArrowFunctions: false 是否允许箭头函数\n// - allowBind:           false 是否允许 .bind()\n// - allowFunctions:      false 是否允许函数表达式 / 函数声明\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable arrow-parens */\n/* eslint-disable space-before-function-paren */\n/* eslint-disable react/function-component-definition */\n\nimport React, { useCallback, useRef } from \"react\";\n\n// ---------------- 正确示例（函数组件）：useCallback ----------------\nfunction OkFn() {\n  const inputRef = useRef(null);\n\n  // useCallback 结果引用稳定，符合规则\n  const handleClick = useCallback(() => {\n    console.log(\"clicked\");\n  }, []);\n\n  return (\n    <div>\n      {/* 正确：稳定引用 */}\n      <button type=\"button\" onClick={handleClick}>ok</button>\n\n      {/* 正确：ref 场景在 ignoreRefs:true 下允许箭头函数 */}\n      <input\n        ref={(el) => {\n          inputRef.current = el;\n        }}\n      />\n    </div>\n  );\n}\n\n// ---------------- 正确示例（类组件）：预先绑定的类方法 ----------------\nclass OkClass extends React.Component {\n  // 使用类属性箭头方法：this 已绑定，且引用稳定\n  handleClick = () => {\n    console.log(\"clicked\");\n  };\n\n  render() {\n    return <button type=\"button\" onClick={this.handleClick}>ok</button>;\n  }\n}\n\n// ---------------- 错误示例：内联箭头 + .bind ----------------\nclass BadClass extends React.Component {\n  handleClick() {\n    console.log(\"bad\");\n  }\n\n  render() {\n    return (\n      <div>\n        {/* 错误：内联箭头函数 */}\n        <button type=\"button\" onClick={() => console.log(\"inline arrow\")}>bad 1</button>\n\n        {/* 错误：.bind(this) */}\n        <button type=\"button\" onClick={this.handleClick.bind(this)}>bad 2</button>\n\n        {/* 错误：内联 function 表达式 */}\n        <button type=\"button\" onClick={function () { console.log(\"inline fn\"); }}>bad 3</button>\n      </div>\n    );\n  }\n}\n\nexport {\n  OkFn,\n  OkClass,\n  BadClass,\n};\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",

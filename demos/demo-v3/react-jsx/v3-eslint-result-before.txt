@@ -30,9 +30,9 @@
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/no-multi-comp.jsx
   16:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  20:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  47:1  error    Declare only one React component per file                                                               react/no-multi-comp
-  54:1  error    Declare only one React component per file                                                               react/no-multi-comp
+  19:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  46:1  error    Declare only one React component per file                                                               react/no-multi-comp
+  53:1  error    Declare only one React component per file                                                               react/no-multi-comp
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/no-redundant-should-component-update.jsx
   24:1  error  BadPure does not need shouldComponentUpdate when extending React.PureComponent  react/no-redundant-should-component-update
@@ -75,27 +75,27 @@
   33:21  error    Unused state field: 'onlyWritten'                                                                     react/no-unused-state
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/no-will-update-set-state.jsx
-  40:5  error  Do not use setState in UNSAFE_componentWillUpdate  react/no-will-update-set-state
+  39:5  error  Do not use setState in UNSAFE_componentWillUpdate  react/no-will-update-set-state
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/prefer-es6-class.jsx
   35:39  error  Component should use es6 class instead of createClass  react/prefer-es6-class
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/prefer-stateless-function.jsx
-  40:1  error  Component should be written as a pure function  react/prefer-stateless-function
+  39:1  error  Component should be written as a pure function  react/prefer-stateless-function
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/require-render-return.jsx
   13:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  38:3  error    Your render method should have a return statement                                        react/require-render-return
-  46:3  error    Your render method should have a return statement                                        react/require-render-return
+  37:3  error    Your render method should have a return statement                                        react/require-render-return
+  45:3  error    Your render method should have a return statement                                        react/require-render-return
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/sort-comp.jsx
-  55:3  error  render should be placed after componentDidMount  react/sort-comp
+  54:3  error  render should be placed after componentDidMount  react/sort-comp
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/state-in-constructor.jsx
-  38:5  error  State initialization should be in a class property  react/state-in-constructor
+  37:5  error  State initialization should be in a class property  react/state-in-constructor
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/static-property-placement.jsx
-  44:1  error  'defaultProps' should be declared as a static class property  react/static-property-placement
+  43:1  error  'defaultProps' should be declared as a static class property  react/static-property-placement
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/button-has-type.jsx
   15:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
@@ -152,14 +152,14 @@
   35:12  error    Dangerous property 'dangerouslySetInnerHTML' found                                                      react/no-danger
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/no-deprecated.jsx
-  35:3  error  componentWillMount is deprecated since React 16.9.0, use UNSAFE_componentWillMount instead, see https://reactjs.org/docs/react-component.html#unsafe_componentwillmount. Use https://github.com/reactjs/react-codemod#rename-unsafe-lifecycles to automatically update your components                       react/no-deprecated
-  36:3  error  componentWillReceiveProps is deprecated since React 16.9.0, use UNSAFE_componentWillReceiveProps instead, see https://reactjs.org/docs/react-component.html#unsafe_componentwillreceiveprops. Use https://github.com/reactjs/react-codemod#rename-unsafe-lifecycles to automatically update your components  react/no-deprecated
-  37:3  error  componentWillUpdate is deprecated since React 16.9.0, use UNSAFE_componentWillUpdate instead, see https://reactjs.org/docs/react-component.html#unsafe_componentwillupdate. Use https://github.com/reactjs/react-codemod#rename-unsafe-lifecycles to automatically update your components                    react/no-deprecated
-  43:3  error  ReactDOM.render is deprecated since React 18.0.0, use createRoot instead, see https://reactjs.org/link/switch-to-createroot                                                                                                                                                                                  react/no-deprecated
-  44:3  error  ReactDOM.unmountComponentAtNode is deprecated since React 18.0.0, use root.unmount instead, see https://reactjs.org/link/switch-to-createroot                                                                                                                                                                react/no-deprecated
+  34:3  error  componentWillMount is deprecated since React 16.9.0, use UNSAFE_componentWillMount instead, see https://reactjs.org/docs/react-component.html#unsafe_componentwillmount. Use https://github.com/reactjs/react-codemod#rename-unsafe-lifecycles to automatically update your components                       react/no-deprecated
+  35:3  error  componentWillReceiveProps is deprecated since React 16.9.0, use UNSAFE_componentWillReceiveProps instead, see https://reactjs.org/docs/react-component.html#unsafe_componentwillreceiveprops. Use https://github.com/reactjs/react-codemod#rename-unsafe-lifecycles to automatically update your components  react/no-deprecated
+  36:3  error  componentWillUpdate is deprecated since React 16.9.0, use UNSAFE_componentWillUpdate instead, see https://reactjs.org/docs/react-component.html#unsafe_componentwillupdate. Use https://github.com/reactjs/react-codemod#rename-unsafe-lifecycles to automatically update your components                    react/no-deprecated
+  42:3  error  ReactDOM.render is deprecated since React 18.0.0, use createRoot instead, see https://reactjs.org/link/switch-to-createroot                                                                                                                                                                                  react/no-deprecated
+  43:3  error  ReactDOM.unmountComponentAtNode is deprecated since React 18.0.0, use root.unmount instead, see https://reactjs.org/link/switch-to-createroot                                                                                                                                                                react/no-deprecated
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/no-find-dom-node.jsx
-  39:18  error  Do not use findDOMNode. It doesn’t work with function components and is deprecated in StrictMode. See https://reactjs.org/docs/react-dom.html#finddomnode  react/no-find-dom-node
+  38:18  error  Do not use findDOMNode. It doesn’t work with function components and is deprecated in StrictMode. See https://reactjs.org/docs/react-dom.html#finddomnode  react/no-find-dom-node
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/no-namespace.jsx
   12:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
@@ -180,7 +180,7 @@
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/require-optimization.jsx
   17:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
   18:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  38:1  error    Component is not optimized. Please add a shouldComponentUpdate method                                   react/require-optimization
+  37:1  error    Component is not optimized. Please add a shouldComponentUpdate method                                   react/require-optimization
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/style-prop-object.jsx
   14:1   warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
@@ -197,8 +197,8 @@
   38:7  error    Void DOM element <img /> cannot receive children                                                        react/void-dom-elements-no-children
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/fixable/destructuring-assignment.jsx
-  26:14  warning  Function component is not a function declaration  react/function-component-definition
-  37:15  warning  Function component is not a function declaration  react/function-component-definition
+  25:14  warning  Function component is not a function declaration  react/function-component-definition
+  36:15  warning  Function component is not a function declaration  react/function-component-definition
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/fixable/function-component-definition.jsx
   19:1   warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
@@ -368,9 +368,9 @@
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/fixable/no-arrow-function-lifecycle.jsx
   16:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  42:3  warning  componentDidMount is a React lifecycle method, and should not be an arrow function or in a class field. Use an instance method instead      react/no-arrow-function-lifecycle
-  47:3  warning  shouldComponentUpdate is a React lifecycle method, and should not be an arrow function or in a class field. Use an instance method instead  react/no-arrow-function-lifecycle
-  50:3  warning  render is a React lifecycle method, and should not be an arrow function or in a class field. Use an instance method instead                 react/no-arrow-function-lifecycle
+  41:3  warning  componentDidMount is a React lifecycle method, and should not be an arrow function or in a class field. Use an instance method instead      react/no-arrow-function-lifecycle
+  46:3  warning  shouldComponentUpdate is a React lifecycle method, and should not be an arrow function or in a class field. Use an instance method instead  react/no-arrow-function-lifecycle
+  49:3  warning  render is a React lifecycle method, and should not be an arrow function or in a class field. Use an instance method instead                 react/no-arrow-function-lifecycle
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/fixable/no-unknown-property.jsx
   17:1   warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
@@ -439,10 +439,10 @@
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/jsx/jsx-no-bind.jsx
   17:1   warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  22:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  72:31  error    JSX props should not use arrow functions                                                                react/jsx-no-bind
-  75:31  error    JSX props should not use .bind()                                                                        react/jsx-no-bind
-  78:31  error    JSX props should not use functions                                                                      react/jsx-no-bind
+  21:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
+  71:31  error    JSX props should not use arrow functions                                                                react/jsx-no-bind
+  74:31  error    JSX props should not use .bind()                                                                        react/jsx-no-bind
+  77:31  error    JSX props should not use functions                                                                      react/jsx-no-bind
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/jsx/jsx-no-comment-textnodes.jsx
   13:1   warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')

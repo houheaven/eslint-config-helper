@@ -104,18 +104,18 @@
   113:21  error    Type callbacks are not allowed                                                   @typescript-eslint/no-type-alias
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/semi.ts
-  11:22  warning  Missing semicolon                                               semi
-  13:8   error    Unsafe member access .method on a type that cannot be resolved  @typescript-eslint/no-unsafe-member-access
-  15:2   warning  Missing semicolon                                               semi
-  20:17  warning  Missing semicolon                                               semi
-  22:24  warning  Missing semicolon                                               semi
-  24:28  warning  Missing semicolon                                               semi
-  27:10  warning  Missing semicolon                                               semi
-  28:23  warning  Missing semicolon                                               semi
-  29:24  warning  Missing semicolon                                               semi
-  36:3   error    Missing return type on function                                 @typescript-eslint/explicit-module-boundary-types
-  42:50  warning  Missing semicolon                                               semi
-  43:67  warning  Missing semicolon                                               semi
+  10:22  warning  Missing semicolon                                               semi
+  12:8   error    Unsafe member access .method on a type that cannot be resolved  @typescript-eslint/no-unsafe-member-access
+  14:2   warning  Missing semicolon                                               semi
+  19:17  warning  Missing semicolon                                               semi
+  21:24  warning  Missing semicolon                                               semi
+  23:28  warning  Missing semicolon                                               semi
+  26:10  warning  Missing semicolon                                               semi
+  27:23  warning  Missing semicolon                                               semi
+  28:24  warning  Missing semicolon                                               semi
+  35:3   error    Missing return type on function                                 @typescript-eslint/explicit-module-boundary-types
+  41:50  warning  Missing semicolon                                               semi
+  42:67  warning  Missing semicolon                                               semi
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/deprecated/space-before-blocks.ts
   23:13  warning  Missing space before opening brace  space-before-blocks
@@ -145,17 +145,15 @@
   29:15  warning  Operator '=' must be spaced  space-infix-ops
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/class-methods-use-this.ts
-  103:11  error  Private class member 'privateMethod' is defined but never used    @typescript-eslint/no-unused-private-class-members
-  104:11  error  Private class member 'privateProperty' is defined but never used  @typescript-eslint/no-unused-private-class-members
+  102:11  error  Private class member 'privateMethod' is defined but never used    @typescript-eslint/no-unused-private-class-members
+  103:11  error  Private class member 'privateProperty' is defined but never used  @typescript-eslint/no-unused-private-class-members
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/default-param-last.ts
-  11:12  error  Default parameters should be last                   @typescript-eslint/default-param-last
-  12:23  error  Default parameters should be last                   @typescript-eslint/default-param-last
-  13:23  error  Default parameters should be last                   @typescript-eslint/default-param-last
-  17:5   error  Default parameters should be last                   @typescript-eslint/default-param-last
-  18:13  error  Private class member 'b' is defined but never used  @typescript-eslint/no-unused-private-class-members
-  24:5   error  Default parameters should be last                   @typescript-eslint/default-param-last
-  25:13  error  Private class member 'b' is defined but never used  @typescript-eslint/no-unused-private-class-members
+  11:12  error  Default parameters should be last  @typescript-eslint/default-param-last
+  12:23  error  Default parameters should be last  @typescript-eslint/default-param-last
+  13:23  error  Default parameters should be last  @typescript-eslint/default-param-last
+  17:5   error  Default parameters should be last  @typescript-eslint/default-param-last
+  24:5   error  Default parameters should be last  @typescript-eslint/default-param-last
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/dot-notation.ts
    7:11  error    Class Property name `priv_prop` must match one of the following formats: strictCamelCase       @typescript-eslint/naming-convention
@@ -173,7 +171,7 @@
   9:3  error  Duplicate name 'foo'  @typescript-eslint/no-dupe-class-members
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-empty-function.ts
-  15:36  error  Unexpected empty method 'greet'  @typescript-eslint/no-empty-function
+  14:36  error  Unexpected empty method 'greet'  @typescript-eslint/no-empty-function
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-implied-eval.ts
    9:12  error  Implied eval. Consider passing a function                                           @typescript-eslint/no-implied-eval
@@ -190,7 +188,7 @@
   29:12  error  Implied eval. Do not use the Function constructor to create functions               @typescript-eslint/no-implied-eval
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-loop-func.ts
-  9:14  error  Function declared in a loop contains unsafe references to variable(s) 'i'  @typescript-eslint/no-loop-func
+  9:14  error  Function declared in a loop contains unsafe references to variable(s) 'i'  no-loop-func
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/no-loss-of-precision.ts
    5:20  error  This number literal will lose precision at runtime  @typescript-eslint/no-loss-of-precision
@@ -225,19 +223,19 @@
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/only-throw-error.ts
    4:1  warning  Unused eslint-disable directive (no problems were reported from 'no-undefined')
-  37:7  error    Expected an error object to be thrown                                            @typescript-eslint/only-throw-error
-  39:7  error    Expected an error object to be thrown                                            @typescript-eslint/only-throw-error
-  41:7  error    Do not throw undefined                                                           @typescript-eslint/only-throw-error
-  46:7  error    Expected an error object to be thrown                                            @typescript-eslint/only-throw-error
-  56:7  error    Expected an error object to be thrown                                            @typescript-eslint/only-throw-error
+  36:7  error    Expected an error object to be thrown                                            @typescript-eslint/only-throw-error
+  38:7  error    Expected an error object to be thrown                                            @typescript-eslint/only-throw-error
+  40:7  error    Do not throw undefined                                                           @typescript-eslint/only-throw-error
+  45:7  error    Expected an error object to be thrown                                            @typescript-eslint/only-throw-error
+  55:7  error    Expected an error object to be thrown                                            @typescript-eslint/only-throw-error
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/extension/prefer-promise-reject-errors.ts
-  29:1   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
-  32:1   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
-  34:34  error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
-  38:3   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
-  42:1   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
-  45:1   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
+  28:1   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
+  31:1   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
+  33:34  error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
+  37:3   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
+  41:1   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
+  44:1   error  Expected the Promise rejection reason to be an Error  @typescript-eslint/prefer-promise-reject-errors
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/array-type.ts
   11:10  warning  Array type using 'Readonly<string[]>' is forbidden. Use 'readonly string[]' instead     @typescript-eslint/array-type
@@ -478,17 +476,17 @@
   29:29  warning  Template literal expression is unnecessary and can be simplified                                        @typescript-eslint/no-unnecessary-template-expression
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-unnecessary-type-arguments.ts
-  11:12  error    Type parameter T is never used in the function signature                                                                                                                                                                                                                                                                                                                                  @typescript-eslint/no-unnecessary-type-parameters
-  12:3   warning  This is the default value for this type parameter, so it can be omitted                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unnecessary-type-arguments
-  15:12  error    Type parameter T is never used in the function signature                                                                                                                                                                                                                                                                                                                                  @typescript-eslint/no-unnecessary-type-parameters
-  15:24  error    Type parameter U is never used in the function signature                                                                                                                                                                                                                                                                                                                                  @typescript-eslint/no-unnecessary-type-parameters
-  16:11  warning  This is the default value for this type parameter, so it can be omitted                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unnecessary-type-arguments
-  19:9   error    Type parameter T is never used in the class signature                                                                                                                                                                                                                                                                                                                                     @typescript-eslint/no-unnecessary-type-parameters
-  25:11  error    An empty interface declaration allows any non-nullish value, including literals like `0` and `""`.
+  10:12  error    Type parameter T is never used in the function signature                                                                                                                                                                                                                                                                                                                                  @typescript-eslint/no-unnecessary-type-parameters
+  11:3   warning  This is the default value for this type parameter, so it can be omitted                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unnecessary-type-arguments
+  14:12  error    Type parameter T is never used in the function signature                                                                                                                                                                                                                                                                                                                                  @typescript-eslint/no-unnecessary-type-parameters
+  14:24  error    Type parameter U is never used in the function signature                                                                                                                                                                                                                                                                                                                                  @typescript-eslint/no-unnecessary-type-parameters
+  15:11  warning  This is the default value for this type parameter, so it can be omitted                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unnecessary-type-arguments
+  18:9   error    Type parameter T is never used in the class signature                                                                                                                                                                                                                                                                                                                                     @typescript-eslint/no-unnecessary-type-parameters
+  24:11  error    An empty interface declaration allows any non-nullish value, including literals like `0` and `""`.
 - If that's what you want, disable this lint rule with an inline comment or configure the 'allowInterfaces' rule option.
 - If you want a type meaning "any object", you probably want `object` instead.
 - If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
-  26:25  warning  This is the default value for this type parameter, so it can be omitted                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unnecessary-type-arguments
+  25:25  warning  This is the default value for this type parameter, so it can be omitted                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unnecessary-type-arguments
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/no-unnecessary-type-assertion.ts
   10:13  warning  This assertion is unnecessary since it does not change the type of the expression               @typescript-eslint/no-unnecessary-type-assertion
@@ -644,27 +642,27 @@
   124:14  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/explicit-module-boundary-types.ts
-   48:26  error  Argument 'a' should be typed                         @typescript-eslint/explicit-module-boundary-types
-   48:29  error  Argument 'b' should be typed                         @typescript-eslint/explicit-module-boundary-types
-   53:8   error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
-   58:23  error  Argument 'base' should be typed                      @typescript-eslint/explicit-module-boundary-types
-   58:29  error  Argument 'exponent' should be typed                  @typescript-eslint/explicit-module-boundary-types
-   58:39  error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
-   64:22  error  Argument 'str1' should be typed                      @typescript-eslint/explicit-module-boundary-types
-   64:28  error  Argument 'str2' should be typed                      @typescript-eslint/explicit-module-boundary-types
-   69:3   error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
-   76:3   error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
-   76:23  error  Argument 'config' should be typed                    @typescript-eslint/explicit-module-boundary-types
-   99:16  error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
-   99:42  error  Argument 'value' should be typed                     @typescript-eslint/explicit-module-boundary-types
-  104:28  error  Argument 'data' should be typed with a non-any type  @typescript-eslint/explicit-module-boundary-types
-  114:8   error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
+   47:26  error  Argument 'a' should be typed                         @typescript-eslint/explicit-module-boundary-types
+   47:29  error  Argument 'b' should be typed                         @typescript-eslint/explicit-module-boundary-types
+   52:8   error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
+   57:23  error  Argument 'base' should be typed                      @typescript-eslint/explicit-module-boundary-types
+   57:29  error  Argument 'exponent' should be typed                  @typescript-eslint/explicit-module-boundary-types
+   57:39  error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
+   63:22  error  Argument 'str1' should be typed                      @typescript-eslint/explicit-module-boundary-types
+   63:28  error  Argument 'str2' should be typed                      @typescript-eslint/explicit-module-boundary-types
+   68:3   error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
+   75:3   error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
+   75:23  error  Argument 'config' should be typed                    @typescript-eslint/explicit-module-boundary-types
+   98:16  error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
+   98:42  error  Argument 'value' should be typed                     @typescript-eslint/explicit-module-boundary-types
+  103:28  error  Argument 'data' should be typed with a non-any type  @typescript-eslint/explicit-module-boundary-types
+  113:8   error  Missing return type on function                      @typescript-eslint/explicit-module-boundary-types
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/no-extraneous-class.ts
-   9:7  error  Unexpected class with only a constructor      @typescript-eslint/no-extraneous-class
-  15:7  error  Unexpected empty class                        @typescript-eslint/no-extraneous-class
-  17:7  error  Unexpected class with only static properties  @typescript-eslint/no-extraneous-class
-  22:7  error  Unexpected class with only static properties  @typescript-eslint/no-extraneous-class
+   8:7  error  Unexpected class with only a constructor      @typescript-eslint/no-extraneous-class
+  14:7  error  Unexpected empty class                        @typescript-eslint/no-extraneous-class
+  16:7  error  Unexpected class with only static properties  @typescript-eslint/no-extraneous-class
+  21:7  error  Unexpected class with only static properties  @typescript-eslint/no-extraneous-class
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/no-namespace.ts
   10:1  error  ES2015 module syntax is preferred over namespaces  @typescript-eslint/no-namespace
@@ -707,16 +705,16 @@ Prefer explicitly defining any function parameters and return type  @typescript-
 Prefer explicitly defining any function parameters and return type  @typescript-eslint/no-unsafe-function-type
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/parameter-properties.ts
-  16:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
-  20:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
-  20:23  error  Private class member 'name' is defined but never used  @typescript-eslint/no-unused-private-class-members
-  24:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
-  28:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
-  32:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
-  32:32  error  Private class member 'name' is defined but never used  @typescript-eslint/no-unused-private-class-members
-  36:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
-  40:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
-  44:11  error  Private class member 'name' is defined but never used  @typescript-eslint/no-unused-private-class-members
+  15:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
+  19:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
+  19:23  error  Private class member 'name' is defined but never used  @typescript-eslint/no-unused-private-class-members
+  23:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
+  27:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
+  31:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
+  31:32  error  Private class member 'name' is defined but never used  @typescript-eslint/no-unused-private-class-members
+  35:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
+  39:15  error  Property name should be declared as a class property   @typescript-eslint/parameter-properties
+  43:11  error  Private class member 'name' is defined but never used  @typescript-eslint/no-unused-private-class-members
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/other/prefer-for-of.ts
   11:1  error  Expected a `for-of` loop instead of a `for` loop with this simple iteration  @typescript-eslint/prefer-for-of
@@ -847,27 +845,27 @@ Prefer explicitly defining any function parameters and return type  @typescript-
   14:1  error  Unexpected `await` of a non-Promise (non-"Thenable") value  @typescript-eslint/await-thenable
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/naming-convention.ts
-   15:5   error  Variable name `CONST_NUM2` must match one of the following formats: strictCamelCase, StrictPascalCase               @typescript-eslint/naming-convention
-   16:5   error  Variable name `var_num2` must match one of the following formats: strictCamelCase, StrictPascalCase                 @typescript-eslint/naming-convention
-   17:5   error  Variable name `varNUm2` must match one of the following formats: strictCamelCase, StrictPascalCase                  @typescript-eslint/naming-convention
-   21:7   error  Variable name `var_num` must match one of the following formats: strictCamelCase, StrictPascalCase, UPPER_CASE      @typescript-eslint/naming-convention
-   22:7   error  Variable name `varNUm` must match one of the following formats: strictCamelCase, StrictPascalCase, UPPER_CASE       @typescript-eslint/naming-convention
-   25:7   error  Variable name `isactive` trimmed as `active` must match one of the following formats: StrictPascalCase              @typescript-eslint/naming-convention
-   26:7   error  Variable name `is_active` trimmed as `_active` must match one of the following formats: StrictPascalCase            @typescript-eslint/naming-convention
-   29:9   error  Variable name `is_active` must match one of the following formats: strictCamelCase, StrictPascalCase, UPPER_CASE    @typescript-eslint/naming-convention
-   37:3   error  Object Literal Property name `var_num` must match one of the following formats: strictCamelCase, StrictPascalCase   @typescript-eslint/naming-convention
-   38:3   error  Object Literal Property name `func_num` must match one of the following formats: strictCamelCase, StrictPascalCase  @typescript-eslint/naming-convention
-   39:3   error  Object Literal Property name `_active` must match one of the following formats: strictCamelCase, StrictPascalCase   @typescript-eslint/naming-convention
-   46:10  error  Function name `func_num` must match one of the following formats: strictCamelCase, StrictPascalCase                 @typescript-eslint/naming-convention
-   52:34  error  Parameter name `user_id` must match one of the following formats: camelCase                                         @typescript-eslint/naming-convention
-   59:7   error  Class name `userService` must match one of the following formats: StrictPascalCase                                  @typescript-eslint/naming-convention
-   60:7   error  Class name `user` must match one of the following formats: StrictPascalCase                                         @typescript-eslint/naming-convention
-   61:7   error  Class name `user_service` must match one of the following formats: StrictPascalCase                                 @typescript-eslint/naming-convention
-   67:3   error  Class Property name `name_addr` must match one of the following formats: strictCamelCase                            @typescript-eslint/naming-convention
-   68:11  error  Class Property name `name_str` must match one of the following formats: strictCamelCase                             @typescript-eslint/naming-convention
-   70:11  error  Class Property name `_nameStr` must not have a leading underscore                                                   @typescript-eslint/naming-convention
-   89:11  error  Interface name `IUser` must not match the RegExp: /^I[A-Z]/u                                                        @typescript-eslint/naming-convention
-  100:6   error  Enum name `user` must match one of the following formats: StrictPascalCase                                          @typescript-eslint/naming-convention
+  14:5   error  Variable name `CONST_NUM2` must match one of the following formats: strictCamelCase, StrictPascalCase               @typescript-eslint/naming-convention
+  15:5   error  Variable name `var_num2` must match one of the following formats: strictCamelCase, StrictPascalCase                 @typescript-eslint/naming-convention
+  16:5   error  Variable name `varNUm2` must match one of the following formats: strictCamelCase, StrictPascalCase                  @typescript-eslint/naming-convention
+  20:7   error  Variable name `var_num` must match one of the following formats: strictCamelCase, StrictPascalCase, UPPER_CASE      @typescript-eslint/naming-convention
+  21:7   error  Variable name `varNUm` must match one of the following formats: strictCamelCase, StrictPascalCase, UPPER_CASE       @typescript-eslint/naming-convention
+  24:7   error  Variable name `isactive` trimmed as `active` must match one of the following formats: StrictPascalCase              @typescript-eslint/naming-convention
+  25:7   error  Variable name `is_active` trimmed as `_active` must match one of the following formats: StrictPascalCase            @typescript-eslint/naming-convention
+  28:9   error  Variable name `is_active` must match one of the following formats: strictCamelCase, StrictPascalCase, UPPER_CASE    @typescript-eslint/naming-convention
+  36:3   error  Object Literal Property name `var_num` must match one of the following formats: strictCamelCase, StrictPascalCase   @typescript-eslint/naming-convention
+  37:3   error  Object Literal Property name `func_num` must match one of the following formats: strictCamelCase, StrictPascalCase  @typescript-eslint/naming-convention
+  38:3   error  Object Literal Property name `_active` must match one of the following formats: strictCamelCase, StrictPascalCase   @typescript-eslint/naming-convention
+  45:10  error  Function name `func_num` must match one of the following formats: strictCamelCase, StrictPascalCase                 @typescript-eslint/naming-convention
+  51:34  error  Parameter name `user_id` must match one of the following formats: camelCase                                         @typescript-eslint/naming-convention
+  58:7   error  Class name `userService` must match one of the following formats: StrictPascalCase                                  @typescript-eslint/naming-convention
+  59:7   error  Class name `user` must match one of the following formats: StrictPascalCase                                         @typescript-eslint/naming-convention
+  60:7   error  Class name `user_service` must match one of the following formats: StrictPascalCase                                 @typescript-eslint/naming-convention
+  66:3   error  Class Property name `name_addr` must match one of the following formats: strictCamelCase                            @typescript-eslint/naming-convention
+  67:11  error  Class Property name `name_str` must match one of the following formats: strictCamelCase                             @typescript-eslint/naming-convention
+  69:11  error  Class Property name `_nameStr` must not have a leading underscore                                                   @typescript-eslint/naming-convention
+  88:11  error  Interface name `IUser` must not match the RegExp: /^I[A-Z]/u                                                        @typescript-eslint/naming-convention
+  99:6   error  Enum name `user` must match one of the following formats: StrictPascalCase                                          @typescript-eslint/naming-convention
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-array-delete.ts
   13:1  error  Using the `delete` operator with an array expression is unsafe  @typescript-eslint/no-array-delete
@@ -885,16 +883,16 @@ Prefer explicitly defining any function parameters and return type  @typescript-
   19:7  error  `apiV1` is deprecated. Use apiV2 instead  @typescript-eslint/no-deprecated
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-misused-promises.ts
-  23:5   error  Expected non-Promise value in a boolean conditional                                                                    @typescript-eslint/no-misused-promises
-  27:13  error  Expected non-Promise value in a boolean conditional                                                                    @typescript-eslint/no-misused-promises
-  29:18  error  Expected a non-Promise value to be returned                                                                            @typescript-eslint/no-misused-promises
-  31:7   error  Expected non-Promise value in a boolean conditional                                                                    @typescript-eslint/no-misused-promises
-  45:24  error  Using the spread operator on Promise in an object can cause unexpected behavior. Did you forget to await the promise?  @typescript-eslint/no-misused-spread
-  45:27  error  Expected a non-Promise value to be spread in an object                                                                 @typescript-eslint/no-misused-promises
-  49:19  error  Promise returned in function argument where a void return was expected                                                 @typescript-eslint/no-misused-promises
-  58:19  error  Promise returned in function argument where a void return was expected                                                 @typescript-eslint/no-misused-promises
-  63:36  error  Promise returned in function argument where a void return was expected                                                 @typescript-eslint/no-misused-promises
-  73:3   error  Promise-returning method provided where a void return was expected by extended/implemented type 'MySyncInterface'      @typescript-eslint/no-misused-promises
+  22:5   error  Expected non-Promise value in a boolean conditional                                                                    @typescript-eslint/no-misused-promises
+  26:13  error  Expected non-Promise value in a boolean conditional                                                                    @typescript-eslint/no-misused-promises
+  28:18  error  Expected a non-Promise value to be returned                                                                            @typescript-eslint/no-misused-promises
+  30:7   error  Expected non-Promise value in a boolean conditional                                                                    @typescript-eslint/no-misused-promises
+  44:24  error  Using the spread operator on Promise in an object can cause unexpected behavior. Did you forget to await the promise?  @typescript-eslint/no-misused-spread
+  44:27  error  Expected a non-Promise value to be spread in an object                                                                 @typescript-eslint/no-misused-promises
+  48:19  error  Promise returned in function argument where a void return was expected                                                 @typescript-eslint/no-misused-promises
+  57:19  error  Promise returned in function argument where a void return was expected                                                 @typescript-eslint/no-misused-promises
+  62:36  error  Promise returned in function argument where a void return was expected                                                 @typescript-eslint/no-misused-promises
+  72:3   error  Promise-returning method provided where a void return was expected by extended/implemented type 'MySyncInterface'      @typescript-eslint/no-misused-promises
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/type-checked/no-misused-spread.ts
    4:1   warning  Unused eslint-disable directive (no problems were reported from 'no-extra-parens')
@@ -996,6 +994,6 @@ Otherwise, if you don't need to preserve emojis or other non-Ascii characters, d
   18:52  error  Prefer the safe `: unknown` for a `catch` callback variable           @typescript-eslint/use-unknown-in-catch-callback-variable
   26:3   error  Prefer the safe `: unknown` for a `then` rejection callback variable  @typescript-eslint/use-unknown-in-catch-callback-variable
 
-✖ 737 problems (404 errors, 333 warnings)
+✖ 735 problems (402 errors, 333 warnings)
   0 errors and 311 warnings potentially fixable with the `--fix` option.
 

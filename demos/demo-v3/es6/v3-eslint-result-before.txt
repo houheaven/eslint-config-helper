@@ -104,9 +104,9 @@
   44:10  error  Identifier 'test_componentWill2' is not in camel case         camelcase
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/suggestions/new-cap.js
-  46:18  error  A constructor name should not start with a lowercase letter  new-cap
-  49:17  error  A constructor name should not start with a lowercase letter  new-cap
-  52:18  error  A constructor name should not start with a lowercase letter  new-cap
+  44:18  error  A constructor name should not start with a lowercase letter  new-cap
+  47:17  error  A constructor name should not start with a lowercase letter  new-cap
+  50:18  error  A constructor name should not start with a lowercase letter  new-cap
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es6/suggestions/no-unused-expressions.js
   13:1  error  Expected an assignment or function call and instead saw an expression  no-unused-expressions
