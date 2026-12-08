@@ -1282,7 +1282,7 @@
     "@",
     "import",
     "@typescript-eslint:@typescript-eslint/eslint-plugin@8.57.0",
-    "@stylistic:@stylistic/eslint-plugin@5.10.0"
+    "@stylistic:@stylistic/eslint-plugin@6.1.0"
   ],
   "rules": {
     "@stylistic/member-delimiter-style": [

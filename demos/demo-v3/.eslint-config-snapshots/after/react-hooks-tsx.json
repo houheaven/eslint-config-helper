@@ -1290,7 +1290,7 @@
   },
   "plugins": [
     "@",
-    "@stylistic:@stylistic/eslint-plugin@5.10.0",
+    "@stylistic:@stylistic/eslint-plugin@6.1.0",
     "import",
     "react",
     "react-hooks:eslint-plugin-react-hooks@7.0.0",

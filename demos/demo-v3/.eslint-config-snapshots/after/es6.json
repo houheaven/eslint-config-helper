@@ -1279,7 +1279,7 @@
   "plugins": [
     "@",
     "import",
-    "@stylistic:@stylistic/eslint-plugin@5.10.0"
+    "@stylistic:@stylistic/eslint-plugin@6.1.0"
   ],
   "rules": {
     "@stylistic/no-extra-parens": [

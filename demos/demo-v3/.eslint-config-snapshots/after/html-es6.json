@@ -1278,7 +1278,7 @@
     "@",
     "@html-eslint:@html-eslint/eslint-plugin@0.69.0",
     "html",
-    "@stylistic:@stylistic/eslint-plugin@5.10.0",
+    "@stylistic:@stylistic/eslint-plugin@6.1.0",
     "import"
   ],
   "rules": {

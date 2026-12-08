@@ -1301,32 +1301,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -2899,32 +2873,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -4417,32 +4365,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -6077,32 +5999,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -7649,32 +7545,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -9275,32 +9145,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -10923,32 +10767,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -12433,32 +12251,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -14150,32 +13942,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -15909,32 +15675,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -17815,32 +17555,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -19320,32 +19034,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -21008,32 +20696,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -22496,32 +22158,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -24315,32 +23951,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -25809,32 +25419,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -27297,32 +26881,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -28967,32 +28525,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -30475,32 +30007,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -32370,32 +31876,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -34119,32 +33599,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -35607,32 +35061,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -37527,32 +36955,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -39022,32 +38424,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -40526,32 +39902,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -42658,32 +42008,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -44163,32 +43487,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -45763,32 +45061,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -47729,32 +47001,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -49341,32 +48587,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -50994,32 +50214,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -52476,32 +51670,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -53952,32 +53120,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]
@@ -55464,32 +54606,6 @@
           }
         },
         {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
-                }
-              }
-            ]
-          }
-        },
-        {
           "ruleId": "generator-star-spacing",
           "replacedBy": [
             "@stylistic/generator-star-spacing"
@@ -56964,32 +56080,6 @@
                 "rule": {
                   "name": "arrow-parens",
                   "url": "https://eslint.style/rules/arrow-parens"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "ruleId": "arrow-spacing",
-          "replacedBy": [
-            "@stylistic/arrow-spacing"
-          ],
-          "info": {
-            "message": "Formatting rules are being moved out of ESLint core.",
-            "url": "https://eslint.org/blog/2023/10/deprecating-formatting-rules/",
-            "deprecatedSince": "8.53.0",
-            "availableUntil": "11.0.0",
-            "replacedBy": [
-              {
-                "message": "ESLint Stylistic now maintains deprecated stylistic core rules.",
-                "url": "https://eslint.style/guide/migration",
-                "plugin": {
-                  "name": "@stylistic/eslint-plugin",
-                  "url": "https://eslint.style"
-                },
-                "rule": {
-                  "name": "arrow-spacing",
-                  "url": "https://eslint.style/rules/arrow-spacing"
                 }
               }
             ]

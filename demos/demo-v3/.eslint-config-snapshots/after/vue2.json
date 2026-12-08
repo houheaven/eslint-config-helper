@@ -1276,7 +1276,7 @@
   },
   "plugins": [
     "@",
-    "@stylistic:@stylistic/eslint-plugin@5.10.0",
+    "@stylistic:@stylistic/eslint-plugin@6.1.0",
     "import",
     "vue:eslint-plugin-vue@9.33.0"
   ],
