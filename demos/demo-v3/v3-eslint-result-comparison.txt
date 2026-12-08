@@ -1,114 +1,93 @@
 ESLint 执行结果升级前后对比
 ================================
 项目数：11
-发生变化：11
+发生变化：0
 
-[CHANGED] custom
+[SAME] custom
   文件：6 -> 6
   退出码：1 -> 1
   错误：55 -> 55
   警告：27 -> 27
   致命错误：0 -> 0
   问题变化：+0 / -0 / ~0
-  不再弃用规则：arrow-spacing
 
-[CHANGED] es5
+[SAME] es5
   文件：18 -> 18
   退出码：1 -> 1
   错误：13 -> 13
   警告：74 -> 74
   致命错误：0 -> 0
   问题变化：+0 / -0 / ~0
-  不再弃用规则：arrow-spacing
 
-[CHANGED] es6
+[SAME] es6
   文件：22 -> 22
   退出码：1 -> 1
   错误：28 -> 28
   警告：54 -> 54
   致命错误：0 -> 0
   问题变化：+0 / -0 / ~0
-  不再弃用规则：arrow-spacing
 
-[CHANGED] html
+[SAME] html
   文件：56 -> 56
   退出码：1 -> 1
   错误：18 -> 18
   警告：50 -> 50
   致命错误：0 -> 0
   问题变化：+0 / -0 / ~0
-  不再弃用规则：arrow-spacing
 
-[CHANGED] import
+[SAME] import
   文件：35 -> 35
   退出码：1 -> 1
   错误：40 -> 40
   警告：18 -> 18
   致命错误：0 -> 0
   问题变化：+0 / -0 / ~0
-  不再弃用规则：arrow-spacing
 
-[CHANGED] react-hooks-tsx
+[SAME] react-hooks-tsx
   文件：29 -> 29
   退出码：1 -> 1
   错误：2 -> 2
   警告：48 -> 48
   致命错误：0 -> 0
   问题变化：+0 / -0 / ~0
-  不再弃用规则：arrow-spacing
 
-[CHANGED] react-jsx
+[SAME] react-jsx
   文件：103 -> 103
   退出码：1 -> 1
   错误：158 -> 158
   警告：271 -> 271
   致命错误：0 -> 0
   问题变化：+0 / -0 / ~0
-  不再弃用规则：arrow-spacing
 
-[CHANGED] react-tsx
+[SAME] react-tsx
   文件：5 -> 5
   退出码：1 -> 1
   错误：12 -> 12
   警告：7 -> 7
   致命错误：0 -> 0
   问题变化：+0 / -0 / ~0
-  不再弃用规则：arrow-spacing
 
-[CHANGED] typescript
-  文件：115 -> 115
+[SAME] typescript
+  文件：116 -> 116
   退出码：1 -> 1
   错误：404 -> 404
   警告：333 -> 333
   致命错误：0 -> 0
-  问题变化：+4 / -4 / ~0
-  不再弃用规则：arrow-spacing
-  新增问题：
-    stylistic/type-annotation-spacing.ts:26:25 warning @stylistic/arrow-spacing — Missing space before =>.
-    stylistic/type-annotation-spacing.ts:26:28 warning @stylistic/arrow-spacing — Missing space after =>.
-    stylistic/type-annotation-spacing.ts:29:25 warning @stylistic/arrow-spacing — Missing space before =>.
-    stylistic/type-annotation-spacing.ts:32:29 warning @stylistic/arrow-spacing — Missing space after =>.
-  消失问题：
-    stylistic/type-annotation-spacing.ts:26:26 warning @stylistic/type-annotation-spacing — Expected a space after the '=>'.
-    stylistic/type-annotation-spacing.ts:26:26 warning @stylistic/type-annotation-spacing — Expected a space before the '=>'.
-    stylistic/type-annotation-spacing.ts:29:26 warning @stylistic/type-annotation-spacing — Expected a space before the '=>'.
-    stylistic/type-annotation-spacing.ts:32:27 warning @stylistic/type-annotation-spacing — Expected a space after the '=>'.
+  问题变化：+0 / -0 / ~0
 
-[CHANGED] vue2
+[SAME] vue2
   文件：58 -> 58
   退出码：1 -> 1
   错误：73 -> 73
   警告：268 -> 268
   致命错误：0 -> 0
   问题变化：+0 / -0 / ~0
-  不再弃用规则：arrow-spacing
 
-[CHANGED] vue3
+[SAME] vue3
   文件：27 -> 27
   退出码：1 -> 1
   错误：91 -> 91
   警告：45 -> 45
   致命错误：1 -> 1
   问题变化：+0 / -0 / ~0
-  不再弃用规则：arrow-spacing
 

@@ -1,11 +1,11 @@
 {
-  "changedProjectCount": 11,
+  "changedProjectCount": 0,
   "projectCount": 11,
   "projects": [
     {
       "project": "custom",
-      "hasChanges": true,
-      "jsonChanged": true,
+      "hasChanges": false,
+      "jsonChanged": false,
       "exitCodeChanged": false,
       "stderrChanged": false,
       "before": {
@@ -31,17 +31,15 @@
       "addedFiles": [],
       "removedFiles": [],
       "addedDeprecatedRules": [],
-      "removedDeprecatedRules": [
-        "arrow-spacing"
-      ],
+      "removedDeprecatedRules": [],
       "added": [],
       "removed": [],
       "changed": []
     },
     {
       "project": "es5",
-      "hasChanges": true,
-      "jsonChanged": true,
+      "hasChanges": false,
+      "jsonChanged": false,
       "exitCodeChanged": false,
       "stderrChanged": false,
       "before": {
@@ -67,17 +65,15 @@
       "addedFiles": [],
       "removedFiles": [],
       "addedDeprecatedRules": [],
-      "removedDeprecatedRules": [
-        "arrow-spacing"
-      ],
+      "removedDeprecatedRules": [],
       "added": [],
       "removed": [],
       "changed": []
     },
     {
       "project": "es6",
-      "hasChanges": true,
-      "jsonChanged": true,
+      "hasChanges": false,
+      "jsonChanged": false,
       "exitCodeChanged": false,
       "stderrChanged": false,
       "before": {
@@ -103,17 +99,15 @@
       "addedFiles": [],
       "removedFiles": [],
       "addedDeprecatedRules": [],
-      "removedDeprecatedRules": [
-        "arrow-spacing"
-      ],
+      "removedDeprecatedRules": [],
       "added": [],
       "removed": [],
       "changed": []
     },
     {
       "project": "html",
-      "hasChanges": true,
-      "jsonChanged": true,
+      "hasChanges": false,
+      "jsonChanged": false,
       "exitCodeChanged": false,
       "stderrChanged": false,
       "before": {
@@ -139,17 +133,15 @@
       "addedFiles": [],
       "removedFiles": [],
       "addedDeprecatedRules": [],
-      "removedDeprecatedRules": [
-        "arrow-spacing"
-      ],
+      "removedDeprecatedRules": [],
       "added": [],
       "removed": [],
       "changed": []
     },
     {
       "project": "import",
-      "hasChanges": true,
-      "jsonChanged": true,
+      "hasChanges": false,
+      "jsonChanged": false,
       "exitCodeChanged": false,
       "stderrChanged": false,
       "before": {
@@ -175,17 +167,15 @@
       "addedFiles": [],
       "removedFiles": [],
       "addedDeprecatedRules": [],
-      "removedDeprecatedRules": [
-        "arrow-spacing"
-      ],
+      "removedDeprecatedRules": [],
       "added": [],
       "removed": [],
       "changed": []
     },
     {
       "project": "react-hooks-tsx",
-      "hasChanges": true,
-      "jsonChanged": true,
+      "hasChanges": false,
+      "jsonChanged": false,
       "exitCodeChanged": false,
       "stderrChanged": false,
       "before": {
@@ -211,17 +201,15 @@
       "addedFiles": [],
       "removedFiles": [],
       "addedDeprecatedRules": [],
-      "removedDeprecatedRules": [
-        "arrow-spacing"
-      ],
+      "removedDeprecatedRules": [],
       "added": [],
       "removed": [],
       "changed": []
     },
     {
       "project": "react-jsx",
-      "hasChanges": true,
-      "jsonChanged": true,
+      "hasChanges": false,
+      "jsonChanged": false,
       "exitCodeChanged": false,
       "stderrChanged": false,
       "before": {
@@ -247,17 +235,15 @@
       "addedFiles": [],
       "removedFiles": [],
       "addedDeprecatedRules": [],
-      "removedDeprecatedRules": [
-        "arrow-spacing"
-      ],
+      "removedDeprecatedRules": [],
       "added": [],
       "removed": [],
       "changed": []
     },
     {
       "project": "react-tsx",
-      "hasChanges": true,
-      "jsonChanged": true,
+      "hasChanges": false,
+      "jsonChanged": false,
       "exitCodeChanged": false,
       "stderrChanged": false,
       "before": {
@@ -283,21 +269,19 @@
       "addedFiles": [],
       "removedFiles": [],
       "addedDeprecatedRules": [],
-      "removedDeprecatedRules": [
-        "arrow-spacing"
-      ],
+      "removedDeprecatedRules": [],
       "added": [],
       "removed": [],
       "changed": []
     },
     {
       "project": "typescript",
-      "hasChanges": true,
-      "jsonChanged": true,
+      "hasChanges": false,
+      "jsonChanged": false,
       "exitCodeChanged": false,
       "stderrChanged": false,
       "before": {
-        "fileCount": 115,
+        "fileCount": 116,
         "errorCount": 404,
         "warningCount": 333,
         "fatalErrorCount": 0,
@@ -305,7 +289,7 @@
         "fixableWarningCount": 311
       },
       "after": {
-        "fileCount": 115,
+        "fileCount": 116,
         "errorCount": 404,
         "warningCount": 333,
         "fatalErrorCount": 0,
@@ -319,139 +303,15 @@
       "addedFiles": [],
       "removedFiles": [],
       "addedDeprecatedRules": [],
-      "removedDeprecatedRules": [
-        "arrow-spacing"
-      ],
-      "added": [
-        {
-          "filePath": "stylistic/type-annotation-spacing.ts",
-          "ruleId": "@stylistic/arrow-spacing",
-          "severity": 1,
-          "message": "Missing space before =>.",
-          "messageId": "expectedBefore",
-          "line": 26,
-          "column": 25,
-          "endLine": 26,
-          "endColumn": 26,
-          "fatal": false,
-          "suppressed": false,
-          "fixable": true,
-          "suggestionCount": 0
-        },
-        {
-          "filePath": "stylistic/type-annotation-spacing.ts",
-          "ruleId": "@stylistic/arrow-spacing",
-          "severity": 1,
-          "message": "Missing space after =>.",
-          "messageId": "expectedAfter",
-          "line": 26,
-          "column": 28,
-          "endLine": 26,
-          "endColumn": 34,
-          "fatal": false,
-          "suppressed": false,
-          "fixable": true,
-          "suggestionCount": 0
-        },
-        {
-          "filePath": "stylistic/type-annotation-spacing.ts",
-          "ruleId": "@stylistic/arrow-spacing",
-          "severity": 1,
-          "message": "Missing space before =>.",
-          "messageId": "expectedBefore",
-          "line": 29,
-          "column": 25,
-          "endLine": 29,
-          "endColumn": 26,
-          "fatal": false,
-          "suppressed": false,
-          "fixable": true,
-          "suggestionCount": 0
-        },
-        {
-          "filePath": "stylistic/type-annotation-spacing.ts",
-          "ruleId": "@stylistic/arrow-spacing",
-          "severity": 1,
-          "message": "Missing space after =>.",
-          "messageId": "expectedAfter",
-          "line": 32,
-          "column": 29,
-          "endLine": 32,
-          "endColumn": 35,
-          "fatal": false,
-          "suppressed": false,
-          "fixable": true,
-          "suggestionCount": 0
-        }
-      ],
-      "removed": [
-        {
-          "filePath": "stylistic/type-annotation-spacing.ts",
-          "ruleId": "@stylistic/type-annotation-spacing",
-          "severity": 1,
-          "message": "Expected a space after the '=>'.",
-          "messageId": "expectedSpaceAfter",
-          "line": 26,
-          "column": 26,
-          "endLine": 26,
-          "endColumn": 28,
-          "fatal": false,
-          "suppressed": false,
-          "fixable": true,
-          "suggestionCount": 0
-        },
-        {
-          "filePath": "stylistic/type-annotation-spacing.ts",
-          "ruleId": "@stylistic/type-annotation-spacing",
-          "severity": 1,
-          "message": "Expected a space before the '=>'.",
-          "messageId": "expectedSpaceBefore",
-          "line": 26,
-          "column": 26,
-          "endLine": 26,
-          "endColumn": 28,
-          "fatal": false,
-          "suppressed": false,
-          "fixable": true,
-          "suggestionCount": 0
-        },
-        {
-          "filePath": "stylistic/type-annotation-spacing.ts",
-          "ruleId": "@stylistic/type-annotation-spacing",
-          "severity": 1,
-          "message": "Expected a space before the '=>'.",
-          "messageId": "expectedSpaceBefore",
-          "line": 29,
-          "column": 26,
-          "endLine": 29,
-          "endColumn": 28,
-          "fatal": false,
-          "suppressed": false,
-          "fixable": true,
-          "suggestionCount": 0
-        },
-        {
-          "filePath": "stylistic/type-annotation-spacing.ts",
-          "ruleId": "@stylistic/type-annotation-spacing",
-          "severity": 1,
-          "message": "Expected a space after the '=>'.",
-          "messageId": "expectedSpaceAfter",
-          "line": 32,
-          "column": 27,
-          "endLine": 32,
-          "endColumn": 29,
-          "fatal": false,
-          "suppressed": false,
-          "fixable": true,
-          "suggestionCount": 0
-        }
-      ],
+      "removedDeprecatedRules": [],
+      "added": [],
+      "removed": [],
       "changed": []
     },
     {
       "project": "vue2",
-      "hasChanges": true,
-      "jsonChanged": true,
+      "hasChanges": false,
+      "jsonChanged": false,
       "exitCodeChanged": false,
       "stderrChanged": false,
       "before": {
@@ -477,17 +337,15 @@
       "addedFiles": [],
       "removedFiles": [],
       "addedDeprecatedRules": [],
-      "removedDeprecatedRules": [
-        "arrow-spacing"
-      ],
+      "removedDeprecatedRules": [],
       "added": [],
       "removed": [],
       "changed": []
     },
     {
       "project": "vue3",
-      "hasChanges": true,
-      "jsonChanged": true,
+      "hasChanges": false,
+      "jsonChanged": false,
       "exitCodeChanged": false,
       "stderrChanged": false,
       "before": {
@@ -513,9 +371,7 @@
       "addedFiles": [],
       "removedFiles": [],
       "addedDeprecatedRules": [],
-      "removedDeprecatedRules": [
-        "arrow-spacing"
-      ],
+      "removedDeprecatedRules": [],
       "added": [],
       "removed": [],
       "changed": []

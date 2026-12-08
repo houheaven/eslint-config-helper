@@ -747,6 +747,12 @@ Prefer explicitly defining any function parameters and return type  @typescript-
   11:12  error  This overload and the one on line 10 can be combined into one signature taking `number | string`          @typescript-eslint/unified-signatures
   14:12  error  These overloads can be combined into one signature with a rest parameter                                  @typescript-eslint/unified-signatures
 
+/Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/stylistic/arrow-spacing.ts
+  12:25  warning  Missing space before =>  @stylistic/arrow-spacing
+  12:28  warning  Missing space after =>   @stylistic/arrow-spacing
+  15:25  warning  Missing space before =>  @stylistic/arrow-spacing
+  18:29  warning  Missing space after =>   @stylistic/arrow-spacing
+
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/stylistic/member-delimiter-style.ts
   11:17  warning  Expected a semicolon  @stylistic/member-delimiter-style
   12:20  warning  Expected a semicolon  @stylistic/member-delimiter-style
@@ -757,22 +763,18 @@ Prefer explicitly defining any function parameters and return type  @typescript-
   28:46  warning  Expected a semicolon  @stylistic/member-delimiter-style
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/stylistic/type-annotation-spacing.ts
-  14:8   warning  Expected a space after the ':'    @stylistic/type-annotation-spacing
-  17:9   warning  Unexpected space before the ':'   @stylistic/type-annotation-spacing
-  20:9   warning  Expected a space after the ':'    @stylistic/type-annotation-spacing
-  20:9   warning  Unexpected space before the ':'   @stylistic/type-annotation-spacing
-  26:26  warning  Expected a space after the '=>'   @stylistic/type-annotation-spacing
-  26:26  warning  Expected a space before the '=>'  @stylistic/type-annotation-spacing
-  29:26  warning  Expected a space before the '=>'  @stylistic/type-annotation-spacing
-  32:27  warning  Expected a space after the '=>'   @stylistic/type-annotation-spacing
-  35:15  warning  Expected a space after the ':'    @stylistic/type-annotation-spacing
-  36:16  warning  Expected a space after the ':'    @stylistic/type-annotation-spacing
-  36:16  warning  Unexpected space before the ':'   @stylistic/type-annotation-spacing
-  37:16  warning  Unexpected space before the ':'   @stylistic/type-annotation-spacing
-  41:8   warning  Expected a space after the ':'    @stylistic/type-annotation-spacing
-  42:9   warning  Expected a space after the ':'    @stylistic/type-annotation-spacing
-  42:9   warning  Unexpected space before the ':'   @stylistic/type-annotation-spacing
-  43:9   warning  Unexpected space before the ':'   @stylistic/type-annotation-spacing
+  13:8   warning  Expected a space after the ':'   @stylistic/type-annotation-spacing
+  16:9   warning  Unexpected space before the ':'  @stylistic/type-annotation-spacing
+  19:9   warning  Expected a space after the ':'   @stylistic/type-annotation-spacing
+  19:9   warning  Unexpected space before the ':'  @stylistic/type-annotation-spacing
+  22:15  warning  Expected a space after the ':'   @stylistic/type-annotation-spacing
+  23:16  warning  Expected a space after the ':'   @stylistic/type-annotation-spacing
+  23:16  warning  Unexpected space before the ':'  @stylistic/type-annotation-spacing
+  24:16  warning  Unexpected space before the ':'  @stylistic/type-annotation-spacing
+  28:8   warning  Expected a space after the ':'   @stylistic/type-annotation-spacing
+  29:9   warning  Expected a space after the ':'   @stylistic/type-annotation-spacing
+  29:9   warning  Unexpected space before the ':'  @stylistic/type-annotation-spacing
+  30:9   warning  Unexpected space before the ':'  @stylistic/type-annotation-spacing
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/suggestion/ban-ts-comment.ts
   11:1  error  Do not use "@ts-expect-error" because it alters compilation errors  @typescript-eslint/ban-ts-comment
