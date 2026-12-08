@@ -28,8 +28,8 @@
   },
   "dependencies": {
     "@houheaven/eslint-config-helper-core": "workspace:*",
-    "@html-eslint/eslint-plugin": "0.58.1",
-    "@html-eslint/parser": "0.58.1",
+    "@html-eslint/eslint-plugin": "0.69.0",
+    "@html-eslint/parser": "0.69.0",
     "@stylistic/eslint-plugin": "5.10.0",
     "@typescript-eslint/eslint-plugin": "8.57.0",
     "@typescript-eslint/parser": "8.57.0",
