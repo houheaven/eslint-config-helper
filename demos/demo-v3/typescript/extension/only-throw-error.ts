@@ -3,7 +3,6 @@
 
 /* eslint-disable no-undefined */
 /* eslint-disable no-unreachable */
-/* eslint-disable max-classes-per-file */
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable @typescript-eslint/no-explicit-any */
 /* eslint-disable @typescript-eslint/no-extraneous-class */

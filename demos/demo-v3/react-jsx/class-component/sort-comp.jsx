@@ -19,7 +19,6 @@
 
 /* eslint-disable no-unused-vars */
 /* eslint-disable react/no-multi-comp */
-/* eslint-disable max-classes-per-file */
 /* eslint-disable react/no-unused-class-component-methods */
 /* eslint-disable react/state-in-constructor */
 /* eslint-disable react/no-unused-state */

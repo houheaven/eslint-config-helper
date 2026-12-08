@@ -15,7 +15,6 @@
 // ==========================================================
 
 /* eslint-disable import/no-unresolved */
-/* eslint-disable max-classes-per-file */
 /* eslint-disable react/no-multi-comp */
 /* eslint-disable arrow-parens */
 /* eslint-disable space-before-function-paren */

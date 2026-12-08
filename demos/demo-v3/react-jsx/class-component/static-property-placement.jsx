@@ -18,7 +18,6 @@
 // ==========================================================
 
 /* eslint-disable react/no-multi-comp */
-/* eslint-disable max-classes-per-file */
 /* eslint-disable react/prop-types */
 /* eslint-disable react/prefer-stateless-function */
 

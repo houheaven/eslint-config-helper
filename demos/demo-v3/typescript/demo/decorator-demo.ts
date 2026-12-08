@@ -1,5 +1,4 @@
 
-/* eslint-disable max-classes-per-file */
 /* eslint-disable @typescript-eslint/no-shadow */
 /* eslint-disable @typescript-eslint/no-unsafe-function-type */
 /* eslint-disable @typescript-eslint/no-wrapper-object-types */

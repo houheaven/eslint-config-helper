@@ -2,7 +2,6 @@
 // @ts-nocheck: 关闭 TS 检查，只显示 ESLint 报错
 
 /* eslint-disable no-await-in-loop */
-/* eslint-disable max-classes-per-file */
 /* eslint-disable no-async-promise-executor */
 /* eslint-disable no-unmodified-loop-condition */
 /* eslint-disable @typescript-eslint/await-thenable */

@@ -15,7 +15,6 @@
 
 /* eslint-disable import/no-unresolved */
 /* eslint-disable no-unused-vars */
-/* eslint-disable max-classes-per-file */
 /* eslint-disable react/prefer-stateless-function */
 /* eslint-disable react/function-component-definition */
 

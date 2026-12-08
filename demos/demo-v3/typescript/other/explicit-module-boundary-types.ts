@@ -2,7 +2,6 @@
 // @ts-nocheck: 关闭 TS 检查，只显示 ESLint 报错
 
 /* eslint-disable arrow-body-style */
-/* eslint-disable max-classes-per-file */
 /* eslint-disable no-restricted-properties */
 /* eslint-disable prefer-exponentiation-operator */
 /* eslint-disable import/export */
