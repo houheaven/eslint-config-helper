@@ -321,13 +321,6 @@ module.exports = {
     // https://zh-hans.eslint.org/docs/latest/rules/arrow-parens
     "arrow-parens": ["warn", "as-needed"],
 
-    // 要求箭头函数的箭头之前或之后有空格
-    // https://zh-hans.eslint.org/docs/latest/rules/arrow-spacing
-    "arrow-spacing": ["warn", {
-      before: true,
-      after: true,
-    }],
-
     // 强制 generator 函数中 * 号周围使用一致的空格
     // https://zh-hans.eslint.org/docs/latest/rules/generator-star-spacing
     "generator-star-spacing": ["warn", {

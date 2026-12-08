@@ -144,5 +144,13 @@ module.exports = {
       allowParensAfterCommentPattern: "",           // 允许在匹配正则表达式的注释前面加上额外的括号
       // nestedConditionalExpressions: false,          // 允许在嵌套的条件表达式周围添加额外的小括号
     }],
+
+    // 要求箭头函数的箭头之前或之后有空格
+    // https://zh-hans.eslint.org/docs/latest/rules/arrow-spacing
+    "arrow-spacing": ["warn", {
+      before: true,
+      after: true,
+    }],
+
   },
 };
