@@ -1,9 +1,9 @@
 ESLint 执行结果升级前后对比
 ================================
 项目数：11
-发生变化：4
+发生变化：0
 
-[CHANGED] custom
+[SAME] custom
   文件：6 -> 6
   退出码：1 -> 1
   错误：55 -> 55
@@ -15,7 +15,7 @@ ESLint 执行结果升级前后对比
   文件：18 -> 18
   退出码：1 -> 1
   错误：13 -> 13
-  警告：74 -> 74
+  警告：72 -> 72
   致命错误：0 -> 0
   问题变化：+0 / -0 / ~0
 
@@ -43,145 +43,37 @@ ESLint 执行结果升级前后对比
   致命错误：0 -> 0
   问题变化：+0 / -0 / ~0
 
-[CHANGED] react-hooks-tsx
+[SAME] react-hooks-tsx
   文件：29 -> 29
   退出码：1 -> 1
   错误：2 -> 2
-  警告：48 -> 48
+  警告：20 -> 20
   致命错误：0 -> 0
-  问题变化：+0 / -0 / ~1
-  变化问题：
-    fixable/incompatible-library.tsx:28:1 import/first
-      - warning Import in body of module; reorder to top.
-      + warning Import in body of module; reorder to top.
+  问题变化：+0 / -0 / ~0
 
 [SAME] react-jsx
   文件：103 -> 103
   退出码：1 -> 1
   错误：158 -> 158
-  警告：271 -> 271
+  警告：220 -> 220
   致命错误：0 -> 0
   问题变化：+0 / -0 / ~0
 
-[CHANGED] react-tsx
+[SAME] react-tsx
   文件：5 -> 5
   退出码：1 -> 1
-  错误：12 -> 13
-  警告：7 -> 7
+  错误：12 -> 12
+  警告：6 -> 6
   致命错误：0 -> 0
-  问题变化：+1 / -0 / ~0
-  新增问题：
-    suggestion/forward-ref-uses-ref.tsx:39:108 error @typescript-eslint/no-shadow — 'BadInput2' is already declared in the upper scope on line 39 column 7.
+  问题变化：+0 / -0 / ~0
 
-[CHANGED] typescript
+[SAME] typescript
   文件：116 -> 116
   退出码：1 -> 1
-  错误：402 -> 402
-  警告：333 -> 339
+  错误：396 -> 396
+  警告：323 -> 323
   致命错误：0 -> 0
-  问题变化：+6 / -2 / ~65
-  新增问题：
-    fixable/consistent-type-assertions.ts:15:11 warning @typescript-eslint/no-unnecessary-type-assertion — This assertion is unnecessary since it does not change the type of the expression.
-    fixable/consistent-type-assertions.ts:18:10 warning @typescript-eslint/no-unnecessary-type-assertion — This assertion is unnecessary since it does not change the type of the expression.
-    fixable/consistent-type-assertions.ts:39:5 warning @typescript-eslint/no-unnecessary-type-assertion — This assertion is unnecessary since it does not change the type of the expression.
-    fixable/consistent-type-assertions.ts:40:11 warning @typescript-eslint/no-unnecessary-type-assertion — This assertion is unnecessary since it does not change the type of the expression.
-    fixable/no-inferrable-types.ts:30:22 warning @typescript-eslint/no-meaningless-void-operator — void operator is useless here; it should only discard a call's return value
-    other/explicit-function-return-type.ts:61:22 warning @typescript-eslint/no-unnecessary-type-assertion — This assertion is unnecessary since it does not change the type of the expression.
-  消失问题：
-    type-checked/prefer-nullish-coalescing.ts:91:13 error @typescript-eslint/no-unnecessary-condition [suppressed] — Unnecessary conditional, value is always truthy.
-    type-checked/prefer-nullish-coalescing.ts:92:12 error @typescript-eslint/no-unnecessary-condition [suppressed] — Unnecessary conditional, value is always truthy.
-  变化问题：
-    deprecated/comma-spacing.ts:32:6 @typescript-eslint/no-unused-vars
-      - error 'Foo' is defined but never used.
-      + error 'Foo' is defined but never used.
-    deprecated/indent.ts:61:6 @typescript-eslint/no-unused-vars
-      - error 'Foo' is defined but never used.
-      + error 'Foo' is defined but never used.
-    deprecated/no-type-alias.ts:143:6 @typescript-eslint/no-unused-vars
-      - error 'NonNullable2' is defined but never used.
-      + error 'NonNullable2' is defined but never used.
-    deprecated/no-type-alias.ts:159:6 @typescript-eslint/no-unused-vars
-      - error 'Constructor' is defined but never used.
-      + error 'Constructor' is defined but never used.
-    deprecated/no-type-alias.ts:161:11 @typescript-eslint/no-unused-vars
-      - error 'Constructor2' is defined but never used.
-      + error 'Constructor2' is defined but never used.
-    deprecated/no-type-alias.ts:169:6 @typescript-eslint/no-unused-vars
-      - error 'ReadonlyUser' is defined but never used.
-      + error 'ReadonlyUser' is defined but never used.
-    deprecated/no-type-alias.ts:174:6 @typescript-eslint/no-unused-vars
-      - error 'Point' is defined but never used.
-      + error 'Point' is defined but never used.
-    deprecated/no-type-alias.ts:179:6 @typescript-eslint/no-unused-vars
-      - error 'Response' is defined but never used.
-      + error 'Response' is defined but never used.
-    deprecated/no-type-alias.ts:184:11 @typescript-eslint/no-unused-vars
-      - error 'Response2' is defined but never used.
-      + error 'Response2' is defined but never used.
-    fixable/consistent-indexed-object-style.ts:13:6 @typescript-eslint/no-unused-vars
-      - error 'IndexSignatureType' is defined but never used.
-      + error 'IndexSignatureType' is defined but never used.
-    fixable/consistent-indexed-object-style.ts:17:6 @typescript-eslint/no-unused-vars
-      - error 'MappedType' is defined but never used.
-      + error 'MappedType' is defined but never used.
-    fixable/consistent-indexed-object-style.ts:6:6 @typescript-eslint/no-unused-vars
-      - error 'RecordType' is defined but never used.
-      + error 'RecordType' is defined but never used.
-    fixable/consistent-indexed-object-style.ts:9:11 @typescript-eslint/no-unused-vars
-      - error 'IndexSignatureInterface' is defined but never used.
-      + error 'IndexSignatureInterface' is defined but never used.
-    fixable/consistent-type-definitions.ts:13:6 @typescript-eslint/no-unused-vars
-      - error 'Foo' is defined but never used.
-      + error 'Foo' is defined but never used.
-    fixable/no-duplicate-type-constituents.ts:10:6 @typescript-eslint/no-unused-vars
-      - error 'T2' is defined but never used.
-      + error 'T2' is defined but never used.
-    fixable/no-duplicate-type-constituents.ts:12:6 @typescript-eslint/no-unused-vars
-      - error 'T3' is defined but never used.
-      + error 'T3' is defined but never used.
-    fixable/no-duplicate-type-constituents.ts:14:6 @typescript-eslint/no-unused-vars
-      - error 'T4' is defined but never used.
-      + error 'T4' is defined but never used.
-    fixable/no-duplicate-type-constituents.ts:18:6 @typescript-eslint/no-unused-vars
-      - error 'T5' is defined but never used.
-      + error 'T5' is defined but never used.
-    fixable/no-duplicate-type-constituents.ts:8:6 @typescript-eslint/no-unused-vars
-      - error 'T1' is defined but never used.
-      + error 'T1' is defined but never used.
-    fixable/no-empty-interface.ts:11:11 @typescript-eslint/no-unused-vars
-      - error 'ExtendedInterface' is defined but never used.
-      + error 'ExtendedInterface' is defined but never used.
-    fixable/no-empty-interface.ts:23:11 @typescript-eslint/no-unused-vars
-      - error 'Baz' is defined but never used.
-      + error 'Baz' is defined but never used.
-    fixable/no-empty-interface.ts:7:11 @typescript-eslint/no-unused-vars
-      - error 'EmptyInterface' is defined but never used.
-      + error 'EmptyInterface' is defined but never used.
-    fixable/no-explicit-any.ts:29:11 @typescript-eslint/no-unused-vars
-      - error 'UserInfo' is defined but never used.
-      + error 'UserInfo' is defined but never used.
-    fixable/no-explicit-any.ts:43:6 @typescript-eslint/no-unused-vars
-      - error 'GenericType' is defined but never used.
-      + error 'GenericType' is defined but never used.
-    fixable/no-explicit-any.ts:53:11 @typescript-eslint/no-unused-vars
-      - error 'ProperUserInfo' is defined but never used.
-      + error 'ProperUserInfo' is defined but never used.
-    fixable/no-explicit-any.ts:70:6 @typescript-eslint/no-unused-vars
-      - error 'Quux' is defined but never used.
-      + error 'Quux' is defined but never used.
-    fixable/no-explicit-any.ts:71:6 @typescript-eslint/no-unused-vars
-      - error 'Quuz' is defined but never used.
-      + error 'Quuz' is defined but never used.
-    fixable/no-explicit-any.ts:73:11 @typescript-eslint/no-unused-vars
-      - error 'Grault' is defined but never used.
-      + error 'Grault' is defined but never used.
-    fixable/no-explicit-any.ts:76:11 @typescript-eslint/no-unused-vars
-      - error 'Corge' is defined but never used.
-      + error 'Corge' is defined but never used.
-    fixable/no-explicit-any.ts:79:11 @typescript-eslint/no-unused-vars
-      - error 'Garply' is defined but never used.
-      + error 'Garply' is defined but never used.
-    ...另有 35 条，详见 JSON 报告
+  问题变化：+0 / -0 / ~0
 
 [SAME] vue2
   文件：58 -> 58

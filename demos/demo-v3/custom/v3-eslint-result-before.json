@@ -6365,7 +6365,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/no-empty-object-type",
-                  "url": "https://typescript-eslint.io/rules/no-empty-object-type"
+                  "url": "https://typescript-eslint.io/rules/no-empty-object-type/"
                 }
               }
             ],
@@ -6401,7 +6401,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/consistent-type-definitions",
-                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions"
+                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions/"
                 }
               }
             ],
@@ -8185,7 +8185,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/no-empty-object-type",
-                  "url": "https://typescript-eslint.io/rules/no-empty-object-type"
+                  "url": "https://typescript-eslint.io/rules/no-empty-object-type/"
                 }
               }
             ],
@@ -8221,7 +8221,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/consistent-type-definitions",
-                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions"
+                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions/"
                 }
               }
             ],
@@ -10062,7 +10062,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/no-empty-object-type",
-                  "url": "https://typescript-eslint.io/rules/no-empty-object-type"
+                  "url": "https://typescript-eslint.io/rules/no-empty-object-type/"
                 }
               }
             ],
@@ -10098,7 +10098,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/consistent-type-definitions",
-                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions"
+                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions/"
                 }
               }
             ],

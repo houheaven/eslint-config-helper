@@ -101,14 +101,12 @@
   7:3  error  Expected a 'break' statement before 'case'  no-fallthrough
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/possible-problems/no-unsafe-negation.js
-   4:1  warning  Unused eslint-disable directive (no problems were reported from 'no-extra-parens')
-  16:5  error    Unexpected negating the left operand of 'in' operator                               no-unsafe-negation
-  21:5  error    Unexpected negating the left operand of 'instanceof' operator                       no-unsafe-negation
-  29:5  warning  Unnecessary parentheses around expression                                           @stylistic/no-extra-parens
-  30:5  error    Unexpected negating the left operand of '<' operator                                no-unsafe-negation
-  32:7  error    Unexpected negating the left operand of '>' operator                                no-unsafe-negation
-  34:7  error    Unexpected negating the left operand of '<=' operator                               no-unsafe-negation
-  36:7  error    Unexpected negating the left operand of '>=' operator                               no-unsafe-negation
+  16:5  error  Unexpected negating the left operand of 'in' operator          no-unsafe-negation
+  21:5  error  Unexpected negating the left operand of 'instanceof' operator  no-unsafe-negation
+  30:5  error  Unexpected negating the left operand of '<' operator           no-unsafe-negation
+  32:7  error  Unexpected negating the left operand of '>' operator           no-unsafe-negation
+  34:7  error  Unexpected negating the left operand of '<=' operator          no-unsafe-negation
+  36:7  error  Unexpected negating the left operand of '>=' operator          no-unsafe-negation
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/es5/suggestions/no-array-constructor.js
   5:12  error  The array literal notation [] is preferable  no-array-constructor
@@ -120,6 +118,6 @@
   5:13  warning  Unnecessary semicolon  no-extra-semi
   9:2   warning  Unnecessary semicolon  no-extra-semi
 
-✖ 87 problems (13 errors, 74 warnings)
-  2 errors and 74 warnings potentially fixable with the `--fix` option.
+✖ 85 problems (13 errors, 72 warnings)
+  2 errors and 72 warnings potentially fixable with the `--fix` option.
 

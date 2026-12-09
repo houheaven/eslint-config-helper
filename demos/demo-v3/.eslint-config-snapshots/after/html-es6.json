@@ -1550,6 +1550,13 @@
         "available": "widely"
       }
     ],
+    "@stylistic/arrow-spacing": [
+      1,
+      {
+        "after": true,
+        "before": true
+      }
+    ],
     "@stylistic/no-extra-parens": [
       1,
       "all",
@@ -1624,13 +1631,6 @@
     "arrow-parens": [
       1,
       "as-needed"
-    ],
-    "arrow-spacing": [
-      1,
-      {
-        "after": true,
-        "before": true
-      }
     ],
     "block-scoped-var": [
       2
@@ -2236,7 +2236,7 @@
       "never"
     ],
     "max-classes-per-file": [
-      2,
+      0,
       1
     ],
     "max-depth": [

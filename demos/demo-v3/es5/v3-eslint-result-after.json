@@ -22962,21 +22962,6 @@
       "filePath": "possible-problems/no-unsafe-negation.js",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'no-extra-parens').",
-          "line": 4,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              61,
-              97
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "no-unsafe-negation",
           "severity": 2,
           "message": "Unexpected negating the left operand of 'in' operator.",
@@ -22994,8 +22979,8 @@
               },
               "fix": {
                 "range": [
-                  246,
-                  259
+                  257,
+                  270
                 ],
                 "text": "(key in object)"
               },
@@ -23005,8 +22990,8 @@
               "messageId": "suggestParenthesisedNegation",
               "fix": {
                 "range": [
-                  245,
-                  249
+                  256,
+                  260
                 ],
                 "text": "(!key)"
               },
@@ -23032,8 +23017,8 @@
               },
               "fix": {
                 "range": [
-                  419,
-                  438
+                  430,
+                  449
                 ],
                 "text": "(obj instanceof Ctor)"
               },
@@ -23043,32 +23028,14 @@
               "messageId": "suggestParenthesisedNegation",
               "fix": {
                 "range": [
-                  418,
-                  422
+                  429,
+                  433
                 ],
                 "text": "(!obj)"
               },
               "desc": "Wrap negation in '()' to make the intention explicit. This preserves the current behavior."
             }
           ]
-        },
-        {
-          "ruleId": "@stylistic/no-extra-parens",
-          "severity": 1,
-          "message": "Unnecessary parentheses around expression.",
-          "line": 29,
-          "column": 5,
-          "nodeType": "UnaryExpression",
-          "messageId": "unexpected",
-          "endLine": 29,
-          "endColumn": 6,
-          "fix": {
-            "range": [
-              683,
-              687
-            ],
-            "text": "!a"
-          }
         },
         {
           "ruleId": "no-unsafe-negation",
@@ -23088,8 +23055,8 @@
               },
               "fix": {
                 "range": [
-                  701,
-                  706
+                  712,
+                  717
                 ],
                 "text": "(a < b)"
               },
@@ -23099,8 +23066,8 @@
               "messageId": "suggestParenthesisedNegation",
               "fix": {
                 "range": [
-                  700,
-                  702
+                  711,
+                  713
                 ],
                 "text": "(!a)"
               },
@@ -23126,8 +23093,8 @@
               },
               "fix": {
                 "range": [
-                  719,
-                  724
+                  730,
+                  735
                 ],
                 "text": "(a > b)"
               },
@@ -23137,8 +23104,8 @@
               "messageId": "suggestParenthesisedNegation",
               "fix": {
                 "range": [
-                  718,
-                  720
+                  729,
+                  731
                 ],
                 "text": "(!a)"
               },
@@ -23164,8 +23131,8 @@
               },
               "fix": {
                 "range": [
-                  737,
-                  743
+                  748,
+                  754
                 ],
                 "text": "(a <= b)"
               },
@@ -23175,8 +23142,8 @@
               "messageId": "suggestParenthesisedNegation",
               "fix": {
                 "range": [
-                  736,
-                  738
+                  747,
+                  749
                 ],
                 "text": "(!a)"
               },
@@ -23202,8 +23169,8 @@
               },
               "fix": {
                 "range": [
-                  753,
-                  759
+                  764,
+                  770
                 ],
                 "text": "(a >= b)"
               },
@@ -23213,8 +23180,8 @@
               "messageId": "suggestParenthesisedNegation",
               "fix": {
                 "range": [
-                  752,
-                  754
+                  763,
+                  765
                 ],
                 "text": "(!a)"
               },
@@ -23361,6 +23328,30 @@
           ]
         },
         {
+          "ruleId": "@stylistic/no-extra-parens",
+          "severity": 1,
+          "message": "Unnecessary parentheses around expression.",
+          "line": 29,
+          "column": 5,
+          "nodeType": "UnaryExpression",
+          "messageId": "unexpected",
+          "endLine": 29,
+          "endColumn": 6,
+          "fix": {
+            "range": [
+              694,
+              698
+            ],
+            "text": "!a"
+          },
+          "suppressions": [
+            {
+              "kind": "directive",
+              "justification": ""
+            }
+          ]
+        },
+        {
           "ruleId": "no-undef",
           "severity": 2,
           "message": "'a' is not defined.",
@@ -23412,8 +23403,8 @@
               },
               "fix": {
                 "range": [
-                  694,
-                  694
+                  705,
+                  705
                 ],
                 "text": " /* empty */ "
               },
@@ -23479,8 +23470,8 @@
               },
               "fix": {
                 "range": [
-                  709,
-                  709
+                  720,
+                  720
                 ],
                 "text": " /* empty */ "
               },
@@ -23546,8 +23537,8 @@
               },
               "fix": {
                 "range": [
-                  727,
-                  727
+                  738,
+                  738
                 ],
                 "text": " /* empty */ "
               },
@@ -23666,10 +23657,10 @@
       ],
       "errorCount": 6,
       "fatalErrorCount": 0,
-      "warningCount": 2,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 2,
-      "source": "\n/* eslint-disable no-undef */\n/* eslint-disable no-empty */\n/* eslint-disable no-extra-parens */\n\n// ✅ 正确示例\nif (!(key in object)) {\n  // key is not in object\n}\n\nif (!(obj instanceof Ctor)) {\n  // obj is not an instance of Ctor\n}\n\n// ❌ 错误示例\nif (!key in object) {\n  // operator precedence makes it equivalent to (!key) in object\n  // and type conversion makes it equivalent to (key ? \"false\" : \"true\") in object\n}\n\nif (!obj instanceof Ctor) {\n  // operator precedence makes it equivalent to (!obj) instanceof Ctor\n  // and it equivalent to always false since boolean values are not objects.\n}\n\n\n/* eslint no-unsafe-negation: [\"error\", { \"enforceForOrderingRelations\": true }] */\n\nif ((!a) < b) {}\nif (!a < b) {}\n\nwhile(!a > b) {}\n\nfoo = !a <= b;\n\nfoo = !a >= b;\n",
+      "fixableWarningCount": 0,
+      "source": "\n/* eslint-disable no-undef */\n/* eslint-disable no-empty */\n/* eslint-disable @stylistic/no-extra-parens */\n\n// ✅ 正确示例\nif (!(key in object)) {\n  // key is not in object\n}\n\nif (!(obj instanceof Ctor)) {\n  // obj is not an instance of Ctor\n}\n\n// ❌ 错误示例\nif (!key in object) {\n  // operator precedence makes it equivalent to (!key) in object\n  // and type conversion makes it equivalent to (key ? \"false\" : \"true\") in object\n}\n\nif (!obj instanceof Ctor) {\n  // operator precedence makes it equivalent to (!obj) instanceof Ctor\n  // and it equivalent to always false since boolean values are not objects.\n}\n\n\n/* eslint no-unsafe-negation: [\"error\", { \"enforceForOrderingRelations\": true }] */\n\nif ((!a) < b) {}\nif (!a < b) {}\n\nwhile(!a > b) {}\n\nfoo = !a <= b;\n\nfoo = !a >= b;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",

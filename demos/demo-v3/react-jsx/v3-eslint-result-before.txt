@@ -1,21 +1,15 @@
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/_deprecated/jsx-sort-default-props.jsx
-  17:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  18:1  warning  Unused eslint-disable directive (no problems were reported from 'react/jsx-one-expression-per-line')
-  40:3  error    Default prop types declarations should be sorted alphabetically                                         react/jsx-sort-default-props
-  41:3  error    Default prop types declarations should be sorted alphabetically                                         react/jsx-sort-default-props
+  38:3  error  Default prop types declarations should be sorted alphabetically  react/jsx-sort-default-props
+  39:3  error  Default prop types declarations should be sorted alphabetically  react/jsx-sort-default-props
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/_deprecated/jsx-space-before-closing.jsx
-  18:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  19:1   warning  Unused eslint-disable directive (no problems were reported from 'react/jsx-sort-props')
-  20:1   warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  40:34  error    A space is required before closing bracket                                                              react/jsx-space-before-closing
-  41:10  error    A space is required before closing bracket                                                              react/jsx-space-before-closing
-  42:25  error    A space is required before closing bracket                                                              react/jsx-space-before-closing
+  37:34  error  A space is required before closing bracket  react/jsx-space-before-closing
+  38:10  error  A space is required before closing bracket  react/jsx-space-before-closing
+  39:25  error  A space is required before closing bracket  react/jsx-space-before-closing
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/display-name.jsx
-  20:1   warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  43:17  error    Component definition is missing display name                                             react/display-name
+  42:17  error  Component definition is missing display name  react/display-name
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/no-access-state-in-setstate.jsx
   33:28  error  Use callback in setState when referencing the previous state  react/no-access-state-in-setstate
@@ -29,10 +23,8 @@
   41:9  error  Do not use isMounted  react/no-is-mounted
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/no-multi-comp.jsx
-  16:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  19:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  46:1  error    Declare only one React component per file                                                               react/no-multi-comp
-  53:1  error    Declare only one React component per file                                                               react/no-multi-comp
+  44:1  error  Declare only one React component per file  react/no-multi-comp
+  51:1  error  Declare only one React component per file  react/no-multi-comp
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/no-redundant-should-component-update.jsx
   24:1  error  BadPure does not need shouldComponentUpdate when extending React.PureComponent  react/no-redundant-should-component-update
@@ -41,10 +33,9 @@
   27:5  error  Do not use setState  react/no-set-state
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/no-string-refs.jsx
-  18:1   warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  32:16  error    Using string literals in ref attributes is deprecated                                    react/no-string-refs
-  35:16  error    Using string literals in ref attributes is deprecated                                    react/no-string-refs
-  38:16  error    Using string literals in ref attributes is deprecated                                    react/no-string-refs
+  31:16  error  Using string literals in ref attributes is deprecated  react/no-string-refs
+  34:16  error  Using string literals in ref attributes is deprecated  react/no-string-refs
+  37:16  error  Using string literals in ref attributes is deprecated  react/no-string-refs
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/no-this-in-sfc.jsx
   29:16  error  Stateless functional components should not use `this`  react/no-this-in-sfc
@@ -52,27 +43,23 @@
   34:23  error  Stateless functional components should not use `this`  react/no-this-in-sfc
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/no-typos.jsx
-  15:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  23:3  error    Typo in component lifecycle method declaration: ComponentDidMount should be componentDidMount        react/no-typos
-  28:3  error    Typo in component lifecycle method declaration: componentwillunmount should be componentWillUnmount  react/no-typos
-  33:3  error    Lifecycle method should be static: getDerivedStateFromProps                                          react/no-typos
+  22:3  error  Typo in component lifecycle method declaration: ComponentDidMount should be componentDidMount        react/no-typos
+  27:3  error  Typo in component lifecycle method declaration: componentwillunmount should be componentWillUnmount  react/no-typos
+  32:3  error  Lifecycle method should be static: getDerivedStateFromProps                                          react/no-typos
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/no-unsafe.jsx
-  17:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  26:3  error    UNSAFE_componentWillMount is unsafe for use in async rendering. Update the component to use componentDidMount instead. See https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html                react/no-unsafe
-  31:3  error    UNSAFE_componentWillReceiveProps is unsafe for use in async rendering. Update the component to use getDerivedStateFromProps instead. See https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html  react/no-unsafe
-  36:3  error    UNSAFE_componentWillUpdate is unsafe for use in async rendering. Update the component to use componentDidUpdate instead. See https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html              react/no-unsafe
+  25:3  error  UNSAFE_componentWillMount is unsafe for use in async rendering. Update the component to use componentDidMount instead. See https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html                react/no-unsafe
+  30:3  error  UNSAFE_componentWillReceiveProps is unsafe for use in async rendering. Update the component to use getDerivedStateFromProps instead. See https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html  react/no-unsafe
+  35:3  error  UNSAFE_componentWillUpdate is unsafe for use in async rendering. Update the component to use componentDidUpdate instead. See https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html              react/no-unsafe
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/no-unused-class-component-methods.jsx
-  14:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  32:3  error    Unused method or property "unusedMethod" of class "Demo"                                 react/no-unused-class-component-methods
-  37:3  error    Unused method or property "anotherUnused" of class "Demo"                                react/no-unused-class-component-methods
+  30:3  error  Unused method or property "unusedMethod" of class "Demo"   react/no-unused-class-component-methods
+  35:3  error  Unused method or property "anotherUnused" of class "Demo"  react/no-unused-class-component-methods
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/no-unused-state.jsx
-  14:1   warning  Unused eslint-disable directive (no problems were reported from 'react/jsx-one-expression-per-line')
-  26:5   error    Unused state field: 'unusedField'                                                                     react/no-unused-state
-  28:5   error    Unused state field: 'onlyWritten'                                                                     react/no-unused-state
-  33:21  error    Unused state field: 'onlyWritten'                                                                     react/no-unused-state
+  24:5   error  Unused state field: 'unusedField'  react/no-unused-state
+  26:5   error  Unused state field: 'onlyWritten'  react/no-unused-state
+  31:21  error  Unused state field: 'onlyWritten'  react/no-unused-state
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/no-will-update-set-state.jsx
   39:5  error  Do not use setState in UNSAFE_componentWillUpdate  react/no-will-update-set-state
@@ -84,9 +71,8 @@
   39:1  error  Component should be written as a pure function  react/prefer-stateless-function
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/require-render-return.jsx
-  13:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  37:3  error    Your render method should have a return statement                                        react/require-render-return
-  45:3  error    Your render method should have a return statement                                        react/require-render-return
+  36:3  error  Your render method should have a return statement  react/require-render-return
+  44:3  error  Your render method should have a return statement  react/require-render-return
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/class-component/sort-comp.jsx
   54:3  error  render should be placed after componentDidMount  react/sort-comp
@@ -98,58 +84,37 @@
   43:1  error  'defaultProps' should be declared as a static class property  react/static-property-placement
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/button-has-type.jsx
-  15:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  16:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  29:7  error    Missing an explicit type attribute for button                                                           react/button-has-type
-  31:7  error    "reset" is an invalid value for button type attribute                                                   react/button-has-type
-  33:7  error    "menu" is an invalid value for button type attribute                                                    react/button-has-type
+  26:7  error  Missing an explicit type attribute for button          react/button-has-type
+  28:7  error  "reset" is an invalid value for button type attribute  react/button-has-type
+  30:7  error  "menu" is an invalid value for button type attribute   react/button-has-type
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/checked-requires-onchange-or-readonly.jsx
-  16:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  17:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  18:1  warning  Unused eslint-disable directive (no problems were reported from 'react/jsx-sort-props')
-  38:7  error    `checked` should be used with either `onChange` or `readOnly`                                           react/checked-requires-onchange-or-readonly
-  39:7  error    `checked` should be used with either `onChange` or `readOnly`                                           react/checked-requires-onchange-or-readonly
+  34:7  error  `checked` should be used with either `onChange` or `readOnly`  react/checked-requires-onchange-or-readonly
+  35:7  error  `checked` should be used with either `onChange` or `readOnly`  react/checked-requires-onchange-or-readonly
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/iframe-missing-sandbox.jsx
-  16:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  17:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  18:1  warning  Unused eslint-disable directive (no problems were reported from 'react/jsx-sort-props')
-  30:7  error    An iframe element is missing a sandbox attribute                                                        react/iframe-missing-sandbox
-  33:7  error    An iframe element defines a sandbox attribute with invalid value "foo-bar"                              react/iframe-missing-sandbox
+  26:7  error  An iframe element is missing a sandbox attribute                            react/iframe-missing-sandbox
+  29:7  error  An iframe element defines a sandbox attribute with invalid value "foo-bar"  react/iframe-missing-sandbox
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/no-adjacent-inline-elements.jsx
-  14:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  15:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  16:1  warning  Unused eslint-disable directive (no problems were reported from 'react/jsx-one-expression-per-line')
-  36:7  error    Child elements which render as inline HTML elements should be separated by a space or wrapped in block level elements  react/no-adjacent-inline-elements
-  39:7  error    Child elements which render as inline HTML elements should be separated by a space or wrapped in block level elements  react/no-adjacent-inline-elements
+  32:7  error  Child elements which render as inline HTML elements should be separated by a space or wrapped in block level elements  react/no-adjacent-inline-elements
+  35:7  error  Child elements which render as inline HTML elements should be separated by a space or wrapped in block level elements  react/no-adjacent-inline-elements
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/no-array-index-key.jsx
-  14:1   warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  16:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  39:20  error    Do not use Array index in keys                                                                          react/no-array-index-key
-  46:20  error    Do not use Array index in keys                                                                          react/no-array-index-key
+  37:20  error  Do not use Array index in keys  react/no-array-index-key
+  44:20  error  Do not use Array index in keys  react/no-array-index-key
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/no-children-prop.jsx
-  14:1   warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  17:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  18:1   warning  Unused eslint-disable directive (no problems were reported from 'react/jsx-one-expression-per-line')
-  44:16  error    Do not pass children as props. Instead, nest children between the opening and closing tags              react/no-children-prop
-  47:16  error    Do not pass children as props. Instead, nest children between the opening and closing tags              react/no-children-prop
+  41:16  error  Do not pass children as props. Instead, nest children between the opening and closing tags  react/no-children-prop
+  44:16  error  Do not pass children as props. Instead, nest children between the opening and closing tags  react/no-children-prop
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/no-danger-with-children.jsx
-  13:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  14:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  15:1  warning  Unused eslint-disable directive (no problems were reported from 'react/jsx-sort-props')
-  32:7  error    Only set one of `children` or `props.dangerouslySetInnerHTML`                                           react/no-danger-with-children
-  35:7  error    Only set one of `children` or `props.dangerouslySetInnerHTML`                                           react/no-danger-with-children
+  29:7  error  Only set one of `children` or `props.dangerouslySetInnerHTML`  react/no-danger-with-children
+  32:7  error  Only set one of `children` or `props.dangerouslySetInnerHTML`  react/no-danger-with-children
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/no-danger.jsx
-  15:1   warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  16:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  32:12  error    Dangerous property 'dangerouslySetInnerHTML' found                                                      react/no-danger
-  35:12  error    Dangerous property 'dangerouslySetInnerHTML' found                                                      react/no-danger
+  29:12  error  Dangerous property 'dangerouslySetInnerHTML' found  react/no-danger
+  32:12  error  Dangerous property 'dangerouslySetInnerHTML' found  react/no-danger
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/no-deprecated.jsx
   34:3  error  componentWillMount is deprecated since React 16.9.0, use UNSAFE_componentWillMount instead, see https://reactjs.org/docs/react-component.html#unsafe_componentwillmount. Use https://github.com/reactjs/react-codemod#rename-unsafe-lifecycles to automatically update your components                       react/no-deprecated
@@ -162,39 +127,27 @@
   38:18  error  Do not use findDOMNode. It doesn’t work with function components and is deprecated in StrictMode. See https://reactjs.org/docs/react-dom.html#finddomnode  react/no-find-dom-node
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/no-namespace.jsx
-  12:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  13:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  25:7  error    React component ns:div must not be in a namespace, as React does not support them                       react/no-namespace
-  26:7  error    React component foo:bar must not be in a namespace, as React does not support them                      react/no-namespace
+  22:7  error  React component ns:div must not be in a namespace, as React does not support them   react/no-namespace
+  23:7  error  React component foo:bar must not be in a namespace, as React does not support them  react/no-namespace
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/no-render-return-value.jsx
-  14:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  31:16  error    Do not depend on the return value from ReactDOM.render                                                  react/no-render-return-value
-  37:10  error    Do not depend on the return value from ReactDOM.render                                                  react/no-render-return-value
+  30:16  error  Do not depend on the return value from ReactDOM.render  react/no-render-return-value
+  36:10  error  Do not depend on the return value from ReactDOM.render  react/no-render-return-value
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/no-unstable-nested-components.jsx
-  15:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  17:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  48:3  error    Do not define components during render. React will see a new component type on every render and destroy the entire subtree’s DOM nodes and state (https://reactjs.org/docs/reconciliation.html#elements-of-different-types). Instead, move this component definition out of the parent component “BadList” and pass data as props  react/no-unstable-nested-components
+  46:3  error  Do not define components during render. React will see a new component type on every render and destroy the entire subtree’s DOM nodes and state (https://reactjs.org/docs/reconciliation.html#elements-of-different-types). Instead, move this component definition out of the parent component “BadList” and pass data as props  react/no-unstable-nested-components
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/require-optimization.jsx
-  17:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  18:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  37:1  error    Component is not optimized. Please add a shouldComponentUpdate method                                   react/require-optimization
+  35:1  error  Component is not optimized. Please add a shouldComponentUpdate method  react/require-optimization
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/style-prop-object.jsx
-  14:1   warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  15:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  27:12  error    Style prop value must be an object                                                                      react/style-prop-object
-  30:12  error    Style prop value must be an object                                                                      react/style-prop-object
+  24:12  error  Style prop value must be an object  react/style-prop-object
+  27:12  error  Style prop value must be an object  react/style-prop-object
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/dom/void-dom-elements-no-children.jsx
-  14:1  warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  16:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  17:1  warning  Unused eslint-disable directive (no problems were reported from 'react/jsx-sort-props')
-  32:7  error    Void DOM element <br /> cannot receive children                                                         react/void-dom-elements-no-children
-  35:7  error    Void DOM element <img /> cannot receive children                                                        react/void-dom-elements-no-children
-  38:7  error    Void DOM element <img /> cannot receive children                                                        react/void-dom-elements-no-children
+  29:7  error  Void DOM element <br /> cannot receive children   react/void-dom-elements-no-children
+  32:7  error  Void DOM element <img /> cannot receive children  react/void-dom-elements-no-children
+  35:7  error  Void DOM element <img /> cannot receive children  react/void-dom-elements-no-children
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/fixable/destructuring-assignment.jsx
   25:14  warning  Function component is not a function declaration  react/function-component-definition
@@ -457,14 +410,10 @@
   52:28  error    The array passed as the value prop to the Context provider (at line 52) changes every render. To fix this consider wrapping it in a useMemo hook   react/jsx-no-constructed-context-values
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/jsx/jsx-no-duplicate-props.jsx
-  15:1   warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
-  16:1   warning  Unused eslint-disable directive (no problems were reported from 'no-undefined')
-  18:1   warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
-  19:1   warning  Unused eslint-disable directive (no problems were reported from 'react/jsx-sort-props')
-  32:26  error    No duplicate props allowed                                                                              react/jsx-no-duplicate-props
-  35:26  error    No duplicate props allowed                                                                              react/jsx-no-duplicate-props
-  38:23  error    No duplicate props allowed                                                                              react/jsx-no-duplicate-props
-  38:33  error    No duplicate props allowed                                                                              react/jsx-no-duplicate-props
+  28:26  error  No duplicate props allowed  react/jsx-no-duplicate-props
+  31:26  error  No duplicate props allowed  react/jsx-no-duplicate-props
+  34:23  error  No duplicate props allowed  react/jsx-no-duplicate-props
+  34:33  error  No duplicate props allowed  react/jsx-no-duplicate-props
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-jsx/jsx/jsx-no-literals.jsx
   18:1   warning  Unused eslint-disable directive (no problems were reported from 'import/no-unresolved')
@@ -628,6 +577,6 @@
   36:20  error    HTML entity, `"` , must be escaped                                                                      react/no-unescaped-entities
   37:15  error    HTML entity, `'` , must be escaped                                                                      react/no-unescaped-entities
 
-✖ 429 problems (158 errors, 271 warnings)
-  5 errors and 268 warnings potentially fixable with the `--fix` option.
+✖ 378 problems (158 errors, 220 warnings)
+  5 errors and 217 warnings potentially fixable with the `--fix` option.
 

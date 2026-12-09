@@ -1238,7 +1238,7 @@
       "extraFileExtensions": {
         "0": ".vue"
       },
-      "parser": "typescript-eslint/parser@8.57.0",
+      "parser": "typescript-eslint/parser@8.75.0",
       "project": {
         "0": "**/tsconfig.json",
         "1": "**/tsconfig.**.json"
@@ -1255,10 +1255,17 @@
     "@stylistic:@stylistic/eslint-plugin@6.1.0",
     "import",
     "vue:eslint-plugin-vue@9.33.0",
-    "@typescript-eslint:@typescript-eslint/eslint-plugin@8.57.0"
+    "@typescript-eslint:@typescript-eslint/eslint-plugin@8.75.0"
   ],
   "processor": "vue/vue",
   "rules": {
+    "@stylistic/arrow-spacing": [
+      1,
+      {
+        "after": true,
+        "before": true
+      }
+    ],
     "@stylistic/member-delimiter-style": [
       1,
       {
@@ -1670,14 +1677,21 @@
         "allowInGenericTypeArguments": true
       }
     ],
-    "@typescript-eslint/no-loop-func": [
-      2
-    ],
     "@typescript-eslint/no-loss-of-precision": [
       2
     ],
     "@typescript-eslint/no-magic-numbers": [
-      0
+      0,
+      {
+        "detectObjects": false,
+        "enforceConst": false,
+        "ignore": [],
+        "ignoreArrayIndexes": false,
+        "ignoreEnums": false,
+        "ignoreNumericLiteralTypes": false,
+        "ignoreReadonlyClassProperties": false,
+        "ignoreTypeIndexes": false
+      }
     ],
     "@typescript-eslint/no-meaningless-void-operator": [
       1,
@@ -2109,13 +2123,6 @@
     "arrow-parens": [
       1,
       "as-needed"
-    ],
-    "arrow-spacing": [
-      1,
-      {
-        "after": true,
-        "before": true
-      }
     ],
     "block-scoped-var": [
       2
@@ -2670,7 +2677,7 @@
       "never"
     ],
     "max-classes-per-file": [
-      2,
+      0,
       1
     ],
     "max-depth": [
@@ -2999,7 +3006,7 @@
       0
     ],
     "no-loop-func": [
-      0
+      2
     ],
     "no-loss-of-precision": [
       0

@@ -17,37 +17,22 @@
       "filePath": "suggestion/forward-ref-uses-ref.tsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from '@typescript-eslint/naming-convention').",
-          "line": 18,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              601,
-              658
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/forward-ref-uses-ref",
           "severity": 2,
           "message": "forwardRef is used with this component but no ref parameter is set",
-          "line": 34,
+          "line": 33,
           "column": 99,
           "nodeType": "ArrowFunctionExpression",
           "messageId": "missingRefParameter",
-          "endLine": 36,
+          "endLine": 35,
           "endColumn": 2,
           "suggestions": [
             {
               "messageId": "addRefParameter",
               "fix": {
                 "range": [
-                  1307,
-                  1307
+                  1249,
+                  1249
                 ],
                 "text": ", ref"
               },
@@ -57,8 +42,8 @@
               "messageId": "removeForwardRef",
               "fix": {
                 "range": [
-                  1221,
-                  1347
+                  1163,
+                  1289
                 ],
                 "text": "(props) => {\n  return <input {...props} />;\n}"
               },
@@ -70,19 +55,19 @@
           "ruleId": "react/forward-ref-uses-ref",
           "severity": 2,
           "message": "forwardRef is used with this component but no ref parameter is set",
-          "line": 39,
+          "line": 38,
           "column": 99,
           "nodeType": "FunctionExpression",
           "messageId": "missingRefParameter",
-          "endLine": 41,
+          "endLine": 40,
           "endColumn": 2,
           "suggestions": [
             {
               "messageId": "addRefParameter",
               "fix": {
                 "range": [
-                  1512,
-                  1512
+                  1460,
+                  1460
                 ],
                 "text": ", ref"
               },
@@ -92,10 +77,10 @@
               "messageId": "removeForwardRef",
               "fix": {
                 "range": [
-                  1408,
-                  1549
+                  1350,
+                  1497
                 ],
-                "text": "function BadInput2(props) {\n  return <input {...props} />;\n}"
+                "text": "function BadInput2Render(props) {\n  return <input {...props} />;\n}"
               },
               "desc": "Remove forwardRef wrapper"
             }
@@ -107,11 +92,11 @@
           "ruleId": "react/display-name",
           "severity": 2,
           "message": "Component definition is missing display name",
-          "line": 24,
+          "line": 23,
           "column": 18,
           "nodeType": "CallExpression",
           "messageId": "noDisplayName",
-          "endLine": 26,
+          "endLine": 25,
           "endColumn": 3,
           "suppressions": [
             {
@@ -124,16 +109,16 @@
           "ruleId": "arrow-body-style",
           "severity": 1,
           "message": "Unexpected block statement surrounding arrow body; move the returned value immediately after the `=>`.",
-          "line": 24,
+          "line": 23,
           "column": 114,
           "nodeType": "ArrowFunctionExpression",
           "messageId": "unexpectedSingleBlock",
-          "endLine": 26,
+          "endLine": 25,
           "endColumn": 2,
           "fix": {
             "range": [
-              900,
-              944
+              842,
+              886
             ],
             "text": "<input ref={ref} {...props} />"
           },
@@ -148,11 +133,11 @@
           "ruleId": "react/jsx-props-no-spreading",
           "severity": 2,
           "message": "Prop spreading is forbidden",
-          "line": 25,
+          "line": 24,
           "column": 27,
           "nodeType": "JSXSpreadAttribute",
           "messageId": "noSpreading",
-          "endLine": 25,
+          "endLine": 24,
           "endColumn": 37,
           "suppressions": [
             {
@@ -165,11 +150,11 @@
           "ruleId": "react/display-name",
           "severity": 2,
           "message": "Component definition is missing display name",
-          "line": 29,
+          "line": 28,
           "column": 18,
           "nodeType": "CallExpression",
           "messageId": "noDisplayName",
-          "endLine": 31,
+          "endLine": 30,
           "endColumn": 3,
           "suppressions": [
             {
@@ -182,16 +167,16 @@
           "ruleId": "arrow-body-style",
           "severity": 1,
           "message": "Unexpected block statement surrounding arrow body; move the returned value immediately after the `=>`.",
-          "line": 29,
+          "line": 28,
           "column": 115,
           "nodeType": "ArrowFunctionExpression",
           "messageId": "unexpectedSingleBlock",
-          "endLine": 31,
+          "endLine": 30,
           "endColumn": 2,
           "fix": {
             "range": [
-              1102,
-              1136
+              1044,
+              1078
             ],
             "text": "<input {...props} />"
           },
@@ -206,11 +191,11 @@
           "ruleId": "react/jsx-props-no-spreading",
           "severity": 2,
           "message": "Prop spreading is forbidden",
-          "line": 30,
+          "line": 29,
           "column": 17,
           "nodeType": "JSXSpreadAttribute",
           "messageId": "noSpreading",
-          "endLine": 30,
+          "endLine": 29,
           "endColumn": 27,
           "suppressions": [
             {
@@ -223,11 +208,11 @@
           "ruleId": "react/display-name",
           "severity": 2,
           "message": "Component definition is missing display name",
-          "line": 34,
+          "line": 33,
           "column": 19,
           "nodeType": "CallExpression",
           "messageId": "noDisplayName",
-          "endLine": 36,
+          "endLine": 35,
           "endColumn": 3,
           "suppressions": [
             {
@@ -240,16 +225,16 @@
           "ruleId": "arrow-parens",
           "severity": 1,
           "message": "Unexpected parentheses around single function argument.",
-          "line": 34,
+          "line": 33,
           "column": 100,
           "nodeType": "ArrowFunctionExpression",
           "messageId": "unexpectedParens",
-          "endLine": 34,
+          "endLine": 33,
           "endColumn": 105,
           "fix": {
             "range": [
-              1301,
-              1308
+              1243,
+              1250
             ],
             "text": "props"
           },
@@ -264,16 +249,16 @@
           "ruleId": "arrow-body-style",
           "severity": 1,
           "message": "Unexpected block statement surrounding arrow body; move the returned value immediately after the `=>`.",
-          "line": 34,
+          "line": 33,
           "column": 110,
           "nodeType": "ArrowFunctionExpression",
           "messageId": "unexpectedSingleBlock",
-          "endLine": 36,
+          "endLine": 35,
           "endColumn": 2,
           "fix": {
             "range": [
-              1312,
-              1346
+              1254,
+              1288
             ],
             "text": "<input {...props} />"
           },
@@ -288,11 +273,11 @@
           "ruleId": "react/jsx-props-no-spreading",
           "severity": 2,
           "message": "Prop spreading is forbidden",
-          "line": 35,
+          "line": 34,
           "column": 17,
           "nodeType": "JSXSpreadAttribute",
           "messageId": "noSpreading",
-          "endLine": 35,
+          "endLine": 34,
           "endColumn": 27,
           "suppressions": [
             {
@@ -305,16 +290,16 @@
           "ruleId": "prefer-arrow-callback",
           "severity": 1,
           "message": "Unexpected function expression.",
-          "line": 39,
+          "line": 38,
           "column": 99,
           "nodeType": "FunctionExpression",
           "messageId": "preferArrowCallback",
-          "endLine": 41,
+          "endLine": 40,
           "endColumn": 2,
           "fix": {
             "range": [
-              1488,
-              1513
+              1430,
+              1461
             ],
             "text": "(props) =>"
           },
@@ -329,11 +314,11 @@
           "ruleId": "react/jsx-props-no-spreading",
           "severity": 2,
           "message": "Prop spreading is forbidden",
-          "line": 40,
+          "line": 39,
           "column": 17,
           "nodeType": "JSXSpreadAttribute",
           "messageId": "noSpreading",
-          "endLine": 40,
+          "endLine": 39,
           "endColumn": 27,
           "suppressions": [
             {
@@ -346,16 +331,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break after this opening brace.",
-          "line": 43,
+          "line": 42,
           "column": 8,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakAfterOpeningBrace",
-          "endLine": 43,
+          "endLine": 42,
           "endColumn": 9,
           "fix": {
             "range": [
-              1560,
-              1560
+              1508,
+              1508
             ],
             "text": "\n"
           },
@@ -370,16 +355,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break before this closing brace.",
-          "line": 43,
+          "line": 42,
           "column": 51,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakBeforeClosingBrace",
-          "endLine": 43,
+          "endLine": 42,
           "endColumn": 52,
           "fix": {
             "range": [
-              1602,
-              1602
+              1550,
+              1550
             ],
             "text": "\n"
           },
@@ -393,10 +378,10 @@
       ],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 1,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 1,
-      "source": "\n// ==========================================================\n// react/forward-ref-uses-ref 示例\n// ----------------------------------------------------------\n// 规则含义：使用 React.forwardRef 包装的组件，其内部函数**必须**\n// 声明并使用第二个参数 `ref`；否则说明你根本不需要 forwardRef，\n// 应改用普通函数组件。\n//\n// 推荐配置：[\"error\"]\n// ==========================================================\n\n/* eslint react/forward-ref-uses-ref: [\"error\"] */\n/* eslint-disable arrow-body-style */\n/* eslint-disable arrow-parens */\n/* eslint-disable prefer-arrow-callback */\n/* eslint-disable react/display-name */\n/* eslint-disable react/jsx-props-no-spreading */\n/* eslint-disable @typescript-eslint/naming-convention */\n/* eslint-disable object-curly-newline */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：函数签名带 ref 参数 ----------------\nconst OkInput1 = React.forwardRef<HTMLInputElement, React.InputHTMLAttributes<HTMLInputElement>>((props, ref) => {\n  return <input ref={ref} {...props} />;\n});\n\n// ✅ 正确示例：即使不实际转发 ref，只要函数签名声明了 ref 就不报\nconst OkInput2 = React.forwardRef<HTMLInputElement, React.InputHTMLAttributes<HTMLInputElement>>((props, _ref) => {\n  return <input {...props} />;\n});\n\n// ---------------- ❌ 错误示例：只有 props 参数，没接 ref ----------------\nconst BadInput1 = React.forwardRef<HTMLInputElement, React.InputHTMLAttributes<HTMLInputElement>>((props) => {\n  return <input {...props} />;\n});\n\n// ❌ 错误示例：命名 forwardRef 组件同样不能省略 ref 参数\nconst BadInput2 = React.forwardRef<HTMLInputElement, React.InputHTMLAttributes<HTMLInputElement>>(function BadInput2(props) {\n  return <input {...props} />;\n});\n\nexport { OkInput1, OkInput2, BadInput1, BadInput2 };\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/forward-ref-uses-ref 示例\n// ----------------------------------------------------------\n// 规则含义：使用 React.forwardRef 包装的组件，其内部函数**必须**\n// 声明并使用第二个参数 `ref`；否则说明你根本不需要 forwardRef，\n// 应改用普通函数组件。\n//\n// 推荐配置：[\"error\"]\n// ==========================================================\n\n/* eslint react/forward-ref-uses-ref: [\"error\"] */\n/* eslint-disable arrow-body-style */\n/* eslint-disable arrow-parens */\n/* eslint-disable prefer-arrow-callback */\n/* eslint-disable react/display-name */\n/* eslint-disable react/jsx-props-no-spreading */\n/* eslint-disable object-curly-newline */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：函数签名带 ref 参数 ----------------\nconst OkInput1 = React.forwardRef<HTMLInputElement, React.InputHTMLAttributes<HTMLInputElement>>((props, ref) => {\n  return <input ref={ref} {...props} />;\n});\n\n// ✅ 正确示例：即使不实际转发 ref，只要函数签名声明了 ref 就不报\nconst OkInput2 = React.forwardRef<HTMLInputElement, React.InputHTMLAttributes<HTMLInputElement>>((props, _ref) => {\n  return <input {...props} />;\n});\n\n// ---------------- ❌ 错误示例：只有 props 参数，没接 ref ----------------\nconst BadInput1 = React.forwardRef<HTMLInputElement, React.InputHTMLAttributes<HTMLInputElement>>((props) => {\n  return <input {...props} />;\n});\n\n// ❌ 错误示例：命名 forwardRef 组件同样不能省略 ref 参数\nconst BadInput2 = React.forwardRef<HTMLInputElement, React.InputHTMLAttributes<HTMLInputElement>>(function BadInput2Render(props) {\n  return <input {...props} />;\n});\n\nexport { OkInput1, OkInput2, BadInput1, BadInput2 };\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -1853,7 +1838,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/no-empty-object-type",
-                  "url": "https://typescript-eslint.io/rules/no-empty-object-type"
+                  "url": "https://typescript-eslint.io/rules/no-empty-object-type/"
                 }
               }
             ],
@@ -1889,7 +1874,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/consistent-type-definitions",
-                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions"
+                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions/"
                 }
               }
             ],
@@ -3664,7 +3649,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/no-empty-object-type",
-                  "url": "https://typescript-eslint.io/rules/no-empty-object-type"
+                  "url": "https://typescript-eslint.io/rules/no-empty-object-type/"
                 }
               }
             ],
@@ -3700,7 +3685,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/consistent-type-definitions",
-                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions"
+                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions/"
                 }
               }
             ],
@@ -5391,7 +5376,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/no-empty-object-type",
-                  "url": "https://typescript-eslint.io/rules/no-empty-object-type"
+                  "url": "https://typescript-eslint.io/rules/no-empty-object-type/"
                 }
               }
             ],
@@ -5427,7 +5412,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/consistent-type-definitions",
-                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions"
+                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions/"
                 }
               }
             ],
@@ -7027,7 +7012,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/no-empty-object-type",
-                  "url": "https://typescript-eslint.io/rules/no-empty-object-type"
+                  "url": "https://typescript-eslint.io/rules/no-empty-object-type/"
                 }
               }
             ],
@@ -7063,7 +7048,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/consistent-type-definitions",
-                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions"
+                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions/"
                 }
               }
             ],

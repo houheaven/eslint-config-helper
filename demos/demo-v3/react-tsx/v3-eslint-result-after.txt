@@ -1,9 +1,7 @@
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-tsx/suggestion/forward-ref-uses-ref.tsx
-  18:1    warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/naming-convention')
-  34:99   error    forwardRef is used with this component but no ref parameter is set                                       react/forward-ref-uses-ref
-  39:99   error    forwardRef is used with this component but no ref parameter is set                                       react/forward-ref-uses-ref
-  39:108  error    'BadInput2' is already declared in the upper scope on line 39 column 7                                   @typescript-eslint/no-shadow
+  33:99  error  forwardRef is used with this component but no ref parameter is set  react/forward-ref-uses-ref
+  38:99  error  forwardRef is used with this component but no ref parameter is set  react/forward-ref-uses-ref
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/react-tsx/suggestion/hook-use-state.tsx
   16:1  warning  Unused eslint-disable directive (no problems were reported from 'react/function-component-definition')
@@ -27,6 +25,6 @@
   38:20  error    HTML entity, `"` , must be escaped                                                                      react/no-unescaped-entities
   39:15  error    HTML entity, `'` , must be escaped                                                                      react/no-unescaped-entities
 
-✖ 20 problems (13 errors, 7 warnings)
-  0 errors and 7 warnings potentially fixable with the `--fix` option.
+✖ 18 problems (12 errors, 6 warnings)
+  0 errors and 6 warnings potentially fixable with the `--fix` option.
 

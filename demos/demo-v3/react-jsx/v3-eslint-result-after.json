@@ -6,55 +6,25 @@
       "filePath": "_deprecated/jsx-sort-default-props.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 17,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              597,
-              653
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/jsx-one-expression-per-line').",
-          "line": 18,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              654,
-              708
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/jsx-sort-default-props",
           "severity": 2,
           "message": "Default prop types declarations should be sorted alphabetically",
-          "line": 40,
+          "line": 38,
           "column": 3,
           "nodeType": "Property",
           "messageId": "propsNotSorted",
-          "endLine": 40,
+          "endLine": 38,
           "endColumn": 9
         },
         {
           "ruleId": "react/jsx-sort-default-props",
           "severity": 2,
           "message": "Default prop types declarations should be sorted alphabetically",
-          "line": 41,
+          "line": 39,
           "column": 3,
           "nodeType": "Property",
           "messageId": "propsNotSorted",
-          "endLine": 41,
+          "endLine": 39,
           "endColumn": 11
         }
       ],
@@ -63,11 +33,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'age' is missing in props validation",
-          "line": 26,
+          "line": 24,
           "column": 22,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 26,
+          "endLine": 24,
           "endColumn": 25,
           "suppressions": [
             {
@@ -80,11 +50,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'name' is missing in props validation",
-          "line": 26,
+          "line": 24,
           "column": 34,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 26,
+          "endLine": 24,
           "endColumn": 38,
           "suppressions": [
             {
@@ -97,11 +67,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'title' is missing in props validation",
-          "line": 26,
+          "line": 24,
           "column": 47,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 26,
+          "endLine": 24,
           "endColumn": 52,
           "suppressions": [
             {
@@ -114,11 +84,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'age' is missing in props validation",
-          "line": 36,
+          "line": 34,
           "column": 22,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 36,
+          "endLine": 34,
           "endColumn": 25,
           "suppressions": [
             {
@@ -131,11 +101,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'name' is missing in props validation",
-          "line": 36,
+          "line": 34,
           "column": 34,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 36,
+          "endLine": 34,
           "endColumn": 38,
           "suppressions": [
             {
@@ -148,11 +118,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'title' is missing in props validation",
-          "line": 36,
+          "line": 34,
           "column": 47,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 36,
+          "endLine": 34,
           "endColumn": 52,
           "suppressions": [
             {
@@ -165,11 +135,11 @@
           "ruleId": "react/sort-default-props",
           "severity": 2,
           "message": "Default prop types declarations should be sorted alphabetically",
-          "line": 40,
+          "line": 38,
           "column": 3,
           "nodeType": "Property",
           "messageId": "propsNotSorted",
-          "endLine": 40,
+          "endLine": 38,
           "endColumn": 9,
           "suppressions": [
             {
@@ -182,11 +152,11 @@
           "ruleId": "react/sort-default-props",
           "severity": 2,
           "message": "Default prop types declarations should be sorted alphabetically",
-          "line": 41,
+          "line": 39,
           "column": 3,
           "nodeType": "Property",
           "messageId": "propsNotSorted",
-          "endLine": 41,
+          "endLine": 39,
           "endColumn": 11,
           "suppressions": [
             {
@@ -199,16 +169,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break after this opening brace.",
-          "line": 44,
+          "line": 42,
           "column": 8,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakAfterOpeningBrace",
-          "endLine": 44,
+          "endLine": 42,
           "endColumn": 9,
           "fix": {
             "range": [
-              1239,
-              1239
+              1127,
+              1127
             ],
             "text": "\n"
           },
@@ -223,16 +193,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break before this closing brace.",
-          "line": 44,
+          "line": 42,
           "column": 18,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakBeforeClosingBrace",
-          "endLine": 44,
+          "endLine": 42,
           "endColumn": 19,
           "fix": {
             "range": [
-              1248,
-              1248
+              1136,
+              1136
             ],
             "text": "\n"
           },
@@ -246,10 +216,10 @@
       ],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 2,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 2,
-      "source": "\n// ==========================================================\n// react/jsx-sort-default-props 示例（已废弃）\n// ----------------------------------------------------------\n// 规则含义：要求 defaultProps 对象字段按字母顺序排列。\n// 已废弃（v7.33.0），替换为 react/sort-default-props。\n//\n// 演示用配置（临时启用）：\n//   /* eslint react/jsx-sort-default-props: [\"error\", { ignoreCase: false }] */\n//\n// options:\n//   - ignoreCase:  false(默认) | true    忽略大小写做排序\n// ==========================================================\n\n/* eslint react/jsx-sort-default-props: [\"error\", { ignoreCase: false }] */\n/* eslint-disable react/sort-default-props */\n/* eslint-disable react/function-component-definition */\n/* eslint-disable react/jsx-one-expression-per-line */\n/* eslint-disable react/prop-types */\n/* eslint-disable object-curly-newline */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：defaultProps 按字母升序 ----------------\nfunction Ok(props) {\n  return <div>{props.age}-{props.name}-{props.title}</div>;\n}\nOk.defaultProps = {\n  age: 0,\n  name: \"\",\n  title: \"\",\n};\n\n// ---------------- ❌ 错误示例：defaultProps 未按字母升序 ----------------\nfunction Bad(props) {\n  return <div>{props.age}-{props.name}-{props.title}</div>;\n}\nBad.defaultProps = {\n  title: \"\",\n  age: 0,\n  name: \"\",\n};\n\nexport { Ok, Bad };\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/jsx-sort-default-props 示例（已废弃）\n// ----------------------------------------------------------\n// 规则含义：要求 defaultProps 对象字段按字母顺序排列。\n// 已废弃（v7.33.0），替换为 react/sort-default-props。\n//\n// 演示用配置（临时启用）：\n//   /* eslint react/jsx-sort-default-props: [\"error\", { ignoreCase: false }] */\n//\n// options:\n//   - ignoreCase:  false(默认) | true    忽略大小写做排序\n// ==========================================================\n\n/* eslint react/jsx-sort-default-props: [\"error\", { ignoreCase: false }] */\n/* eslint-disable react/sort-default-props */\n/* eslint-disable react/prop-types */\n/* eslint-disable object-curly-newline */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：defaultProps 按字母升序 ----------------\nfunction Ok(props) {\n  return <div>{props.age}-{props.name}-{props.title}</div>;\n}\nOk.defaultProps = {\n  age: 0,\n  name: \"\",\n  title: \"\",\n};\n\n// ---------------- ❌ 错误示例：defaultProps 未按字母升序 ----------------\nfunction Bad(props) {\n  return <div>{props.age}-{props.name}-{props.title}</div>;\n}\nBad.defaultProps = {\n  title: \"\",\n  age: 0,\n  name: \"\",\n};\n\nexport { Ok, Bad };\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -1701,62 +1671,17 @@
       "filePath": "_deprecated/jsx-space-before-closing.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 18,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              608,
-              664
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/jsx-sort-props').",
-          "line": 19,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              665,
-              706
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 20,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              707,
-              748
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/jsx-space-before-closing",
           "severity": 2,
           "message": "A space is required before closing bracket",
-          "line": 40,
+          "line": 37,
           "column": 34,
           "nodeType": null,
           "messageId": "needSpaceBeforeClose",
           "fix": {
             "range": [
-              1141,
-              1141
+              1000,
+              1000
             ],
             "text": " "
           }
@@ -1765,14 +1690,14 @@
           "ruleId": "react/jsx-space-before-closing",
           "severity": 2,
           "message": "A space is required before closing bracket",
-          "line": 41,
+          "line": 38,
           "column": 10,
           "nodeType": null,
           "messageId": "needSpaceBeforeClose",
           "fix": {
             "range": [
-              1153,
-              1153
+              1012,
+              1012
             ],
             "text": " "
           }
@@ -1781,14 +1706,14 @@
           "ruleId": "react/jsx-space-before-closing",
           "severity": 2,
           "message": "A space is required before closing bracket",
-          "line": 42,
+          "line": 39,
           "column": 25,
           "nodeType": null,
           "messageId": "needSpaceBeforeClose",
           "fix": {
             "range": [
-              1180,
-              1180
+              1039,
+              1039
             ],
             "text": " "
           }
@@ -1799,14 +1724,14 @@
           "ruleId": "react/jsx-tag-spacing",
           "severity": 1,
           "message": "A space is required before closing bracket",
-          "line": 40,
+          "line": 37,
           "column": 34,
           "nodeType": "JSXOpeningElement",
           "messageId": "beforeSelfCloseNeedSpace",
           "fix": {
             "range": [
-              1141,
-              1141
+              1000,
+              1000
             ],
             "text": " "
           },
@@ -1821,14 +1746,14 @@
           "ruleId": "react/jsx-tag-spacing",
           "severity": 1,
           "message": "A space is required before closing bracket",
-          "line": 41,
+          "line": 38,
           "column": 10,
           "nodeType": "JSXOpeningElement",
           "messageId": "beforeSelfCloseNeedSpace",
           "fix": {
             "range": [
-              1153,
-              1153
+              1012,
+              1012
             ],
             "text": " "
           },
@@ -1843,14 +1768,14 @@
           "ruleId": "react/jsx-tag-spacing",
           "severity": 1,
           "message": "A space is required before closing bracket",
-          "line": 42,
+          "line": 39,
           "column": 25,
           "nodeType": "JSXOpeningElement",
           "messageId": "beforeSelfCloseNeedSpace",
           "fix": {
             "range": [
-              1180,
-              1180
+              1039,
+              1039
             ],
             "text": " "
           },
@@ -1865,16 +1790,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break after this opening brace.",
-          "line": 47,
+          "line": 44,
           "column": 8,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakAfterOpeningBrace",
-          "endLine": 47,
+          "endLine": 44,
           "endColumn": 9,
           "fix": {
             "range": [
-              1210,
-              1210
+              1069,
+              1069
             ],
             "text": "\n"
           },
@@ -1889,16 +1814,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break before this closing brace.",
-          "line": 47,
+          "line": 44,
           "column": 18,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakBeforeClosingBrace",
-          "endLine": 47,
+          "endLine": 44,
           "endColumn": 19,
           "fix": {
             "range": [
-              1219,
-              1219
+              1078,
+              1078
             ],
             "text": "\n"
           },
@@ -1912,10 +1837,10 @@
       ],
       "errorCount": 3,
       "fatalErrorCount": 0,
-      "warningCount": 3,
+      "warningCount": 0,
       "fixableErrorCount": 3,
-      "fixableWarningCount": 3,
-      "source": "\n// ==========================================================\n// react/jsx-space-before-closing 示例（已废弃）\n// ----------------------------------------------------------\n// 规则含义：控制 JSX 自闭合标签 `/>` 之前是否需要一个空格。\n// 已废弃（v7.4.0），替换为 react/jsx-tag-spacing。\n//\n// 演示用配置（临时启用）：\n//   /* eslint react/jsx-space-before-closing: [\"error\", \"always\"] */\n//\n// options（第二参数）：\n//   - \"always\"(默认): <Foo />   ← 必须有空格\n//   - \"never\":         <Foo/>    ← 禁止空格\n// ==========================================================\n\n/* eslint react/jsx-space-before-closing: [\"error\", \"always\"] */\n/* eslint-disable react/jsx-tag-spacing */\n/* eslint-disable react/function-component-definition */\n/* eslint-disable react/jsx-sort-props */\n/* eslint-disable import/no-unresolved */\n/* eslint-disable object-curly-newline */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：\"always\" 模式下自闭合前有空格 ----------------\nfunction Ok() {\n  return (\n    <div>\n      <img src=\"/a.png\" alt=\"ok\" />\n      <br />\n      <input type=\"text\" />\n    </div>\n  );\n}\n\n// ---------------- ❌ 错误示例：自闭合前缺少空格 ----------------\nfunction Bad() {\n  return (\n    <div>\n      <img src=\"/a.png\" alt=\"bad\"/>\n      <br/>\n      <input type=\"text\"/>\n    </div>\n  );\n}\n\nexport { Ok, Bad };\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/jsx-space-before-closing 示例（已废弃）\n// ----------------------------------------------------------\n// 规则含义：控制 JSX 自闭合标签 `/>` 之前是否需要一个空格。\n// 已废弃（v7.4.0），替换为 react/jsx-tag-spacing。\n//\n// 演示用配置（临时启用）：\n//   /* eslint react/jsx-space-before-closing: [\"error\", \"always\"] */\n//\n// options（第二参数）：\n//   - \"always\"(默认): <Foo />   ← 必须有空格\n//   - \"never\":         <Foo/>    ← 禁止空格\n// ==========================================================\n\n/* eslint react/jsx-space-before-closing: [\"error\", \"always\"] */\n/* eslint-disable react/jsx-tag-spacing */\n/* eslint-disable object-curly-newline */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：\"always\" 模式下自闭合前有空格 ----------------\nfunction Ok() {\n  return (\n    <div>\n      <img src=\"/a.png\" alt=\"ok\" />\n      <br />\n      <input type=\"text\" />\n    </div>\n  );\n}\n\n// ---------------- ❌ 错误示例：自闭合前缺少空格 ----------------\nfunction Bad() {\n  return (\n    <div>\n      <img src=\"/a.png\" alt=\"bad\"/>\n      <br/>\n      <input type=\"text\"/>\n    </div>\n  );\n}\n\nexport { Ok, Bad };\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -3367,29 +3292,14 @@
       "filePath": "class-component/display-name.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 20,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              657,
-              698
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/display-name",
           "severity": 2,
           "message": "Component definition is missing display name",
-          "line": 43,
+          "line": 42,
           "column": 17,
           "nodeType": "CallExpression",
           "messageId": "noDisplayName",
-          "endLine": 45,
+          "endLine": 44,
           "endColumn": 3
         }
       ],
@@ -3398,11 +3308,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 30,
+          "line": 29,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 34,
+          "endLine": 33,
           "endColumn": 2,
           "suppressions": [
             {
@@ -3415,11 +3325,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'OkFn' is assigned a value but never used.",
-          "line": 37,
+          "line": 36,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 37,
+          "endLine": 36,
           "endColumn": 11,
           "suppressions": [
             {
@@ -3432,11 +3342,11 @@
           "ruleId": "react/function-component-definition",
           "severity": 1,
           "message": "Function component is not a function declaration",
-          "line": 37,
+          "line": 36,
           "column": 14,
           "nodeType": "FunctionExpression",
           "messageId": "function-declaration",
-          "endLine": 39,
+          "endLine": 38,
           "endColumn": 2,
           "suppressions": [
             {
@@ -3449,11 +3359,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'BadMemo' is assigned a value but never used.",
-          "line": 43,
+          "line": 42,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 43,
+          "endLine": 42,
           "endColumn": 14,
           "suggestions": [
             {
@@ -3463,8 +3373,8 @@
               },
               "fix": {
                 "range": [
-                  1314,
-                  1383
+                  1272,
+                  1341
                 ],
                 "text": ""
               },
@@ -3482,16 +3392,16 @@
           "ruleId": "prefer-arrow-callback",
           "severity": 1,
           "message": "Unexpected function expression.",
-          "line": 43,
+          "line": 42,
           "column": 28,
           "nodeType": "FunctionExpression",
           "messageId": "preferArrowCallback",
-          "endLine": 45,
+          "endLine": 44,
           "endColumn": 2,
           "fix": {
             "range": [
-              1341,
-              1352
+              1299,
+              1310
             ],
             "text": "() =>"
           },
@@ -3506,16 +3416,16 @@
           "ruleId": "space-before-function-paren",
           "severity": 1,
           "message": "Unexpected space before function parentheses.",
-          "line": 43,
+          "line": 42,
           "column": 36,
           "nodeType": "FunctionExpression",
           "messageId": "unexpectedSpace",
-          "endLine": 43,
+          "endLine": 42,
           "endColumn": 37,
           "fix": {
             "range": [
-              1349,
-              1350
+              1307,
+              1308
             ],
             "text": ""
           },
@@ -3529,10 +3439,10 @@
       ],
       "errorCount": 1,
       "fatalErrorCount": 0,
-      "warningCount": 1,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 1,
-      "source": "\n// ==========================================================\n// react/display-name 示例\n// ----------------------------------------------------------\n// 规则含义：组件必须有 displayName，否则在 React DevTools\n// 里会显示为 Anonymous / Unknown，难以调试。\n//\n// 推荐配置：[\"error\"]（recommended 默认级别）\n// - 可选项：{ ignoreTranspilerName: false }（默认）\n//   Babel 等编译器能通过变量名推断 displayName 时，规则会豁免；\n//   若设为 true 则要求显式 displayName，任何隐式推断都不算。\n//\n// 触发点：将组件写成没有名字的匿名函数表达式（React.memo(function(){...})\n// 之类）时，React 无法推断名字，就会命中此规则。\n//\n// 官方文档：\n//   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/display-name.md\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable no-unused-vars */\n/* eslint-disable prefer-arrow-callback */\n/* eslint-disable space-before-function-paren */\n/* eslint-disable react/prefer-stateless-function */\n/* eslint-disable react/function-component-definition */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：class 组件带类名 ----------------\nclass OkNamed extends React.Component {\n  render() {\n    return <div>ok</div>;\n  }\n}\n\n// ✅ 正确示例：函数组件通过变量名推断 displayName\nconst OkFn = function OkFn() {\n  return <div>ok</div>;\n};\n\n// ---------------- ❌ 错误示例：React.memo 包裹的匿名函数组件 ----------------\n// 没有函数名 / 变量名，React 无法推断，命中 react/display-name\nconst BadMemo = React.memo(function () {\n  return <div>bad</div>;\n});\n\nexport default OkNamed;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/display-name 示例\n// ----------------------------------------------------------\n// 规则含义：组件必须有 displayName，否则在 React DevTools\n// 里会显示为 Anonymous / Unknown，难以调试。\n//\n// 推荐配置：[\"error\"]（recommended 默认级别）\n// - 可选项：{ ignoreTranspilerName: false }（默认）\n//   Babel 等编译器能通过变量名推断 displayName 时，规则会豁免；\n//   若设为 true 则要求显式 displayName，任何隐式推断都不算。\n//\n// 触发点：将组件写成没有名字的匿名函数表达式（React.memo(function(){...})\n// 之类）时，React 无法推断名字，就会命中此规则。\n//\n// 官方文档：\n//   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/display-name.md\n// ==========================================================\n\n/* eslint-disable no-unused-vars */\n/* eslint-disable prefer-arrow-callback */\n/* eslint-disable space-before-function-paren */\n/* eslint-disable react/prefer-stateless-function */\n/* eslint-disable react/function-component-definition */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：class 组件带类名 ----------------\nclass OkNamed extends React.Component {\n  render() {\n    return <div>ok</div>;\n  }\n}\n\n// ✅ 正确示例：函数组件通过变量名推断 displayName\nconst OkFn = function OkFn() {\n  return <div>ok</div>;\n};\n\n// ---------------- ❌ 错误示例：React.memo 包裹的匿名函数组件 ----------------\n// 没有函数名 / 变量名，React 无法推断，命中 react/display-name\nconst BadMemo = React.memo(function () {\n  return <div>bad</div>;\n});\n\nexport default OkNamed;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -12545,55 +12455,25 @@
       "filePath": "class-component/no-multi-comp.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 16,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              483,
-              524
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 19,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              614,
-              670
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 46,
+          "line": 44,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 50,
+          "endLine": 48,
           "endColumn": 2
         },
         {
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 53,
+          "line": 51,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 57,
+          "endLine": 55,
           "endColumn": 2
         }
       ],
@@ -12602,11 +12482,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 33,
+          "line": 31,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 42,
+          "endLine": 40,
           "endColumn": 2,
           "suppressions": [
             {
@@ -12619,11 +12499,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 46,
+          "line": 44,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 50,
+          "endLine": 48,
           "endColumn": 2,
           "suppressions": [
             {
@@ -12636,11 +12516,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'SecondClass' is defined but never used.",
-          "line": 46,
+          "line": 44,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 46,
+          "endLine": 44,
           "endColumn": 18,
           "suggestions": [
             {
@@ -12650,8 +12530,8 @@
               },
               "fix": {
                 "range": [
-                  1144,
-                  1238
+                  1045,
+                  1139
                 ],
                 "text": ""
               },
@@ -12669,11 +12549,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 53,
+          "line": 51,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 57,
+          "endLine": 55,
           "endColumn": 2,
           "suppressions": [
             {
@@ -12686,11 +12566,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'ThirdClass' is defined but never used.",
-          "line": 53,
+          "line": 51,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 53,
+          "endLine": 51,
           "endColumn": 17,
           "suggestions": [
             {
@@ -12700,8 +12580,8 @@
               },
               "fix": {
                 "range": [
-                  1261,
-                  1353
+                  1162,
+                  1254
                 ],
                 "text": ""
               },
@@ -12718,10 +12598,10 @@
       ],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 2,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 2,
-      "source": "\n// ==========================================================\n// react/no-multi-comp 示例\n// ----------------------------------------------------------\n// 规则含义：单文件内禁止定义多个组件。\n//\n// 推荐配置：[\"error\", { ignoreStateless: true }]\n// - ignoreStateless: true  函数组件（无 state 的 SFC）不计入\n//   —— 允许把多个小的函数组件写在同一文件中；\n// - ignoreStateless: false 默认，函数组件也算，只允许一个组件\n//\n// 由于本项目已开启 ignoreStateless:true，\n// 想触发该规则就必须在同一文件里写 **多个 class 组件**。\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable no-unused-vars */\n/* eslint-disable react/prefer-stateless-function */\n/* eslint-disable react/function-component-definition */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例 ----------------\n// 一个 class 组件 + 多个函数组件（函数组件被 ignoreStateless 豁免）\nfunction Header() {\n  return <header>header</header>;\n}\n\nfunction Footer() {\n  return <footer>footer</footer>;\n}\n\nclass OnlyOneClass extends React.Component {\n  render() {\n    return (\n      <div>\n        <Header />\n        <Footer />\n      </div>\n    );\n  }\n}\n\n// ---------------- ❌ 错误示例 ----------------\n// 同文件出现第二个 class 组件 —— 会被 no-multi-comp 报错\nclass SecondClass extends React.Component {\n  render() {\n    return <span>second</span>;\n  }\n}\n\n// ❌ 第三个 class 组件也会报\nclass ThirdClass extends React.Component {\n  render() {\n    return <span>third</span>;\n  }\n}\n\nexport default OnlyOneClass;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/no-multi-comp 示例\n// ----------------------------------------------------------\n// 规则含义：单文件内禁止定义多个组件。\n//\n// 推荐配置：[\"error\", { ignoreStateless: true }]\n// - ignoreStateless: true  函数组件（无 state 的 SFC）不计入\n//   —— 允许把多个小的函数组件写在同一文件中；\n// - ignoreStateless: false 默认，函数组件也算，只允许一个组件\n//\n// 由于本项目已开启 ignoreStateless:true，\n// 想触发该规则就必须在同一文件里写 **多个 class 组件**。\n// ==========================================================\n\n/* eslint-disable no-unused-vars */\n/* eslint-disable react/prefer-stateless-function */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例 ----------------\n// 一个 class 组件 + 多个函数组件（函数组件被 ignoreStateless 豁免）\nfunction Header() {\n  return <header>header</header>;\n}\n\nfunction Footer() {\n  return <footer>footer</footer>;\n}\n\nclass OnlyOneClass extends React.Component {\n  render() {\n    return (\n      <div>\n        <Header />\n        <Footer />\n      </div>\n    );\n  }\n}\n\n// ---------------- ❌ 错误示例 ----------------\n// 同文件出现第二个 class 组件 —— 会被 no-multi-comp 报错\nclass SecondClass extends React.Component {\n  render() {\n    return <span>second</span>;\n  }\n}\n\n// ❌ 第三个 class 组件也会报\nclass ThirdClass extends React.Component {\n  render() {\n    return <span>third</span>;\n  }\n}\n\nexport default OnlyOneClass;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -17163,51 +17043,36 @@
       "filePath": "class-component/no-string-refs.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 18,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              561,
-              602
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/no-string-refs",
           "severity": 2,
           "message": "Using string literals in ref attributes is deprecated.",
-          "line": 32,
+          "line": 31,
           "column": 16,
           "nodeType": "JSXAttribute",
           "messageId": "stringInRefDeprecated",
-          "endLine": 32,
+          "endLine": 31,
           "endColumn": 31
         },
         {
           "ruleId": "react/no-string-refs",
           "severity": 2,
           "message": "Using string literals in ref attributes is deprecated.",
-          "line": 35,
+          "line": 34,
           "column": 16,
           "nodeType": "JSXAttribute",
           "messageId": "stringInRefDeprecated",
-          "endLine": 35,
+          "endLine": 34,
           "endColumn": 38
         },
         {
           "ruleId": "react/no-string-refs",
           "severity": 2,
           "message": "Using string literals in ref attributes is deprecated.",
-          "line": 38,
+          "line": 37,
           "column": 16,
           "nodeType": "JSXAttribute",
           "messageId": "stringInRefDeprecated",
-          "endLine": 38,
+          "endLine": 37,
           "endColumn": 35
         }
       ],
@@ -17216,16 +17081,16 @@
           "ruleId": "react/jsx-curly-brace-presence",
           "severity": 1,
           "message": "Curly braces are unnecessary here.",
-          "line": 38,
+          "line": 37,
           "column": 20,
           "nodeType": "JSXExpressionContainer",
           "messageId": "unnecessaryCurly",
-          "endLine": 38,
+          "endLine": 37,
           "endColumn": 35,
           "fix": {
             "range": [
-              1154,
-              1169
+              1112,
+              1127
             ],
             "text": "\"templateRef\""
           },
@@ -17240,16 +17105,16 @@
           "ruleId": "quotes",
           "severity": 1,
           "message": "Strings must use doublequote.",
-          "line": 38,
+          "line": 37,
           "column": 21,
           "nodeType": "TemplateLiteral",
           "messageId": "wrongQuotes",
-          "endLine": 38,
+          "endLine": 37,
           "endColumn": 34,
           "fix": {
             "range": [
-              1155,
-              1168
+              1113,
+              1126
             ],
             "text": "\"templateRef\""
           },
@@ -17263,10 +17128,10 @@
       ],
       "errorCount": 3,
       "fatalErrorCount": 0,
-      "warningCount": 1,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 1,
-      "source": "\n// ==========================================================\n// react/no-string-refs 示例\n// ----------------------------------------------------------\n// 规则含义：禁止使用字符串 ref（React 17+ 已完全废弃），\n// 应改为 `React.createRef()` 或回调 ref。\n//\n// 推荐配置：[\"error\", { noTemplateLiterals: true }]\n// - noTemplateLiterals:false（默认） 只禁 `<input ref=\"name\" />`\n// - noTemplateLiterals:true  连模板字符串 ref 也禁：\n//   `<input ref={`name`} />`\n//\n// 本项目开启了 noTemplateLiterals:true，因此需要同时演示：\n//   1) 普通字符串字面量 ref\n//   2) 模板字符串 ref\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable quotes */\n/* eslint-disable react/jsx-curly-brace-presence */\n\nimport React from \"react\";\n\nclass Demo extends React.Component {\n  render() {\n    return (\n      <div>\n        {/* ---------------- ✅ 正确示例：createRef 结果作为 ref ---------------- */}\n        <input ref={this.inputRef} />\n\n        {/* ---------------- ❌ 错误示例：字符串字面量 ref ---------------- */}\n        <input ref=\"stringRef\" />\n\n        {/* ❌ 另一个字符串 ref */}\n        <input ref=\"anotherStringRef\" />\n\n        {/* ❌ 模板字符串 ref（因 noTemplateLiterals:true 也被禁） */}\n        <input ref={`templateRef`} />\n      </div>\n    );\n  }\n}\n\nDemo.prototype.inputRef = React.createRef();\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/no-string-refs 示例\n// ----------------------------------------------------------\n// 规则含义：禁止使用字符串 ref（React 17+ 已完全废弃），\n// 应改为 `React.createRef()` 或回调 ref。\n//\n// 推荐配置：[\"error\", { noTemplateLiterals: true }]\n// - noTemplateLiterals:false（默认） 只禁 `<input ref=\"name\" />`\n// - noTemplateLiterals:true  连模板字符串 ref 也禁：\n//   `<input ref={`name`} />`\n//\n// 本项目开启了 noTemplateLiterals:true，因此需要同时演示：\n//   1) 普通字符串字面量 ref\n//   2) 模板字符串 ref\n// ==========================================================\n\n/* eslint-disable quotes */\n/* eslint-disable react/jsx-curly-brace-presence */\n\nimport React from \"react\";\n\nclass Demo extends React.Component {\n  render() {\n    return (\n      <div>\n        {/* ---------------- ✅ 正确示例：createRef 结果作为 ref ---------------- */}\n        <input ref={this.inputRef} />\n\n        {/* ---------------- ❌ 错误示例：字符串字面量 ref ---------------- */}\n        <input ref=\"stringRef\" />\n\n        {/* ❌ 另一个字符串 ref */}\n        <input ref=\"anotherStringRef\" />\n\n        {/* ❌ 模板字符串 ref（因 noTemplateLiterals:true 也被禁） */}\n        <input ref={`templateRef`} />\n      </div>\n    );\n  }\n}\n\nDemo.prototype.inputRef = React.createRef();\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -20359,51 +20224,36 @@
       "filePath": "class-component/no-typos.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 15,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              478,
-              519
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/no-typos",
           "severity": 2,
           "message": "Typo in component lifecycle method declaration: ComponentDidMount should be componentDidMount",
-          "line": 23,
+          "line": 22,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "typoLifecycleMethod",
-          "endLine": 25,
+          "endLine": 24,
           "endColumn": 4
         },
         {
           "ruleId": "react/no-typos",
           "severity": 2,
           "message": "Typo in component lifecycle method declaration: componentwillunmount should be componentWillUnmount",
-          "line": 28,
+          "line": 27,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "typoLifecycleMethod",
-          "endLine": 30,
+          "endLine": 29,
           "endColumn": 4
         },
         {
           "ruleId": "react/no-typos",
           "severity": 2,
           "message": "Lifecycle method should be static: getDerivedStateFromProps",
-          "line": 33,
+          "line": 32,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "staticLifecycleMethod",
-          "endLine": 35,
+          "endLine": 34,
           "endColumn": 4
         }
       ],
@@ -20412,11 +20262,11 @@
           "ruleId": "react/sort-comp",
           "severity": 2,
           "message": "ComponentDidMount should be placed after componentDidMount",
-          "line": 23,
+          "line": 22,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "unsortedProps",
-          "endLine": 25,
+          "endLine": 24,
           "endColumn": 4,
           "suppressions": [
             {
@@ -20428,10 +20278,10 @@
       ],
       "errorCount": 3,
       "fatalErrorCount": 0,
-      "warningCount": 1,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 1,
-      "source": "\n// ==========================================================\n// react/no-typos 示例\n// ----------------------------------------------------------\n// 规则含义：检测 React 生命周期 / 静态属性名的**大小写拼写**错误。\n// 注意：该规则**只**校验 case（大小写），并不会识别\"多字符/少字符\"\n// 的错别字（因为源码里是 case-insensitive 匹配预置生命周期名）。\n//\n// 推荐配置：[\"error\"]\n// - 无 options\n// - 能拦下 `ComponentDidMount`（大驼峰化）/ `componentwillunmount`\n//   （全小写）这类误写；以及应为 static 的方法忘记 static 关键字。\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/sort-comp */\n\nimport React from \"react\";\n\nclass Demo extends React.Component {\n  // ---------------- ❌ 错误示例：大小写拼错 ----------------\n  // ❌ 大写开头：应为 componentDidMount\n  ComponentDidMount() {\n    return null;\n  }\n\n  // ❌ 全小写：应为 componentWillUnmount\n  componentwillunmount() {\n    return null;\n  }\n\n  // ❌ 应为 static getDerivedStateFromProps（此处漏了 static 关键字）\n  getDerivedStateFromProps(props) {\n    return props;\n  }\n\n  // ---------------- ✅ 正确示例 ----------------\n  componentDidMount() {\n    return null;\n  }\n\n  render() {\n    // 消费所有方法，避免 react/no-unused-class-component-methods 干扰\n    this.ComponentDidMount();\n    this.componentwillunmount();\n    this.getDerivedStateFromProps({});\n    this.componentDidMount();\n    return <div />;\n  }\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/no-typos 示例\n// ----------------------------------------------------------\n// 规则含义：检测 React 生命周期 / 静态属性名的**大小写拼写**错误。\n// 注意：该规则**只**校验 case（大小写），并不会识别\"多字符/少字符\"\n// 的错别字（因为源码里是 case-insensitive 匹配预置生命周期名）。\n//\n// 推荐配置：[\"error\"]\n// - 无 options\n// - 能拦下 `ComponentDidMount`（大驼峰化）/ `componentwillunmount`\n//   （全小写）这类误写；以及应为 static 的方法忘记 static 关键字。\n// ==========================================================\n\n/* eslint-disable react/sort-comp */\n\nimport React from \"react\";\n\nclass Demo extends React.Component {\n  // ---------------- ❌ 错误示例：大小写拼错 ----------------\n  // ❌ 大写开头：应为 componentDidMount\n  ComponentDidMount() {\n    return null;\n  }\n\n  // ❌ 全小写：应为 componentWillUnmount\n  componentwillunmount() {\n    return null;\n  }\n\n  // ❌ 应为 static getDerivedStateFromProps（此处漏了 static 关键字）\n  getDerivedStateFromProps(props) {\n    return props;\n  }\n\n  // ---------------- ✅ 正确示例 ----------------\n  componentDidMount() {\n    return null;\n  }\n\n  render() {\n    // 消费所有方法，避免 react/no-unused-class-component-methods 干扰\n    this.ComponentDidMount();\n    this.componentwillunmount();\n    this.getDerivedStateFromProps({});\n    this.componentDidMount();\n    return <div />;\n  }\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -21883,51 +21733,36 @@
       "filePath": "class-component/no-unsafe.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 17,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              597,
-              638
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/no-unsafe",
           "severity": 2,
           "message": "UNSAFE_componentWillMount is unsafe for use in async rendering. Update the component to use componentDidMount instead. See https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html.",
-          "line": 26,
+          "line": 25,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "unsafeMethod",
-          "endLine": 28,
+          "endLine": 27,
           "endColumn": 4
         },
         {
           "ruleId": "react/no-unsafe",
           "severity": 2,
           "message": "UNSAFE_componentWillReceiveProps is unsafe for use in async rendering. Update the component to use getDerivedStateFromProps instead. See https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html.",
-          "line": 31,
+          "line": 30,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "unsafeMethod",
-          "endLine": 33,
+          "endLine": 32,
           "endColumn": 4
         },
         {
           "ruleId": "react/no-unsafe",
           "severity": 2,
           "message": "UNSAFE_componentWillUpdate is unsafe for use in async rendering. Update the component to use componentDidUpdate instead. See https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html.",
-          "line": 36,
+          "line": 35,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "unsafeMethod",
-          "endLine": 38,
+          "endLine": 37,
           "endColumn": 4
         }
       ],
@@ -21936,11 +21771,11 @@
           "ruleId": "camelcase",
           "severity": 2,
           "message": "Identifier 'UNSAFE_componentWillMount' is not in camel case.",
-          "line": 26,
+          "line": 25,
           "column": 3,
           "nodeType": "Identifier",
           "messageId": "notCamelCase",
-          "endLine": 26,
+          "endLine": 25,
           "endColumn": 28,
           "suppressions": [
             {
@@ -21953,11 +21788,11 @@
           "ruleId": "camelcase",
           "severity": 2,
           "message": "Identifier 'UNSAFE_componentWillReceiveProps' is not in camel case.",
-          "line": 31,
+          "line": 30,
           "column": 3,
           "nodeType": "Identifier",
           "messageId": "notCamelCase",
-          "endLine": 31,
+          "endLine": 30,
           "endColumn": 35,
           "suppressions": [
             {
@@ -21970,11 +21805,11 @@
           "ruleId": "camelcase",
           "severity": 2,
           "message": "Identifier 'UNSAFE_componentWillUpdate' is not in camel case.",
-          "line": 36,
+          "line": 35,
           "column": 3,
           "nodeType": "Identifier",
           "messageId": "notCamelCase",
-          "endLine": 36,
+          "endLine": 35,
           "endColumn": 29,
           "suppressions": [
             {
@@ -21987,11 +21822,11 @@
           "ruleId": "react/sort-comp",
           "severity": 2,
           "message": "componentDidMount should be placed before UNSAFE_componentWillReceiveProps",
-          "line": 42,
+          "line": 41,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "unsortedProps",
-          "endLine": 44,
+          "endLine": 43,
           "endColumn": 4,
           "suppressions": [
             {
@@ -22004,11 +21839,11 @@
           "ruleId": "react/sort-comp",
           "severity": 2,
           "message": "getDerivedStateFromProps should be placed before UNSAFE_componentWillMount",
-          "line": 47,
+          "line": 46,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "unsortedProps",
-          "endLine": 49,
+          "endLine": 48,
           "endColumn": 4,
           "suppressions": [
             {
@@ -22020,10 +21855,10 @@
       ],
       "errorCount": 3,
       "fatalErrorCount": 0,
-      "warningCount": 1,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 1,
-      "source": "\n// ==========================================================\n// react/no-unsafe 示例\n// ----------------------------------------------------------\n// 规则含义：禁止使用 React 已标记为 UNSAFE_ 的生命周期方法：\n//   - UNSAFE_componentWillMount\n//   - UNSAFE_componentWillReceiveProps\n//   - UNSAFE_componentWillUpdate\n// 这些方法在并发模式下会被调用多次或时机异常，官方建议改用\n// componentDidMount / getDerivedStateFromProps / getSnapshotBeforeUpdate。\n//\n// 推荐配置：[\"error\"]\n// - options: { checkAliases: true } —— 是否检查 UNSAFE_ 前缀的别名\n//   （默认 false，仅在 React 16.3+ 会把 UNSAFE_ 生命周期视作不安全）\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable camelcase */\n/* eslint-disable react/sort-comp */\n\nimport React from \"react\";\n\nclass Demo extends React.Component {\n  // ---------------- ❌ 错误示例 ----------------\n  // ❌ UNSAFE_componentWillMount 已被 React 官方标记为不安全\n  UNSAFE_componentWillMount() {\n    return null;\n  }\n\n  // ❌ UNSAFE_componentWillReceiveProps 已被弃用\n  UNSAFE_componentWillReceiveProps(nextProps) {\n    return nextProps;\n  }\n\n  // ❌ UNSAFE_componentWillUpdate 已被弃用\n  UNSAFE_componentWillUpdate(nextProps) {\n    return nextProps;\n  }\n\n  // ---------------- ✅ 正确示例 ----------------\n  // ✅ 用 componentDidMount 替代 UNSAFE_componentWillMount\n  componentDidMount() {\n    return null;\n  }\n\n  // ✅ 用 static getDerivedStateFromProps 替代 UNSAFE_componentWillReceiveProps\n  static getDerivedStateFromProps(props) {\n    return props;\n  }\n\n  // ✅ 用 getSnapshotBeforeUpdate 替代 UNSAFE_componentWillUpdate\n  getSnapshotBeforeUpdate() {\n    return null;\n  }\n\n  render() {\n    // 消费所有方法，规避 react/no-unused-class-component-methods\n    this.UNSAFE_componentWillMount();\n    this.UNSAFE_componentWillReceiveProps({});\n    this.UNSAFE_componentWillUpdate({});\n    this.componentDidMount();\n    this.getSnapshotBeforeUpdate();\n    return <div />;\n  }\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/no-unsafe 示例\n// ----------------------------------------------------------\n// 规则含义：禁止使用 React 已标记为 UNSAFE_ 的生命周期方法：\n//   - UNSAFE_componentWillMount\n//   - UNSAFE_componentWillReceiveProps\n//   - UNSAFE_componentWillUpdate\n// 这些方法在并发模式下会被调用多次或时机异常，官方建议改用\n// componentDidMount / getDerivedStateFromProps / getSnapshotBeforeUpdate。\n//\n// 推荐配置：[\"error\"]\n// - options: { checkAliases: true } —— 是否检查 UNSAFE_ 前缀的别名\n//   （默认 false，仅在 React 16.3+ 会把 UNSAFE_ 生命周期视作不安全）\n// ==========================================================\n\n/* eslint-disable camelcase */\n/* eslint-disable react/sort-comp */\n\nimport React from \"react\";\n\nclass Demo extends React.Component {\n  // ---------------- ❌ 错误示例 ----------------\n  // ❌ UNSAFE_componentWillMount 已被 React 官方标记为不安全\n  UNSAFE_componentWillMount() {\n    return null;\n  }\n\n  // ❌ UNSAFE_componentWillReceiveProps 已被弃用\n  UNSAFE_componentWillReceiveProps(nextProps) {\n    return nextProps;\n  }\n\n  // ❌ UNSAFE_componentWillUpdate 已被弃用\n  UNSAFE_componentWillUpdate(nextProps) {\n    return nextProps;\n  }\n\n  // ---------------- ✅ 正确示例 ----------------\n  // ✅ 用 componentDidMount 替代 UNSAFE_componentWillMount\n  componentDidMount() {\n    return null;\n  }\n\n  // ✅ 用 static getDerivedStateFromProps 替代 UNSAFE_componentWillReceiveProps\n  static getDerivedStateFromProps(props) {\n    return props;\n  }\n\n  // ✅ 用 getSnapshotBeforeUpdate 替代 UNSAFE_componentWillUpdate\n  getSnapshotBeforeUpdate() {\n    return null;\n  }\n\n  render() {\n    // 消费所有方法，规避 react/no-unused-class-component-methods\n    this.UNSAFE_componentWillMount();\n    this.UNSAFE_componentWillReceiveProps({});\n    this.UNSAFE_componentWillUpdate({});\n    this.componentDidMount();\n    this.getSnapshotBeforeUpdate();\n    return <div />;\n  }\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -23475,50 +23310,35 @@
       "filePath": "class-component/no-unused-class-component-methods.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 14,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              471,
-              512
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/no-unused-class-component-methods",
           "severity": 2,
           "message": "Unused method or property \"unusedMethod\" of class \"Demo\"",
-          "line": 32,
+          "line": 30,
           "column": 3,
           "nodeType": "Identifier",
           "messageId": "unusedWithClass",
-          "endLine": 32,
+          "endLine": 30,
           "endColumn": 15
         },
         {
           "ruleId": "react/no-unused-class-component-methods",
           "severity": 2,
           "message": "Unused method or property \"anotherUnused\" of class \"Demo\"",
-          "line": 37,
+          "line": 35,
           "column": 3,
           "nodeType": "Identifier",
           "messageId": "unusedWithClass",
-          "endLine": 37,
+          "endLine": 35,
           "endColumn": 16
         }
       ],
       "suppressedMessages": [],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 1,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 1,
-      "source": "\n// ==========================================================\n// react/no-unused-class-component-methods 示例\n// ----------------------------------------------------------\n// 规则含义：class 组件里不允许存在**未使用**的实例方法。\n// 未使用的方法通常是重构遗留物，容易造成\"死代码 + this 语义错误\"。\n//\n// 推荐配置：[\"error\"]\n// - options: { ignore: [\"someLifecycle\"] } —— 允许忽略指定方法名\n// - 生命周期方法（componentDidMount 等）不会被视为\"未使用\"\n// - 用 this.xxx() 或 props.xxx 引用即视为已使用\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n\nimport React from \"react\";\n\nclass Demo extends React.Component {\n  // ---------------- ✅ 正确示例 ----------------\n  // ✅ 生命周期不会被视为未使用\n  componentDidMount() {\n    return null;\n  }\n\n  // ✅ 被 render 内 this.xxx() 引用 → 已使用\n  usedMethod() {\n    return 1;\n  }\n\n  // ---------------- ❌ 错误示例 ----------------\n  // ❌ 从未被引用的实例方法\n  unusedMethod() {\n    return 2;\n  }\n\n  // ❌ 另一个未使用的实例方法\n  anotherUnused() {\n    return 3;\n  }\n\n  render() {\n    return <div>{this.usedMethod()}</div>;\n  }\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/no-unused-class-component-methods 示例\n// ----------------------------------------------------------\n// 规则含义：class 组件里不允许存在**未使用**的实例方法。\n// 未使用的方法通常是重构遗留物，容易造成\"死代码 + this 语义错误\"。\n//\n// 推荐配置：[\"error\"]\n// - options: { ignore: [\"someLifecycle\"] } —— 允许忽略指定方法名\n// - 生命周期方法（componentDidMount 等）不会被视为\"未使用\"\n// - 用 this.xxx() 或 props.xxx 引用即视为已使用\n// ==========================================================\n\nimport React from \"react\";\n\nclass Demo extends React.Component {\n  // ---------------- ✅ 正确示例 ----------------\n  // ✅ 生命周期不会被视为未使用\n  componentDidMount() {\n    return null;\n  }\n\n  // ✅ 被 render 内 this.xxx() 引用 → 已使用\n  usedMethod() {\n    return 1;\n  }\n\n  // ---------------- ❌ 错误示例 ----------------\n  // ❌ 从未被引用的实例方法\n  unusedMethod() {\n    return 2;\n  }\n\n  // ❌ 另一个未使用的实例方法\n  anotherUnused() {\n    return 3;\n  }\n\n  render() {\n    return <div>{this.usedMethod()}</div>;\n  }\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -24970,24 +24790,20 @@
       "filePath": "class-component/no-unused-state.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/jsx-one-expression-per-line').",
-          "line": 14,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              418,
-              472
-            ],
-            "text": " "
-          }
+          "ruleId": "react/no-unused-state",
+          "severity": 2,
+          "message": "Unused state field: 'unusedField'",
+          "line": 24,
+          "column": 5,
+          "nodeType": "Property",
+          "messageId": "unusedStateField",
+          "endLine": 24,
+          "endColumn": 19
         },
         {
           "ruleId": "react/no-unused-state",
           "severity": 2,
-          "message": "Unused state field: 'unusedField'",
+          "message": "Unused state field: 'onlyWritten'",
           "line": 26,
           "column": 5,
           "nodeType": "Property",
@@ -24999,32 +24815,21 @@
           "ruleId": "react/no-unused-state",
           "severity": 2,
           "message": "Unused state field: 'onlyWritten'",
-          "line": 28,
-          "column": 5,
-          "nodeType": "Property",
-          "messageId": "unusedStateField",
-          "endLine": 28,
-          "endColumn": 19
-        },
-        {
-          "ruleId": "react/no-unused-state",
-          "severity": 2,
-          "message": "Unused state field: 'onlyWritten'",
-          "line": 33,
+          "line": 31,
           "column": 21,
           "nodeType": "Property",
           "messageId": "unusedStateField",
-          "endLine": 33,
+          "endLine": 31,
           "endColumn": 37
         }
       ],
       "suppressedMessages": [],
       "errorCount": 3,
       "fatalErrorCount": 0,
-      "warningCount": 1,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 1,
-      "source": "\n// ==========================================================\n// react/no-unused-state 示例\n// ----------------------------------------------------------\n// 规则含义：class 组件里定义的 state 字段必须在**读**处至少被引用一次，\n// 否则视为死代码，容易导致\"忘记消费的 state\"造成 bug。\n//\n// 推荐配置：[\"error\"]\n// - 无 options\n// - 只检查 class 组件的 state（不涉及函数组件 useState）\n// - \"只在 setState 里被写、从不被读取\"会被视为 unused\n// ==========================================================\n\n/* eslint-disable react/jsx-one-expression-per-line */\n\nimport React from \"react\";\n\nclass Demo extends React.Component {\n  // state 用 class field 初始化（本项目 state-in-constructor:\"never\"）\n  state = {\n    // ✅ used：在 render 里 this.state.count 有被读取\n    count: 0,\n    // ✅ used：在 render 里被读取\n    name: \"hello\",\n    // ❌ unused：定义了但从没被读取\n    unusedField: 1,\n    // ❌ unused：仅在 setState 里被写，从没被读\n    onlyWritten: 0,\n  };\n\n  handleClick = () => {\n    // 只写不读 → onlyWritten 会被 no-unused-state 视为未使用\n    this.setState({ onlyWritten: 100 });\n  };\n\n  render() {\n    return (\n      <div onClick={this.handleClick}>\n        {this.state.count} - {this.state.name}\n      </div>\n    );\n  }\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/no-unused-state 示例\n// ----------------------------------------------------------\n// 规则含义：class 组件里定义的 state 字段必须在**读**处至少被引用一次，\n// 否则视为死代码，容易导致\"忘记消费的 state\"造成 bug。\n//\n// 推荐配置：[\"error\"]\n// - 无 options\n// - 只检查 class 组件的 state（不涉及函数组件 useState）\n// - \"只在 setState 里被写、从不被读取\"会被视为 unused\n// ==========================================================\n\nimport React from \"react\";\n\nclass Demo extends React.Component {\n  // state 用 class field 初始化（本项目 state-in-constructor:\"never\"）\n  state = {\n    // ✅ used：在 render 里 this.state.count 有被读取\n    count: 0,\n    // ✅ used：在 render 里被读取\n    name: \"hello\",\n    // ❌ unused：定义了但从没被读取\n    unusedField: 1,\n    // ❌ unused：仅在 setState 里被写，从没被读\n    onlyWritten: 0,\n  };\n\n  handleClick = () => {\n    // 只写不读 → onlyWritten 会被 no-unused-state 视为未使用\n    this.setState({ onlyWritten: 100 });\n  };\n\n  render() {\n    return (\n      <div onClick={this.handleClick}>\n        {this.state.count} - {this.state.name}\n      </div>\n    );\n  }\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -31172,40 +30977,25 @@
       "filePath": "class-component/require-render-return.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 13,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              457,
-              498
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/require-render-return",
           "severity": 2,
           "message": "Your render method should have a return statement",
-          "line": 37,
+          "line": 36,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "noRenderReturn",
-          "endLine": 40,
+          "endLine": 39,
           "endColumn": 4
         },
         {
           "ruleId": "react/require-render-return",
           "severity": 2,
           "message": "Your render method should have a return statement",
-          "line": 45,
+          "line": 44,
           "column": 3,
           "nodeType": "MethodDefinition",
           "messageId": "noRenderReturn",
-          "endLine": 48,
+          "endLine": 47,
           "endColumn": 4
         }
       ],
@@ -31214,11 +31004,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 22,
+          "line": 21,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 26,
+          "endLine": 25,
           "endColumn": 2,
           "suppressions": [
             {
@@ -31231,11 +31021,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 29,
+          "line": 28,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 33,
+          "endLine": 32,
           "endColumn": 2,
           "suppressions": [
             {
@@ -31248,11 +31038,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 29,
+          "line": 28,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 33,
+          "endLine": 32,
           "endColumn": 2,
           "suppressions": [
             {
@@ -31265,11 +31055,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'OkReturnNull' is defined but never used.",
-          "line": 29,
+          "line": 28,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 29,
+          "endLine": 28,
           "endColumn": 19,
           "suggestions": [
             {
@@ -31279,8 +31069,8 @@
               },
               "fix": {
                 "range": [
-                  888,
-                  968
+                  846,
+                  926
                 ],
                 "text": ""
               },
@@ -31298,11 +31088,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 36,
+          "line": 35,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 41,
+          "endLine": 40,
           "endColumn": 2,
           "suppressions": [
             {
@@ -31315,11 +31105,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 36,
+          "line": 35,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 41,
+          "endLine": 40,
           "endColumn": 2,
           "suppressions": [
             {
@@ -31332,11 +31122,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'BadNoReturn' is defined but never used.",
-          "line": 36,
+          "line": 35,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 36,
+          "endLine": 35,
           "endColumn": 18,
           "suggestions": [
             {
@@ -31346,8 +31136,8 @@
               },
               "fix": {
                 "range": [
-                  1031,
-                  1163
+                  989,
+                  1121
                 ],
                 "text": ""
               },
@@ -31365,11 +31155,11 @@
           "ruleId": "no-unused-expressions",
           "severity": 2,
           "message": "Expected an assignment or function call and instead saw an expression.",
-          "line": 39,
+          "line": 38,
           "column": 5,
           "nodeType": "ExpressionStatement",
           "messageId": "unusedExpression",
-          "endLine": 39,
+          "endLine": 38,
           "endColumn": 20,
           "suppressions": [
             {
@@ -31382,11 +31172,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 44,
+          "line": 43,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 49,
+          "endLine": 48,
           "endColumn": 2,
           "suppressions": [
             {
@@ -31399,11 +31189,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 44,
+          "line": 43,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 49,
+          "endLine": 48,
           "endColumn": 2,
           "suppressions": [
             {
@@ -31416,11 +31206,11 @@
           "ruleId": "no-unused-vars",
           "severity": 2,
           "message": "'BadOnlySideEffect' is defined but never used.",
-          "line": 44,
+          "line": 43,
           "column": 7,
           "nodeType": "Identifier",
           "messageId": "unusedVar",
-          "endLine": 44,
+          "endLine": 43,
           "endColumn": 24,
           "suggestions": [
             {
@@ -31430,8 +31220,8 @@
               },
               "fix": {
                 "range": [
-                  1203,
-                  1323
+                  1161,
+                  1281
                 ],
                 "text": ""
               },
@@ -31448,10 +31238,10 @@
       ],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 1,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 1,
-      "source": "\n// ==========================================================\n// react/require-render-return 示例\n// ----------------------------------------------------------\n// 规则含义：class 组件的 render 方法必须显式 return 一个值\n// （JSX / null / false 都行），否则会被判定为忘写 return。\n//\n// 推荐配置：[\"error\"]（本规则无 options）\n// 官方文档：\n//   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/require-render-return.md\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable no-unused-vars */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable react/prefer-stateless-function */\n/* eslint-disable no-unused-expressions */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：render 显式 return ----------------\nclass OkReturn extends React.Component {\n  render() {\n    return <div>ok</div>;\n  }\n}\n\n// ✅ 正确示例：return null 同样被认为\"显式 return\"\nclass OkReturnNull extends React.Component {\n  render() {\n    return null;\n  }\n}\n\n// ---------------- ❌ 错误示例：render 没有 return ----------------\nclass BadNoReturn extends React.Component {\n  render() {\n    // 忘了写 return，只留一个 JSX 表达式 —— 组件会渲染 undefined\n    <div>bad</div>;\n  }\n}\n\n// ❌ 错误示例：render 里只写了个字符串表达式，没 return\nclass BadOnlySideEffect extends React.Component {\n  render() {\n    // 表达式后就退出 —— render 必须返回可渲染内容\n    \"no return\";\n  }\n}\n\nexport default OkReturn;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/require-render-return 示例\n// ----------------------------------------------------------\n// 规则含义：class 组件的 render 方法必须显式 return 一个值\n// （JSX / null / false 都行），否则会被判定为忘写 return。\n//\n// 推荐配置：[\"error\"]（本规则无 options）\n// 官方文档：\n//   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/require-render-return.md\n// ==========================================================\n\n/* eslint-disable no-unused-vars */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable react/prefer-stateless-function */\n/* eslint-disable no-unused-expressions */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：render 显式 return ----------------\nclass OkReturn extends React.Component {\n  render() {\n    return <div>ok</div>;\n  }\n}\n\n// ✅ 正确示例：return null 同样被认为\"显式 return\"\nclass OkReturnNull extends React.Component {\n  render() {\n    return null;\n  }\n}\n\n// ---------------- ❌ 错误示例：render 没有 return ----------------\nclass BadNoReturn extends React.Component {\n  render() {\n    // 忘了写 return，只留一个 JSX 表达式 —— 组件会渲染 undefined\n    <div>bad</div>;\n  }\n}\n\n// ❌ 错误示例：render 里只写了个字符串表达式，没 return\nclass BadOnlySideEffect extends React.Component {\n  render() {\n    // 表达式后就退出 —— render 必须返回可渲染内容\n    \"no return\";\n  }\n}\n\nexport default OkReturn;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -37617,76 +37407,46 @@
       "filePath": "dom/button-has-type.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 15,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              516,
-              557
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 16,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              558,
-              614
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/button-has-type",
           "severity": 2,
           "message": "Missing an explicit type attribute for button",
-          "line": 29,
+          "line": 26,
           "column": 7,
           "nodeType": "JSXElement",
           "messageId": "missingType",
-          "endLine": 29,
+          "endLine": 26,
           "endColumn": 30
         },
         {
           "ruleId": "react/button-has-type",
           "severity": 2,
           "message": "\"reset\" is an invalid value for button type attribute",
-          "line": 31,
+          "line": 28,
           "column": 7,
           "nodeType": "JSXElement",
           "messageId": "forbiddenValue",
-          "endLine": 31,
+          "endLine": 28,
           "endColumn": 39
         },
         {
           "ruleId": "react/button-has-type",
           "severity": 2,
           "message": "\"menu\" is an invalid value for button type attribute",
-          "line": 33,
+          "line": 30,
           "column": 7,
           "nodeType": "JSXElement",
           "messageId": "invalidValue",
-          "endLine": 33,
+          "endLine": 30,
           "endColumn": 38
         }
       ],
       "suppressedMessages": [],
       "errorCount": 3,
       "fatalErrorCount": 0,
-      "warningCount": 2,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 2,
-      "source": "\n// ==========================================================\n// react/button-has-type 示例\n// ----------------------------------------------------------\n// 规则含义：<button> 必须显式声明 type 属性。\n// 因为 HTML 里 <button> 默认 type=\"submit\"，一旦置于 <form> 里\n// 就会触发表单提交，是最常见的一类 bug。\n//\n// 推荐配置：[\"error\", { reset: false }]\n// - button:  true  允许 <button type=\"button\">\n// - submit:  true  允许 <button type=\"submit\">\n// - reset:   false 禁止 <button type=\"reset\">（清空表单，误触发风险高）\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/function-component-definition */\n\nimport React from \"react\";\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例 ---------------- */}\n      <button type=\"button\">普通按钮</button>\n      <button type=\"submit\">提交</button>\n\n      {/* ---------------- ❌ 错误示例 ---------------- */}\n      {/* 缺少 type，会被默认为 submit */}\n      <button>无 type</button>\n      {/* 我们配置里禁止了 reset */}\n      <button type=\"reset\">重置</button>\n      {/* 非法 type 值 */}\n      <button type=\"menu\">非法</button>\n    </div>\n  );\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/button-has-type 示例\n// ----------------------------------------------------------\n// 规则含义：<button> 必须显式声明 type 属性。\n// 因为 HTML 里 <button> 默认 type=\"submit\"，一旦置于 <form> 里\n// 就会触发表单提交，是最常见的一类 bug。\n//\n// 推荐配置：[\"error\", { reset: false }]\n// - button:  true  允许 <button type=\"button\">\n// - submit:  true  允许 <button type=\"submit\">\n// - reset:   false 禁止 <button type=\"reset\">（清空表单，误触发风险高）\n// ==========================================================\n\nimport React from \"react\";\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例 ---------------- */}\n      <button type=\"button\">普通按钮</button>\n      <button type=\"submit\">提交</button>\n\n      {/* ---------------- ❌ 错误示例 ---------------- */}\n      {/* 缺少 type，会被默认为 submit */}\n      <button>无 type</button>\n      {/* 我们配置里禁止了 reset */}\n      <button type=\"reset\">重置</button>\n      {/* 非法 type 值 */}\n      <button type=\"menu\">非法</button>\n    </div>\n  );\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -39138,80 +38898,35 @@
       "filePath": "dom/checked-requires-onchange-or-readonly.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 16,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              658,
-              699
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 17,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              700,
-              756
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/jsx-sort-props').",
-          "line": 18,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              757,
-              798
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/checked-requires-onchange-or-readonly",
           "severity": 2,
           "message": "`checked` should be used with either `onChange` or `readOnly`.",
-          "line": 38,
+          "line": 34,
           "column": 7,
           "nodeType": "JSXOpeningElement",
           "messageId": "missingProperty",
-          "endLine": 38,
+          "endLine": 34,
           "endColumn": 40
         },
         {
           "ruleId": "react/checked-requires-onchange-or-readonly",
           "severity": 2,
           "message": "`checked` should be used with either `onChange` or `readOnly`.",
-          "line": 39,
+          "line": 35,
           "column": 7,
           "nodeType": "JSXOpeningElement",
           "messageId": "missingProperty",
-          "endLine": 39,
+          "endLine": 35,
           "endColumn": 47
         }
       ],
       "suppressedMessages": [],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 3,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 3,
-      "source": "\n// ==========================================================\n// react/checked-requires-onchange-or-readonly 示例\n// ----------------------------------------------------------\n// 规则含义：<input type=\"checkbox\"|\"radio\" checked>（React 里传入\n// checked 表示受控组件）必须搭配 onChange 或 readOnly，否则会得到\n// 运行时 warning：`You provided a \"checked\" prop to a form field\n// without an \"onChange\" handler.`\n//\n// 推荐配置：[\"error\"]\n// options: { ignoreMissingProperties: false, ignoreExclusiveCheckedAttribute: false }\n// - ignoreMissingProperties: 若 checked 没有值，是否忽略\n// - ignoreExclusiveCheckedAttribute: 若 checked 是唯一属性，是否忽略\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/function-component-definition */\n/* eslint-disable react/jsx-sort-props */\n\nimport React, { useCallback, useState } from \"react\";\n\nfunction Demo() {\n  const [checked, setChecked] = useState(false);\n  const handleChange = useCallback(() => setChecked(v => !v), []);\n\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：checked + onChange ---------------- */}\n      <input type=\"checkbox\" checked={checked} onChange={handleChange} />\n\n      {/* ✅ 正确示例：checked + readOnly（表示只读展示） */}\n      <input type=\"checkbox\" checked readOnly />\n\n      {/* ✅ 正确示例：只用 defaultChecked（非受控） */}\n      <input type=\"checkbox\" defaultChecked />\n\n      {/* ---------------- ❌ 错误示例：checked 但没有 onChange / readOnly ---------------- */}\n      <input type=\"checkbox\" checked />\n      <input type=\"radio\" checked={checked} />\n    </div>\n  );\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/checked-requires-onchange-or-readonly 示例\n// ----------------------------------------------------------\n// 规则含义：<input type=\"checkbox\"|\"radio\" checked>（React 里传入\n// checked 表示受控组件）必须搭配 onChange 或 readOnly，否则会得到\n// 运行时 warning：`You provided a \"checked\" prop to a form field\n// without an \"onChange\" handler.`\n//\n// 推荐配置：[\"error\"]\n// options: { ignoreMissingProperties: false, ignoreExclusiveCheckedAttribute: false }\n// - ignoreMissingProperties: 若 checked 没有值，是否忽略\n// - ignoreExclusiveCheckedAttribute: 若 checked 是唯一属性，是否忽略\n// ==========================================================\n\nimport React, { useCallback, useState } from \"react\";\n\nfunction Demo() {\n  const [checked, setChecked] = useState(false);\n  const handleChange = useCallback(() => setChecked(v => !v), []);\n\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：checked + onChange ---------------- */}\n      <input type=\"checkbox\" checked={checked} onChange={handleChange} />\n\n      {/* ✅ 正确示例：checked + readOnly（表示只读展示） */}\n      <input type=\"checkbox\" checked readOnly />\n\n      {/* ✅ 正确示例：只用 defaultChecked（非受控） */}\n      <input type=\"checkbox\" defaultChecked />\n\n      {/* ---------------- ❌ 错误示例：checked 但没有 onChange / readOnly ---------------- */}\n      <input type=\"checkbox\" checked />\n      <input type=\"radio\" checked={checked} />\n    </div>\n  );\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -40663,80 +40378,35 @@
       "filePath": "dom/iframe-missing-sandbox.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 16,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              621,
-              662
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 17,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              663,
-              719
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/jsx-sort-props').",
-          "line": 18,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              720,
-              761
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/iframe-missing-sandbox",
           "severity": 2,
           "message": "An iframe element is missing a sandbox attribute",
-          "line": 30,
+          "line": 26,
           "column": 7,
           "nodeType": "JSXOpeningElement",
           "messageId": "attributeMissing",
-          "endLine": 30,
+          "endLine": 26,
           "endColumn": 47
         },
         {
           "ruleId": "react/iframe-missing-sandbox",
           "severity": 2,
           "message": "An iframe element defines a sandbox attribute with invalid value \"foo-bar\"",
-          "line": 33,
+          "line": 29,
           "column": 7,
           "nodeType": "JSXOpeningElement",
           "messageId": "invalidValue",
-          "endLine": 33,
+          "endLine": 29,
           "endColumn": 65
         }
       ],
       "suppressedMessages": [],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 3,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 3,
-      "source": "\n// ==========================================================\n// react/iframe-missing-sandbox 示例\n// ----------------------------------------------------------\n// 规则含义：<iframe> 必须显式声明 sandbox 属性以限制第三方内容\n// 权限，避免 XSS、同源访问、脚本执行等风险。\n//\n// 推荐配置：[\"error\"]\n// - sandbox 允许值：allow-forms / allow-modals / allow-orientation-lock /\n//   allow-pointer-lock / allow-popups / allow-popups-to-escape-sandbox /\n//   allow-presentation / allow-same-origin / allow-scripts /\n//   allow-top-navigation / allow-top-navigation-by-user-activation\n// - sandbox=\"\" 表示最严格（默认拒绝一切能力）\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/function-component-definition */\n/* eslint-disable react/jsx-sort-props */\n\nimport React from \"react\";\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：显式声明 sandbox ---------------- */}\n      <iframe title=\"a\" src=\"https://a.com\" sandbox=\"\" />\n      <iframe title=\"b\" src=\"https://b.com\" sandbox=\"allow-scripts\" />\n\n      {/* ---------------- ❌ 错误示例：缺失 sandbox ---------------- */}\n      <iframe title=\"c\" src=\"https://c.com\" />\n\n      {/* ❌ 错误示例：sandbox 非法值 */}\n      <iframe title=\"d\" src=\"https://d.com\" sandbox=\"foo-bar\" />\n    </div>\n  );\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/iframe-missing-sandbox 示例\n// ----------------------------------------------------------\n// 规则含义：<iframe> 必须显式声明 sandbox 属性以限制第三方内容\n// 权限，避免 XSS、同源访问、脚本执行等风险。\n//\n// 推荐配置：[\"error\"]\n// - sandbox 允许值：allow-forms / allow-modals / allow-orientation-lock /\n//   allow-pointer-lock / allow-popups / allow-popups-to-escape-sandbox /\n//   allow-presentation / allow-same-origin / allow-scripts /\n//   allow-top-navigation / allow-top-navigation-by-user-activation\n// - sandbox=\"\" 表示最严格（默认拒绝一切能力）\n// ==========================================================\n\nimport React from \"react\";\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：显式声明 sandbox ---------------- */}\n      <iframe title=\"a\" src=\"https://a.com\" sandbox=\"\" />\n      <iframe title=\"b\" src=\"https://b.com\" sandbox=\"allow-scripts\" />\n\n      {/* ---------------- ❌ 错误示例：缺失 sandbox ---------------- */}\n      <iframe title=\"c\" src=\"https://c.com\" />\n\n      {/* ❌ 错误示例：sandbox 非法值 */}\n      <iframe title=\"d\" src=\"https://d.com\" sandbox=\"foo-bar\" />\n    </div>\n  );\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -42188,80 +41858,35 @@
       "filePath": "dom/no-adjacent-inline-elements.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 14,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              429,
-              470
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 15,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              471,
-              527
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/jsx-one-expression-per-line').",
-          "line": 16,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              528,
-              582
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/no-adjacent-inline-elements",
           "severity": 2,
           "message": "Child elements which render as inline HTML elements should be separated by a space or wrapped in block level elements.",
-          "line": 36,
+          "line": 32,
           "column": 7,
           "nodeType": "JSXElement",
           "messageId": "inlineElement",
-          "endLine": 36,
+          "endLine": 32,
           "endColumn": 54
         },
         {
           "ruleId": "react/no-adjacent-inline-elements",
           "severity": 2,
           "message": "Child elements which render as inline HTML elements should be separated by a space or wrapped in block level elements.",
-          "line": 39,
+          "line": 35,
           "column": 7,
           "nodeType": "JSXElement",
           "messageId": "inlineElement",
-          "endLine": 39,
+          "endLine": 35,
           "endColumn": 50
         }
       ],
       "suppressedMessages": [],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 3,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 3,
-      "source": "\n// ==========================================================\n// react/no-adjacent-inline-elements 示例\n// ----------------------------------------------------------\n// 规则含义：JSX 里两个相邻的行内元素（<a>、<span>、<em>、<strong>、\n// <b> 等）若之间没有空白字符，浏览器/屏幕阅读器可能把它们视为一个\n// 单词，影响可访问性。规则要求相邻内联元素之间必须有空白节点。\n//\n// 推荐配置：[\"warn\"]\n// - 判定\"相邻内联元素\"较激进，Airbnb 用 warn 而非 error\n// - 该规则无 options\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/function-component-definition */\n/* eslint-disable react/jsx-one-expression-per-line */\n\nimport React from \"react\";\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：两个内联元素之间有空白 ---------------- */}\n      <div>\n        <a href=\"/a\">A</a>\n        <a href=\"/b\">B</a>\n      </div>\n\n      {/* ✅ 正确示例：块级元素（div）不受此规则约束 */}\n      <div>\n        <div>A</div>\n        <div>B</div>\n      </div>\n\n      {/* ---------------- ❌ 错误示例：相邻内联元素之间没有空白 ---------------- */}\n      <div><a href=\"/a\">A</a><a href=\"/b\">B</a></div>\n\n      {/* ❌ 错误示例：<span> 相邻 */}\n      <div><span>Foo</span><span>Bar</span></div>\n    </div>\n  );\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/no-adjacent-inline-elements 示例\n// ----------------------------------------------------------\n// 规则含义：JSX 里两个相邻的行内元素（<a>、<span>、<em>、<strong>、\n// <b> 等）若之间没有空白字符，浏览器/屏幕阅读器可能把它们视为一个\n// 单词，影响可访问性。规则要求相邻内联元素之间必须有空白节点。\n//\n// 推荐配置：[\"warn\"]\n// - 判定\"相邻内联元素\"较激进，Airbnb 用 warn 而非 error\n// - 该规则无 options\n// ==========================================================\n\nimport React from \"react\";\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：两个内联元素之间有空白 ---------------- */}\n      <div>\n        <a href=\"/a\">A</a>\n        <a href=\"/b\">B</a>\n      </div>\n\n      {/* ✅ 正确示例：块级元素（div）不受此规则约束 */}\n      <div>\n        <div>A</div>\n        <div>B</div>\n      </div>\n\n      {/* ---------------- ❌ 错误示例：相邻内联元素之间没有空白 ---------------- */}\n      <div><a href=\"/a\">A</a><a href=\"/b\">B</a></div>\n\n      {/* ❌ 错误示例：<span> 相邻 */}\n      <div><span>Foo</span><span>Bar</span></div>\n    </div>\n  );\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -43713,55 +43338,25 @@
       "filePath": "dom/no-array-index-key.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 14,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              431,
-              472
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 16,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              507,
-              563
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/no-array-index-key",
           "severity": 2,
           "message": "Do not use Array index in keys",
-          "line": 39,
+          "line": 37,
           "column": 20,
           "nodeType": "Identifier",
           "messageId": "noArrayIndex",
-          "endLine": 39,
+          "endLine": 37,
           "endColumn": 25
         },
         {
           "ruleId": "react/no-array-index-key",
           "severity": 2,
           "message": "Do not use Array index in keys",
-          "line": 46,
+          "line": 44,
           "column": 20,
           "nodeType": "TemplateLiteral",
           "messageId": "noArrayIndex",
-          "endLine": 46,
+          "endLine": 44,
           "endColumn": 31
         }
       ],
@@ -43770,16 +43365,16 @@
           "ruleId": "arrow-parens",
           "severity": 1,
           "message": "Unexpected parentheses around single function argument.",
-          "line": 31,
+          "line": 29,
           "column": 21,
           "nodeType": "ArrowFunctionExpression",
           "messageId": "unexpectedParens",
-          "endLine": 31,
+          "endLine": 29,
           "endColumn": 25,
           "fix": {
             "range": [
-              849,
-              855
+              750,
+              756
             ],
             "text": "item"
           },
@@ -43793,10 +43388,10 @@
       ],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 2,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 2,
-      "source": "\n// ==========================================================\n// react/no-array-index-key 示例\n// ----------------------------------------------------------\n// 规则含义：数组 map 渲染时禁止使用数组索引 index 作为 key。\n// 当列表发生插入/删除/重排时，index 会重新分配到不同项上，\n// React 会误以为组件\"更新\"，导致状态错位、动画错乱、性能问题。\n//\n// 推荐配置：[\"warn\"]\n// - Airbnb / Next.js 都用 warn（少数场景 index 是合理的：静态、只增不删且不重排）\n// - 该规则无 options\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable arrow-parens */\n/* eslint-disable react/function-component-definition */\n\nimport React from \"react\";\n\nfunction Demo() {\n  const items = [\n    { id: \"a\", label: \"苹果\" },\n    { id: \"b\", label: \"香蕉\" },\n    { id: \"c\", label: \"橙子\" },\n  ];\n\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：使用稳定的唯一 id 作为 key ---------------- */}\n      <ul>\n        {items.map((item) => (\n          <li key={item.id}>{item.label}</li>\n        ))}\n      </ul>\n\n      {/* ---------------- ❌ 错误示例：用 index 作为 key ---------------- */}\n      <ul>\n        {items.map((item, index) => (\n          <li key={index}>{item.label}</li>\n        ))}\n      </ul>\n\n      {/* ❌ 错误示例：模板字符串套 index 也算 */}\n      <ul>\n        {items.map((item, i) => (\n          <li key={`item-${i}`}>{item.label}</li>\n        ))}\n      </ul>\n    </div>\n  );\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/no-array-index-key 示例\n// ----------------------------------------------------------\n// 规则含义：数组 map 渲染时禁止使用数组索引 index 作为 key。\n// 当列表发生插入/删除/重排时，index 会重新分配到不同项上，\n// React 会误以为组件\"更新\"，导致状态错位、动画错乱、性能问题。\n//\n// 推荐配置：[\"warn\"]\n// - Airbnb / Next.js 都用 warn（少数场景 index 是合理的：静态、只增不删且不重排）\n// - 该规则无 options\n// ==========================================================\n\n/* eslint-disable arrow-parens */\n\nimport React from \"react\";\n\nfunction Demo() {\n  const items = [\n    { id: \"a\", label: \"苹果\" },\n    { id: \"b\", label: \"香蕉\" },\n    { id: \"c\", label: \"橙子\" },\n  ];\n\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：使用稳定的唯一 id 作为 key ---------------- */}\n      <ul>\n        {items.map((item) => (\n          <li key={item.id}>{item.label}</li>\n        ))}\n      </ul>\n\n      {/* ---------------- ❌ 错误示例：用 index 作为 key ---------------- */}\n      <ul>\n        {items.map((item, index) => (\n          <li key={index}>{item.label}</li>\n        ))}\n      </ul>\n\n      {/* ❌ 错误示例：模板字符串套 index 也算 */}\n      <ul>\n        {items.map((item, i) => (\n          <li key={`item-${i}`}>{item.label}</li>\n        ))}\n      </ul>\n    </div>\n  );\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -45248,49 +44843,15 @@
       "filePath": "dom/no-children-prop.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 14,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              470,
-              511
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 17,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              584,
-              640
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/jsx-one-expression-per-line').",
-          "line": 18,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              641,
-              695
-            ],
-            "text": " "
-          }
+          "ruleId": "react/no-children-prop",
+          "severity": 2,
+          "message": "Do not pass children as props. Instead, nest children between the opening and closing tags.",
+          "line": 41,
+          "column": 16,
+          "nodeType": "JSXAttribute",
+          "messageId": "nestChildren",
+          "endLine": 41,
+          "endColumn": 43
         },
         {
           "ruleId": "react/no-children-prop",
@@ -45301,17 +44862,6 @@
           "nodeType": "JSXAttribute",
           "messageId": "nestChildren",
           "endLine": 44,
-          "endColumn": 43
-        },
-        {
-          "ruleId": "react/no-children-prop",
-          "severity": 2,
-          "message": "Do not pass children as props. Instead, nest children between the opening and closing tags.",
-          "line": 47,
-          "column": 16,
-          "nodeType": "JSXAttribute",
-          "messageId": "nestChildren",
-          "endLine": 47,
           "endColumn": 31
         }
       ],
@@ -45320,11 +44870,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'children' is missing in props validation",
-          "line": 22,
+          "line": 19,
           "column": 20,
           "nodeType": "Property",
           "messageId": "missingPropType",
-          "endLine": 22,
+          "endLine": 19,
           "endColumn": 28,
           "suppressions": [
             {
@@ -45337,16 +44887,16 @@
           "ruleId": "arrow-parens",
           "severity": 1,
           "message": "Unexpected parentheses around single function argument.",
-          "line": 40,
+          "line": 37,
           "column": 11,
           "nodeType": "ArrowFunctionExpression",
           "messageId": "unexpectedParens",
-          "endLine": 40,
+          "endLine": 37,
           "endColumn": 15,
           "fix": {
             "range": [
-              1123,
-              1129
+              969,
+              975
             ],
             "text": "name"
           },
@@ -45360,10 +44910,10 @@
       ],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 3,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 3,
-      "source": "\n// ==========================================================\n// react/no-children-prop 示例\n// ----------------------------------------------------------\n// 规则含义：children 应该以 JSX 嵌套的方式传递，而不是作为\n// prop 显式传入。显式传 children prop 会绕过 React 的\n// 特殊约定，且失去 JSX 的可读性。\n//\n// 推荐配置：[\"error\", { allowFunctions: true }]\n// - allowFunctions:true 允许 <Comp>{() => ...}</Comp> 这种 render props 模式\n//   （render props 是合法且常用的模式）\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/prop-types */\n/* eslint-disable arrow-parens */\n/* eslint-disable react/function-component-definition */\n/* eslint-disable react/jsx-one-expression-per-line */\n\nimport React from \"react\";\n\nfunction Wrapper({ children }) {\n  return <div>{children}</div>;\n}\n\nfunction RenderComp({ children }) {\n  return children(\"hello\");\n}\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：通过 JSX 嵌套传 children ---------------- */}\n      <Wrapper>\n        <span>正常嵌套</span>\n      </Wrapper>\n\n      {/* ✅ 正确示例：render props 模式（allowFunctions:true 允许） */}\n      <RenderComp>\n        {(name) => <span>hi {name}</span>}\n      </RenderComp>\n\n      {/* ---------------- ❌ 错误示例：显式传 children prop ---------------- */}\n      <Wrapper children={<span>不允许</span>} />\n\n      {/* ❌ 错误示例：children 用字符串 prop 传 */}\n      <Wrapper children=\"也不允许\" />\n    </div>\n  );\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/no-children-prop 示例\n// ----------------------------------------------------------\n// 规则含义：children 应该以 JSX 嵌套的方式传递，而不是作为\n// prop 显式传入。显式传 children prop 会绕过 React 的\n// 特殊约定，且失去 JSX 的可读性。\n//\n// 推荐配置：[\"error\", { allowFunctions: true }]\n// - allowFunctions:true 允许 <Comp>{() => ...}</Comp> 这种 render props 模式\n//   （render props 是合法且常用的模式）\n// ==========================================================\n\n/* eslint-disable react/prop-types */\n/* eslint-disable arrow-parens */\n\nimport React from \"react\";\n\nfunction Wrapper({ children }) {\n  return <div>{children}</div>;\n}\n\nfunction RenderComp({ children }) {\n  return children(\"hello\");\n}\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：通过 JSX 嵌套传 children ---------------- */}\n      <Wrapper>\n        <span>正常嵌套</span>\n      </Wrapper>\n\n      {/* ✅ 正确示例：render props 模式（allowFunctions:true 允许） */}\n      <RenderComp>\n        {(name) => <span>hi {name}</span>}\n      </RenderComp>\n\n      {/* ---------------- ❌ 错误示例：显式传 children prop ---------------- */}\n      <Wrapper children={<span>不允许</span>} />\n\n      {/* ❌ 错误示例：children 用字符串 prop 传 */}\n      <Wrapper children=\"也不允许\" />\n    </div>\n  );\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -46815,49 +46365,15 @@
       "filePath": "dom/no-danger-with-children.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 13,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              383,
-              424
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 14,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              425,
-              481
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/jsx-sort-props').",
-          "line": 15,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              482,
-              523
-            ],
-            "text": " "
-          }
+          "ruleId": "react/no-danger-with-children",
+          "severity": 2,
+          "message": "Only set one of `children` or `props.dangerouslySetInnerHTML`",
+          "line": 29,
+          "column": 7,
+          "nodeType": "JSXElement",
+          "messageId": "dangerWithChildren",
+          "endLine": 29,
+          "endColumn": 72
         },
         {
           "ruleId": "react/no-danger-with-children",
@@ -46868,17 +46384,6 @@
           "nodeType": "JSXElement",
           "messageId": "dangerWithChildren",
           "endLine": 32,
-          "endColumn": 72
-        },
-        {
-          "ruleId": "react/no-danger-with-children",
-          "severity": 2,
-          "message": "Only set one of `children` or `props.dangerouslySetInnerHTML`",
-          "line": 35,
-          "column": 7,
-          "nodeType": "JSXElement",
-          "messageId": "dangerWithChildren",
-          "endLine": 35,
           "endColumn": 53
         }
       ],
@@ -46887,11 +46392,11 @@
           "ruleId": "react/no-danger",
           "severity": 2,
           "message": "Dangerous property 'dangerouslySetInnerHTML' found",
-          "line": 26,
+          "line": 23,
           "column": 12,
           "nodeType": "JSXAttribute",
           "messageId": "dangerousProp",
-          "endLine": 26,
+          "endLine": 23,
           "endColumn": 42,
           "suppressions": [
             {
@@ -46904,11 +46409,11 @@
           "ruleId": "react/no-danger",
           "severity": 2,
           "message": "Dangerous property 'dangerouslySetInnerHTML' found",
-          "line": 32,
+          "line": 29,
           "column": 12,
           "nodeType": "JSXAttribute",
           "messageId": "dangerousProp",
-          "endLine": 32,
+          "endLine": 29,
           "endColumn": 42,
           "suppressions": [
             {
@@ -46921,11 +46426,11 @@
           "ruleId": "react/no-children-prop",
           "severity": 2,
           "message": "Do not pass children as props. Instead, nest children between the opening and closing tags.",
-          "line": 32,
+          "line": 29,
           "column": 43,
           "nodeType": "JSXAttribute",
           "messageId": "nestChildren",
-          "endLine": 32,
+          "endLine": 29,
           "endColumn": 69,
           "suppressions": [
             {
@@ -46938,11 +46443,11 @@
           "ruleId": "react/no-danger",
           "severity": 2,
           "message": "Dangerous property 'dangerouslySetInnerHTML' found",
-          "line": 35,
+          "line": 32,
           "column": 12,
           "nodeType": "JSXAttribute",
           "messageId": "dangerousProp",
-          "endLine": 35,
+          "endLine": 32,
           "endColumn": 42,
           "suppressions": [
             {
@@ -46954,10 +46459,10 @@
       ],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 3,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 3,
-      "source": "\n// ==========================================================\n// react/no-danger-with-children 示例\n// ----------------------------------------------------------\n// 规则含义：dangerouslySetInnerHTML 会替换所在节点的全部子内容，\n// 若同时又传了 children，会导致运行时冲突（children 被忽略并抛错）。\n// 因此禁止两者同时出现。\n//\n// 推荐配置：[\"error\"]\n// - 官方 recommended，无 options\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/function-component-definition */\n/* eslint-disable react/jsx-sort-props */\n/* eslint-disable react/no-danger */\n/* eslint-disable react/no-children-prop */\n\nimport React from \"react\";\n\nfunction Demo() {\n  const html = { __html: \"<b>x</b>\" };\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：只用 dangerouslySetInnerHTML ---------------- */}\n      <div dangerouslySetInnerHTML={html} />\n\n      {/* ✅ 正确示例：只用 children */}\n      <div>普通内容</div>\n\n      {/* ---------------- ❌ 错误示例：显式传 children prop 又给 __html ---------------- */}\n      <div dangerouslySetInnerHTML={html} children={<span>冲突</span>} />\n\n      {/* ❌ 错误示例：同时传 __html 和字符串 children */}\n      <div dangerouslySetInnerHTML={html}>文字冲突</div>\n    </div>\n  );\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/no-danger-with-children 示例\n// ----------------------------------------------------------\n// 规则含义：dangerouslySetInnerHTML 会替换所在节点的全部子内容，\n// 若同时又传了 children，会导致运行时冲突（children 被忽略并抛错）。\n// 因此禁止两者同时出现。\n//\n// 推荐配置：[\"error\"]\n// - 官方 recommended，无 options\n// ==========================================================\n\n/* eslint-disable react/no-danger */\n/* eslint-disable react/no-children-prop */\n\nimport React from \"react\";\n\nfunction Demo() {\n  const html = { __html: \"<b>x</b>\" };\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：只用 dangerouslySetInnerHTML ---------------- */}\n      <div dangerouslySetInnerHTML={html} />\n\n      {/* ✅ 正确示例：只用 children */}\n      <div>普通内容</div>\n\n      {/* ---------------- ❌ 错误示例：显式传 children prop 又给 __html ---------------- */}\n      <div dangerouslySetInnerHTML={html} children={<span>冲突</span>} />\n\n      {/* ❌ 错误示例：同时传 __html 和字符串 children */}\n      <div dangerouslySetInnerHTML={html}>文字冲突</div>\n    </div>\n  );\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -48409,34 +47914,15 @@
       "filePath": "dom/no-danger.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 15,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              433,
-              474
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 16,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              475,
-              531
-            ],
-            "text": " "
-          }
+          "ruleId": "react/no-danger",
+          "severity": 2,
+          "message": "Dangerous property 'dangerouslySetInnerHTML' found",
+          "line": 29,
+          "column": 12,
+          "nodeType": "JSXAttribute",
+          "messageId": "dangerousProp",
+          "endLine": 29,
+          "endColumn": 58
         },
         {
           "ruleId": "react/no-danger",
@@ -48447,27 +47933,16 @@
           "nodeType": "JSXAttribute",
           "messageId": "dangerousProp",
           "endLine": 32,
-          "endColumn": 58
-        },
-        {
-          "ruleId": "react/no-danger",
-          "severity": 2,
-          "message": "Dangerous property 'dangerouslySetInnerHTML' found",
-          "line": 35,
-          "column": 12,
-          "nodeType": "JSXAttribute",
-          "messageId": "dangerousProp",
-          "endLine": 35,
           "endColumn": 60
         }
       ],
       "suppressedMessages": [],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 2,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 2,
-      "source": "\n// ==========================================================\n// react/no-danger 示例\n// ----------------------------------------------------------\n// 规则含义：警告使用 dangerouslySetInnerHTML —— 该属性会直接把\n// 字符串以 innerHTML 的形式注入 DOM，存在 XSS 风险，只能用于\n// 已充分转义/清洗后的内容。\n//\n// 推荐配置：[\"warn\"]\n// - 有合法场景（渲染富文本、Markdown 输出），人工确认即可\n// - Airbnb / Next.js 都用 warn 而不是 error\n// - 该规则无 options\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/function-component-definition */\n\nimport React from \"react\";\n\nfunction Demo() {\n  const safeHtml = \"<b>安全的富文本</b>\";\n\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：直接渲染文本节点 ---------------- */}\n      <div>普通文本内容</div>\n\n      {/* ✅ 正确示例：JSX 内嵌 React 元素 */}\n      <div><b>使用 JSX 表达强调</b></div>\n\n      {/* ---------------- ❌ 错误示例：使用 dangerouslySetInnerHTML ---------------- */}\n      <div dangerouslySetInnerHTML={{ __html: safeHtml }} />\n\n      {/* ❌ 错误示例：即使 __html 是常量字符串也会 warn */}\n      <div dangerouslySetInnerHTML={{ __html: \"<i>x</i>\" }} />\n    </div>\n  );\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/no-danger 示例\n// ----------------------------------------------------------\n// 规则含义：警告使用 dangerouslySetInnerHTML —— 该属性会直接把\n// 字符串以 innerHTML 的形式注入 DOM，存在 XSS 风险，只能用于\n// 已充分转义/清洗后的内容。\n//\n// 推荐配置：[\"warn\"]\n// - 有合法场景（渲染富文本、Markdown 输出），人工确认即可\n// - Airbnb / Next.js 都用 warn 而不是 error\n// - 该规则无 options\n// ==========================================================\n\nimport React from \"react\";\n\nfunction Demo() {\n  const safeHtml = \"<b>安全的富文本</b>\";\n\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：直接渲染文本节点 ---------------- */}\n      <div>普通文本内容</div>\n\n      {/* ✅ 正确示例：JSX 内嵌 React 元素 */}\n      <div><b>使用 JSX 表达强调</b></div>\n\n      {/* ---------------- ❌ 错误示例：使用 dangerouslySetInnerHTML ---------------- */}\n      <div dangerouslySetInnerHTML={{ __html: safeHtml }} />\n\n      {/* ❌ 错误示例：即使 __html 是常量字符串也会 warn */}\n      <div dangerouslySetInnerHTML={{ __html: \"<i>x</i>\" }} />\n    </div>\n  );\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -53065,65 +52540,35 @@
       "filePath": "dom/no-namespace.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 12,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              325,
-              366
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 13,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              367,
-              423
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/no-namespace",
           "severity": 2,
           "message": "React component ns:div must not be in a namespace, as React does not support them",
-          "line": 25,
+          "line": 22,
           "column": 7,
           "nodeType": "JSXOpeningElement",
           "messageId": "noNamespace",
-          "endLine": 25,
+          "endLine": 22,
           "endColumn": 15
         },
         {
           "ruleId": "react/no-namespace",
           "severity": 2,
           "message": "React component foo:bar must not be in a namespace, as React does not support them",
-          "line": 26,
+          "line": 23,
           "column": 7,
           "nodeType": "JSXOpeningElement",
           "messageId": "noNamespace",
-          "endLine": 26,
+          "endLine": 23,
           "endColumn": 16
         }
       ],
       "suppressedMessages": [],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 2,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 2,
-      "source": "\n// ==========================================================\n// react/no-namespace 示例\n// ----------------------------------------------------------\n// 规则含义：React 不支持 XML 命名空间语法（<ns:tag/>、<Comp:sub/>），\n// 若写了会解析成不识别的标签或直接抛错。\n//\n// 推荐配置：[\"error\"]\n// - 无 options\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/function-component-definition */\n\nimport React from \"react\";\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：普通 JSX 标签 ---------------- */}\n      <div>ok</div>\n      <span>ok</span>\n\n      {/* ---------------- ❌ 错误示例：使用命名空间语法 ---------------- */}\n      <ns:div>bad</ns:div>\n      <foo:bar>bad</foo:bar>\n    </div>\n  );\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/no-namespace 示例\n// ----------------------------------------------------------\n// 规则含义：React 不支持 XML 命名空间语法（<ns:tag/>、<Comp:sub/>），\n// 若写了会解析成不识别的标签或直接抛错。\n//\n// 推荐配置：[\"error\"]\n// - 无 options\n// ==========================================================\n\nimport React from \"react\";\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：普通 JSX 标签 ---------------- */}\n      <div>ok</div>\n      <span>ok</span>\n\n      {/* ---------------- ❌ 错误示例：使用命名空间语法 ---------------- */}\n      <ns:div>bad</ns:div>\n      <foo:bar>bad</foo:bar>\n    </div>\n  );\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -54575,40 +54020,25 @@
       "filePath": "dom/no-render-return-value.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 14,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              457,
-              513
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/no-render-return-value",
           "severity": 2,
           "message": "Do not depend on the return value from ReactDOM.render",
-          "line": 31,
+          "line": 30,
           "column": 16,
           "nodeType": "MemberExpression",
           "messageId": "noReturnValue",
-          "endLine": 31,
+          "endLine": 30,
           "endColumn": 31
         },
         {
           "ruleId": "react/no-render-return-value",
           "severity": 2,
           "message": "Do not depend on the return value from ReactDOM.render",
-          "line": 37,
+          "line": 36,
           "column": 10,
           "nodeType": "MemberExpression",
           "messageId": "noReturnValue",
-          "endLine": 37,
+          "endLine": 36,
           "endColumn": 25
         }
       ],
@@ -54617,10 +54047,10 @@
           "ruleId": "import/no-unresolved",
           "severity": 2,
           "message": "Unable to resolve path to module 'react-dom'.",
-          "line": 18,
+          "line": 17,
           "column": 22,
           "nodeType": "Literal",
-          "endLine": 18,
+          "endLine": 17,
           "endColumn": 33,
           "suppressions": [
             {
@@ -54633,11 +54063,11 @@
           "ruleId": "react/no-deprecated",
           "severity": 2,
           "message": "ReactDOM.render is deprecated since React 18.0.0, use createRoot instead, see https://reactjs.org/link/switch-to-createroot",
-          "line": 26,
+          "line": 25,
           "column": 3,
           "nodeType": "MemberExpression",
           "messageId": "deprecated",
-          "endLine": 26,
+          "endLine": 25,
           "endColumn": 18,
           "suppressions": [
             {
@@ -54650,11 +54080,11 @@
           "ruleId": "react/no-deprecated",
           "severity": 2,
           "message": "ReactDOM.render is deprecated since React 18.0.0, use createRoot instead, see https://reactjs.org/link/switch-to-createroot",
-          "line": 31,
+          "line": 30,
           "column": 16,
           "nodeType": "MemberExpression",
           "messageId": "deprecated",
-          "endLine": 31,
+          "endLine": 30,
           "endColumn": 31,
           "suppressions": [
             {
@@ -54667,11 +54097,11 @@
           "ruleId": "react/no-deprecated",
           "severity": 2,
           "message": "ReactDOM.render is deprecated since React 18.0.0, use createRoot instead, see https://reactjs.org/link/switch-to-createroot",
-          "line": 37,
+          "line": 36,
           "column": 10,
           "nodeType": "MemberExpression",
           "messageId": "deprecated",
-          "endLine": 37,
+          "endLine": 36,
           "endColumn": 25,
           "suppressions": [
             {
@@ -54684,16 +54114,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break after this opening brace.",
-          "line": 40,
+          "line": 39,
           "column": 8,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakAfterOpeningBrace",
-          "endLine": 40,
+          "endLine": 39,
           "endColumn": 9,
           "fix": {
             "range": [
-              1108,
-              1108
+              1051,
+              1051
             ],
             "text": "\n"
           },
@@ -54708,16 +54138,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break before this closing brace.",
-          "line": 40,
+          "line": 39,
           "column": 37,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakBeforeClosingBrace",
-          "endLine": 40,
+          "endLine": 39,
           "endColumn": 38,
           "fix": {
             "range": [
-              1136,
-              1136
+              1079,
+              1079
             ],
             "text": "\n"
           },
@@ -54731,10 +54161,10 @@
       ],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 1,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 1,
-      "source": "// ==========================================================\n// react/no-render-return-value 示例\n// ----------------------------------------------------------\n// 规则含义：React 16 起，ReactDOM.render 的返回值已被声明为\n// 不再稳定；React 18 直接返回 undefined。禁止把返回值赋给变量\n// 当作组件实例使用。\n//\n// 推荐配置：[\"error\"]\n// - 官方 recommended，无 options\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/no-deprecated */\n/* eslint-disable react/function-component-definition */\n/* eslint-disable object-curly-newline */\n\nimport React from \"react\";\nimport ReactDOM from \"react-dom\";\n\nfunction App() {\n  return <div>hi</div>;\n}\n\n// ---------------- ✅ 正确示例：不接收 render 的返回值 ----------------\nfunction initOk() {\n  ReactDOM.render(<App />, document.getElementById(\"root\"));\n}\n\n// ---------------- ❌ 错误示例：将返回值赋给变量当组件实例使用 ----------------\nfunction initBad1() {\n  const inst = ReactDOM.render(<App />, document.getElementById(\"root\"));\n  console.log(inst);\n}\n\n// ❌ 错误示例：直接 return\nfunction initBad2() {\n  return ReactDOM.render(<App />, document.getElementById(\"root\"));\n}\n\nexport { initOk, initBad1, initBad2 };\n",
+      "fixableWarningCount": 0,
+      "source": "// ==========================================================\n// react/no-render-return-value 示例\n// ----------------------------------------------------------\n// 规则含义：React 16 起，ReactDOM.render 的返回值已被声明为\n// 不再稳定；React 18 直接返回 undefined。禁止把返回值赋给变量\n// 当作组件实例使用。\n//\n// 推荐配置：[\"error\"]\n// - 官方 recommended，无 options\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/no-deprecated */\n/* eslint-disable object-curly-newline */\n\nimport React from \"react\";\nimport ReactDOM from \"react-dom\";\n\nfunction App() {\n  return <div>hi</div>;\n}\n\n// ---------------- ✅ 正确示例：不接收 render 的返回值 ----------------\nfunction initOk() {\n  ReactDOM.render(<App />, document.getElementById(\"root\"));\n}\n\n// ---------------- ❌ 错误示例：将返回值赋给变量当组件实例使用 ----------------\nfunction initBad1() {\n  const inst = ReactDOM.render(<App />, document.getElementById(\"root\"));\n  console.log(inst);\n}\n\n// ❌ 错误示例：直接 return\nfunction initBad2() {\n  return ReactDOM.render(<App />, document.getElementById(\"root\"));\n}\n\nexport { initOk, initBad1, initBad2 };\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -56186,43 +55616,13 @@
       "filePath": "dom/no-unstable-nested-components.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 15,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              507,
-              548
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 17,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              587,
-              643
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/no-unstable-nested-components",
           "severity": 2,
           "message": "Do not define components during render. React will see a new component type on every render and destroy the entire subtree’s DOM nodes and state (https://reactjs.org/docs/reconciliation.html#elements-of-different-types). Instead, move this component definition out of the parent component “BadList” and pass data as props.",
-          "line": 48,
+          "line": 46,
           "column": 3,
           "nodeType": "FunctionDeclaration",
-          "endLine": 50,
+          "endLine": 48,
           "endColumn": 4
         }
       ],
@@ -56231,11 +55631,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'label' is missing in props validation",
-          "line": 25,
+          "line": 23,
           "column": 21,
           "nodeType": "Property",
           "messageId": "missingPropType",
-          "endLine": 25,
+          "endLine": 23,
           "endColumn": 26,
           "suppressions": [
             {
@@ -56248,11 +55648,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'items' is missing in props validation",
-          "line": 29,
+          "line": 27,
           "column": 19,
           "nodeType": "Property",
           "messageId": "missingPropType",
-          "endLine": 29,
+          "endLine": 27,
           "endColumn": 24,
           "suppressions": [
             {
@@ -56265,11 +55665,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'items.map' is missing in props validation",
-          "line": 32,
+          "line": 30,
           "column": 14,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 32,
+          "endLine": 30,
           "endColumn": 17,
           "suppressions": [
             {
@@ -56282,16 +55682,16 @@
           "ruleId": "arrow-parens",
           "severity": 1,
           "message": "Unexpected parentheses around single function argument.",
-          "line": 32,
+          "line": 30,
           "column": 19,
           "nodeType": "ArrowFunctionExpression",
           "messageId": "unexpectedParens",
-          "endLine": 32,
+          "endLine": 30,
           "endColumn": 23,
           "fix": {
             "range": [
-              967,
-              973
+              868,
+              874
             ],
             "text": "item"
           },
@@ -56306,11 +55706,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'header' is missing in props validation",
-          "line": 38,
+          "line": 36,
           "column": 18,
           "nodeType": "Property",
           "messageId": "missingPropType",
-          "endLine": 38,
+          "endLine": 36,
           "endColumn": 24,
           "suppressions": [
             {
@@ -56323,11 +55723,11 @@
           "ruleId": "react/jsx-no-bind",
           "severity": 2,
           "message": "JSX props should not use arrow functions",
-          "line": 42,
+          "line": 40,
           "column": 17,
           "nodeType": "JSXAttribute",
           "messageId": "arrowFunc",
-          "endLine": 42,
+          "endLine": 40,
           "endColumn": 47,
           "suppressions": [
             {
@@ -56340,11 +55740,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'items' is missing in props validation",
-          "line": 46,
+          "line": 44,
           "column": 20,
           "nodeType": "Property",
           "messageId": "missingPropType",
-          "endLine": 46,
+          "endLine": 44,
           "endColumn": 25,
           "suppressions": [
             {
@@ -56357,11 +55757,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'label' is missing in props validation",
-          "line": 48,
+          "line": 46,
           "column": 19,
           "nodeType": "Property",
           "messageId": "missingPropType",
-          "endLine": 48,
+          "endLine": 46,
           "endColumn": 24,
           "suppressions": [
             {
@@ -56374,11 +55774,11 @@
           "ruleId": "react/prop-types",
           "severity": 2,
           "message": "'items.map' is missing in props validation",
-          "line": 54,
+          "line": 52,
           "column": 14,
           "nodeType": "Identifier",
           "messageId": "missingPropType",
-          "endLine": 54,
+          "endLine": 52,
           "endColumn": 17,
           "suppressions": [
             {
@@ -56391,16 +55791,16 @@
           "ruleId": "arrow-parens",
           "severity": 1,
           "message": "Unexpected parentheses around single function argument.",
-          "line": 54,
+          "line": 52,
           "column": 19,
           "nodeType": "ArrowFunctionExpression",
           "messageId": "unexpectedParens",
-          "endLine": 54,
+          "endLine": 52,
           "endColumn": 23,
           "fix": {
             "range": [
-              1451,
-              1457
+              1352,
+              1358
             ],
             "text": "item"
           },
@@ -56415,16 +55815,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break after this opening brace.",
-          "line": 59,
+          "line": 57,
           "column": 8,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakAfterOpeningBrace",
-          "endLine": 59,
+          "endLine": 57,
           "endColumn": 9,
           "fix": {
             "range": [
-              1531,
-              1531
+              1432,
+              1432
             ],
             "text": "\n"
           },
@@ -56439,16 +55839,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break before this closing brace.",
-          "line": 59,
+          "line": 57,
           "column": 40,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakBeforeClosingBrace",
-          "endLine": 59,
+          "endLine": 57,
           "endColumn": 41,
           "fix": {
             "range": [
-              1562,
-              1562
+              1463,
+              1463
             ],
             "text": "\n"
           },
@@ -56462,10 +55862,10 @@
       ],
       "errorCount": 1,
       "fatalErrorCount": 0,
-      "warningCount": 2,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 2,
-      "source": "\n// ==========================================================\n// react/no-unstable-nested-components 示例\n// ----------------------------------------------------------\n// 规则含义：禁止在其他组件的 render 内部定义嵌套组件，因为\n// 每次父组件 render 会创建一个新的组件类型，破坏 React 的\n// 复用机制，导致子组件永远重挂载、丢失状态、动画中断。\n//\n// 推荐配置：[\"error\", { allowAsProps: true }]\n// - allowAsProps:true 允许把内联组件作为 render prop 传给别人\n//   （render prop 是合法且常用的模式）\n// - propNamePattern: 可选，指定允许的 render prop 命名模式\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/prop-types */\n/* eslint-disable react/function-component-definition */\n/* eslint-disable arrow-parens */\n/* eslint-disable object-curly-newline */\n/* eslint-disable react/jsx-no-bind */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：组件定义在顶层 ----------------\nfunction ItemView({ label }) {\n  return <li>{label}</li>;\n}\n\nfunction OkList({ items }) {\n  return (\n    <ul>\n      {items.map((item) => <ItemView key={item.id} label={item.label} />)}\n    </ul>\n  );\n}\n\n// ✅ 正确示例：作为 render prop 传入（allowAsProps:true 允许）\nfunction Panel({ header }) {\n  return <div>{header}</div>;\n}\nfunction OkRenderProp() {\n  return <Panel header={() => <span>标题</span>} />;\n}\n\n// ---------------- ❌ 错误示例：在 render 里定义组件 ----------------\nfunction BadList({ items }) {\n  // 每次 render 都会重新创建这个组件类型\n  function Item({ label }) {\n    return <li>{label}</li>;\n  }\n\n  return (\n    <ul>\n      {items.map((item) => <Item key={item.id} label={item.label} />)}\n    </ul>\n  );\n}\n\nexport { OkList, OkRenderProp, BadList };\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/no-unstable-nested-components 示例\n// ----------------------------------------------------------\n// 规则含义：禁止在其他组件的 render 内部定义嵌套组件，因为\n// 每次父组件 render 会创建一个新的组件类型，破坏 React 的\n// 复用机制，导致子组件永远重挂载、丢失状态、动画中断。\n//\n// 推荐配置：[\"error\", { allowAsProps: true }]\n// - allowAsProps:true 允许把内联组件作为 render prop 传给别人\n//   （render prop 是合法且常用的模式）\n// - propNamePattern: 可选，指定允许的 render prop 命名模式\n// ==========================================================\n\n/* eslint-disable react/prop-types */\n/* eslint-disable arrow-parens */\n/* eslint-disable object-curly-newline */\n/* eslint-disable react/jsx-no-bind */\n\nimport React from \"react\";\n\n// ---------------- ✅ 正确示例：组件定义在顶层 ----------------\nfunction ItemView({ label }) {\n  return <li>{label}</li>;\n}\n\nfunction OkList({ items }) {\n  return (\n    <ul>\n      {items.map((item) => <ItemView key={item.id} label={item.label} />)}\n    </ul>\n  );\n}\n\n// ✅ 正确示例：作为 render prop 传入（allowAsProps:true 允许）\nfunction Panel({ header }) {\n  return <div>{header}</div>;\n}\nfunction OkRenderProp() {\n  return <Panel header={() => <span>标题</span>} />;\n}\n\n// ---------------- ❌ 错误示例：在 render 里定义组件 ----------------\nfunction BadList({ items }) {\n  // 每次 render 都会重新创建这个组件类型\n  function Item({ label }) {\n    return <li>{label}</li>;\n  }\n\n  return (\n    <ul>\n      {items.map((item) => <Item key={item.id} label={item.label} />)}\n    </ul>\n  );\n}\n\nexport { OkList, OkRenderProp, BadList };\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -57917,44 +57317,14 @@
       "filePath": "dom/require-optimization.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 17,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              458,
-              499
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 18,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              500,
-              556
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/require-optimization",
           "severity": 2,
           "message": "Component is not optimized. Please add a shouldComponentUpdate method.",
-          "line": 37,
+          "line": 35,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "noShouldComponentUpdate",
-          "endLine": 39,
+          "endLine": 37,
           "endColumn": 2
         }
       ],
@@ -57963,16 +57333,16 @@
           "ruleId": "prefer-arrow-callback",
           "severity": 1,
           "message": "Unexpected function expression.",
-          "line": 32,
+          "line": 30,
           "column": 25,
           "nodeType": "FunctionExpression",
           "messageId": "preferArrowCallback",
-          "endLine": 34,
+          "endLine": 32,
           "endColumn": 2,
           "fix": {
             "range": [
-              977,
-              998
+              878,
+              899
             ],
             "text": "() =>"
           },
@@ -57987,11 +57357,11 @@
           "ruleId": "react/no-multi-comp",
           "severity": 2,
           "message": "Declare only one React component per file",
-          "line": 37,
+          "line": 35,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "onlyOneComponent",
-          "endLine": 39,
+          "endLine": 37,
           "endColumn": 2,
           "suppressions": [
             {
@@ -58004,11 +57374,11 @@
           "ruleId": "react/prefer-stateless-function",
           "severity": 2,
           "message": "Component should be written as a pure function",
-          "line": 37,
+          "line": 35,
           "column": 1,
           "nodeType": "ClassDeclaration",
           "messageId": "componentShouldBePure",
-          "endLine": 39,
+          "endLine": 37,
           "endColumn": 2,
           "suppressions": [
             {
@@ -58021,16 +57391,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break after this opening brace.",
-          "line": 46,
+          "line": 44,
           "column": 8,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakAfterOpeningBrace",
-          "endLine": 46,
+          "endLine": 44,
           "endColumn": 9,
           "fix": {
             "range": [
-              1257,
-              1257
+              1158,
+              1158
             ],
             "text": "\n"
           },
@@ -58045,16 +57415,16 @@
           "ruleId": "object-curly-newline",
           "severity": 1,
           "message": "Expected a line break before this closing brace.",
-          "line": 46,
+          "line": 44,
           "column": 53,
           "nodeType": "ExportNamedDeclaration",
           "messageId": "expectedLinebreakBeforeClosingBrace",
-          "endLine": 46,
+          "endLine": 44,
           "endColumn": 54,
           "fix": {
             "range": [
-              1301,
-              1301
+              1202,
+              1202
             ],
             "text": "\n"
           },
@@ -58068,10 +57438,10 @@
       ],
       "errorCount": 1,
       "fatalErrorCount": 0,
-      "warningCount": 2,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 2,
-      "source": "\n// ==========================================================\n// react/require-optimization 示例\n// ----------------------------------------------------------\n// 规则含义：要求类组件必须继承 PureComponent 或函数组件必须\n// 用 React.memo/shouldComponentUpdate 包装。\n//\n// 推荐配置：\"off\"\n// - 强制所有组件优化反而增加复杂度和内存开销\n// - 官方文档不推荐使用\n//\n// 本示例用文件级注释临时把规则打开，展示报错点。\n// 实际项目**不建议**启用。\n// ==========================================================\n\n/* eslint react/require-optimization: \"error\" */\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/function-component-definition */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable react/prefer-stateless-function */\n/* eslint-disable prefer-arrow-callback */\n/* eslint-disable object-curly-newline */\n\nimport React, { memo, PureComponent } from \"react\";\n\n// ---------------- ✅ 正确示例：使用 PureComponent ----------------\nclass OkClass extends PureComponent {\n  render() { return <div>ok</div>; }\n}\n\n// ✅ 正确示例：函数组件用 memo 包裹\nconst OkFunction = memo(function OkFunction() {\n  return <div>ok</div>;\n});\n\n// ---------------- ❌ 错误示例：普通 Component 未做优化 ----------------\nclass BadClass extends React.Component {\n  render() { return <div>bad</div>; }\n}\n\n// ❌ 错误示例：函数组件未用 memo\nfunction BadFunction() {\n  return <div>bad</div>;\n}\n\nexport { OkClass, OkFunction, BadClass, BadFunction };\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/require-optimization 示例\n// ----------------------------------------------------------\n// 规则含义：要求类组件必须继承 PureComponent 或函数组件必须\n// 用 React.memo/shouldComponentUpdate 包装。\n//\n// 推荐配置：\"off\"\n// - 强制所有组件优化反而增加复杂度和内存开销\n// - 官方文档不推荐使用\n//\n// 本示例用文件级注释临时把规则打开，展示报错点。\n// 实际项目**不建议**启用。\n// ==========================================================\n\n/* eslint react/require-optimization: \"error\" */\n/* eslint-disable react/no-multi-comp */\n/* eslint-disable react/prefer-stateless-function */\n/* eslint-disable prefer-arrow-callback */\n/* eslint-disable object-curly-newline */\n\nimport React, { memo, PureComponent } from \"react\";\n\n// ---------------- ✅ 正确示例：使用 PureComponent ----------------\nclass OkClass extends PureComponent {\n  render() { return <div>ok</div>; }\n}\n\n// ✅ 正确示例：函数组件用 memo 包裹\nconst OkFunction = memo(function OkFunction() {\n  return <div>ok</div>;\n});\n\n// ---------------- ❌ 错误示例：普通 Component 未做优化 ----------------\nclass BadClass extends React.Component {\n  render() { return <div>bad</div>; }\n}\n\n// ❌ 错误示例：函数组件未用 memo\nfunction BadFunction() {\n  return <div>bad</div>;\n}\n\nexport { OkClass, OkFunction, BadClass, BadFunction };\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -59523,34 +58893,15 @@
       "filePath": "dom/style-prop-object.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 14,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              427,
-              468
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 15,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              469,
-              525
-            ],
-            "text": " "
-          }
+          "ruleId": "react/style-prop-object",
+          "severity": 2,
+          "message": "Style prop value must be an object",
+          "line": 24,
+          "column": 12,
+          "nodeType": "JSXAttribute",
+          "messageId": "stylePropNotObject",
+          "endLine": 24,
+          "endColumn": 30
         },
         {
           "ruleId": "react/style-prop-object",
@@ -59561,27 +58912,16 @@
           "nodeType": "JSXAttribute",
           "messageId": "stylePropNotObject",
           "endLine": 27,
-          "endColumn": 30
-        },
-        {
-          "ruleId": "react/style-prop-object",
-          "severity": 2,
-          "message": "Style prop value must be an object",
-          "line": 30,
-          "column": 12,
-          "nodeType": "JSXAttribute",
-          "messageId": "stylePropNotObject",
-          "endLine": 30,
           "endColumn": 23
         }
       ],
       "suppressedMessages": [],
       "errorCount": 2,
       "fatalErrorCount": 0,
-      "warningCount": 2,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 2,
-      "source": "\n// ==========================================================\n// react/style-prop-object 示例\n// ----------------------------------------------------------\n// 规则含义：React 的 style prop 只能是**对象**（CSSProperties），\n// 传入字符串、数字、null 都是错的。\n//\n// 推荐配置：[\"error\"]\n// options: { allow: [] }\n// - allow: string[]，指定哪些自定义组件的 style 允许非对象（例如\n//   styled-components 里 style 是字符串模板）\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/function-component-definition */\n\nimport React from \"react\";\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：style 是对象 ---------------- */}\n      <div style={{ color: \"red\", fontSize: 14 }}>ok</div>\n      <div style={{}}>ok 空对象</div>\n\n      {/* ---------------- ❌ 错误示例：style 是字符串 ---------------- */}\n      <div style=\"color: red\">bad string</div>\n\n      {/* ❌ 错误示例：style 是数字 */}\n      <div style={123}>bad number</div>\n\n      {/* ❌ 错误示例：style 是 null（React 允许 undefined，但 null 不合规） */}\n      <div style={null}>bad null</div>\n    </div>\n  );\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/style-prop-object 示例\n// ----------------------------------------------------------\n// 规则含义：React 的 style prop 只能是**对象**（CSSProperties），\n// 传入字符串、数字、null 都是错的。\n//\n// 推荐配置：[\"error\"]\n// options: { allow: [] }\n// - allow: string[]，指定哪些自定义组件的 style 允许非对象（例如\n//   styled-components 里 style 是字符串模板）\n// ==========================================================\n\nimport React from \"react\";\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：style 是对象 ---------------- */}\n      <div style={{ color: \"red\", fontSize: 14 }}>ok</div>\n      <div style={{}}>ok 空对象</div>\n\n      {/* ---------------- ❌ 错误示例：style 是字符串 ---------------- */}\n      <div style=\"color: red\">bad string</div>\n\n      {/* ❌ 错误示例：style 是数字 */}\n      <div style={123}>bad number</div>\n\n      {/* ❌ 错误示例：style 是 null（React 允许 undefined，但 null 不合规） */}\n      <div style={null}>bad null</div>\n    </div>\n  );\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -61033,60 +60373,26 @@
       "filePath": "dom/void-dom-elements-no-children.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 14,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              471,
-              512
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 16,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              557,
-              613
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/jsx-sort-props').",
-          "line": 17,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              614,
-              655
-            ],
-            "text": " "
-          }
+          "ruleId": "react/void-dom-elements-no-children",
+          "severity": 2,
+          "message": "Void DOM element <br /> cannot receive children.",
+          "line": 29,
+          "column": 7,
+          "nodeType": "JSXElement",
+          "messageId": "noChildrenInVoidEl",
+          "endLine": 29,
+          "endColumn": 19
         },
         {
           "ruleId": "react/void-dom-elements-no-children",
           "severity": 2,
-          "message": "Void DOM element <br /> cannot receive children.",
+          "message": "Void DOM element <img /> cannot receive children.",
           "line": 32,
           "column": 7,
           "nodeType": "JSXElement",
           "messageId": "noChildrenInVoidEl",
           "endLine": 32,
-          "endColumn": 19
+          "endColumn": 63
         },
         {
           "ruleId": "react/void-dom-elements-no-children",
@@ -61097,17 +60403,6 @@
           "nodeType": "JSXElement",
           "messageId": "noChildrenInVoidEl",
           "endLine": 35,
-          "endColumn": 63
-        },
-        {
-          "ruleId": "react/void-dom-elements-no-children",
-          "severity": 2,
-          "message": "Void DOM element <img /> cannot receive children.",
-          "line": 38,
-          "column": 7,
-          "nodeType": "JSXElement",
-          "messageId": "noChildrenInVoidEl",
-          "endLine": 38,
           "endColumn": 77
         }
       ],
@@ -61116,11 +60411,11 @@
           "ruleId": "react/no-children-prop",
           "severity": 2,
           "message": "Do not pass children as props. Instead, nest children between the opening and closing tags.",
-          "line": 35,
+          "line": 32,
           "column": 33,
           "nodeType": "JSXAttribute",
           "messageId": "nestChildren",
-          "endLine": 35,
+          "endLine": 32,
           "endColumn": 60,
           "suppressions": [
             {
@@ -61133,11 +60428,11 @@
           "ruleId": "react/no-danger",
           "severity": 2,
           "message": "Dangerous property 'dangerouslySetInnerHTML' found",
-          "line": 38,
+          "line": 35,
           "column": 33,
           "nodeType": "JSXAttribute",
           "messageId": "dangerousProp",
-          "endLine": 38,
+          "endLine": 35,
           "endColumn": 74,
           "suppressions": [
             {
@@ -61149,10 +60444,10 @@
       ],
       "errorCount": 3,
       "fatalErrorCount": 0,
-      "warningCount": 3,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 3,
-      "source": "\n// ==========================================================\n// react/void-dom-elements-no-children 示例\n// ----------------------------------------------------------\n// 规则含义：HTML void 元素（自闭合、无 children）如\n// <img>、<br>、<hr>、<input>、<meta>、<link>、<area>、<base>、\n// <col>、<embed>、<source>、<track>、<wbr> 不允许有 children。\n// 无论是 JSX 嵌套写法还是 children/dangerouslySetInnerHTML 都不行。\n//\n// 推荐配置：[\"error\"]\n// - 无 options\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable react/no-children-prop */\n/* eslint-disable react/function-component-definition */\n/* eslint-disable react/jsx-sort-props */\n/* eslint-disable react/no-danger */\n\nimport React from \"react\";\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：void 元素自闭合 ---------------- */}\n      <img src=\"/a.png\" alt=\"a\" />\n      <br />\n      <hr />\n      <input type=\"text\" />\n\n      {/* ---------------- ❌ 错误示例：void 元素带 JSX children ---------------- */}\n      <br>不允许</br>\n\n      {/* ❌ 错误示例：void 元素带 children prop */}\n      <img src=\"/b.png\" alt=\"b\" children={<span>不允许</span>} />\n\n      {/* ❌ 错误示例：void 元素带 dangerouslySetInnerHTML */}\n      <img src=\"/c.png\" alt=\"c\" dangerouslySetInnerHTML={{ __html: \"x\" }} />\n    </div>\n  );\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/void-dom-elements-no-children 示例\n// ----------------------------------------------------------\n// 规则含义：HTML void 元素（自闭合、无 children）如\n// <img>、<br>、<hr>、<input>、<meta>、<link>、<area>、<base>、\n// <col>、<embed>、<source>、<track>、<wbr> 不允许有 children。\n// 无论是 JSX 嵌套写法还是 children/dangerouslySetInnerHTML 都不行。\n//\n// 推荐配置：[\"error\"]\n// - 无 options\n// ==========================================================\n\n/* eslint-disable react/no-children-prop */\n/* eslint-disable react/no-danger */\n\nimport React from \"react\";\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：void 元素自闭合 ---------------- */}\n      <img src=\"/a.png\" alt=\"a\" />\n      <br />\n      <hr />\n      <input type=\"text\" />\n\n      {/* ---------------- ❌ 错误示例：void 元素带 JSX children ---------------- */}\n      <br>不允许</br>\n\n      {/* ❌ 错误示例：void 元素带 children prop */}\n      <img src=\"/b.png\" alt=\"b\" children={<span>不允许</span>} />\n\n      {/* ❌ 错误示例：void 元素带 dangerouslySetInnerHTML */}\n      <img src=\"/c.png\" alt=\"c\" dangerouslySetInnerHTML={{ __html: \"x\" }} />\n    </div>\n  );\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -119481,107 +118776,47 @@
       "filePath": "jsx/jsx-no-duplicate-props.jsx",
       "messages": [
         {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'import/no-unresolved').",
-          "line": 15,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              440,
-              481
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'no-undefined').",
-          "line": 16,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              482,
-              515
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/function-component-definition').",
-          "line": 18,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              563,
-              619
-            ],
-            "text": " "
-          }
-        },
-        {
-          "ruleId": null,
-          "message": "Unused eslint-disable directive (no problems were reported from 'react/jsx-sort-props').",
-          "line": 19,
-          "column": 1,
-          "severity": 1,
-          "nodeType": null,
-          "fix": {
-            "range": [
-              620,
-              661
-            ],
-            "text": " "
-          }
-        },
-        {
           "ruleId": "react/jsx-no-duplicate-props",
           "severity": 2,
           "message": "No duplicate props allowed",
-          "line": 32,
+          "line": 28,
           "column": 26,
           "nodeType": "JSXAttribute",
           "messageId": "noDuplicateProps",
-          "endLine": 32,
+          "endLine": 28,
           "endColumn": 41
         },
         {
           "ruleId": "react/jsx-no-duplicate-props",
           "severity": 2,
           "message": "No duplicate props allowed",
-          "line": 35,
+          "line": 31,
           "column": 26,
           "nodeType": "JSXAttribute",
           "messageId": "noDuplicateProps",
-          "endLine": 35,
+          "endLine": 31,
           "endColumn": 39
         },
         {
           "ruleId": "react/jsx-no-duplicate-props",
           "severity": 2,
           "message": "No duplicate props allowed",
-          "line": 38,
+          "line": 34,
           "column": 23,
           "nodeType": "JSXAttribute",
           "messageId": "noDuplicateProps",
-          "endLine": 38,
+          "endLine": 34,
           "endColumn": 32
         },
         {
           "ruleId": "react/jsx-no-duplicate-props",
           "severity": 2,
           "message": "No duplicate props allowed",
-          "line": 38,
+          "line": 34,
           "column": 33,
           "nodeType": "JSXAttribute",
           "messageId": "noDuplicateProps",
-          "endLine": 38,
+          "endLine": 34,
           "endColumn": 42
         }
       ],
@@ -119590,16 +118825,16 @@
           "ruleId": "react/no-unknown-property",
           "severity": 1,
           "message": "Unknown property 'ClassName' found, use 'className' instead",
-          "line": 35,
+          "line": 31,
           "column": 26,
           "nodeType": "JSXAttribute",
           "messageId": "unknownPropWithStandardName",
-          "endLine": 35,
+          "endLine": 31,
           "endColumn": 39,
           "fix": {
             "range": [
-              1107,
-              1116
+              932,
+              941
             ],
             "text": "className"
           },
@@ -119613,10 +118848,10 @@
       ],
       "errorCount": 4,
       "fatalErrorCount": 0,
-      "warningCount": 4,
+      "warningCount": 0,
       "fixableErrorCount": 0,
-      "fixableWarningCount": 4,
-      "source": "\n// ==========================================================\n// react/jsx-no-duplicate-props 示例\n// ----------------------------------------------------------\n// 规则含义：同一个 JSX 元素上不允许出现重复的属性名，重复会导致\n// 后写的覆盖先写的，产生难以察觉的 bug。\n//\n// 推荐配置：[\"error\", { ignoreCase: true }]\n// - ignoreCase:true（默认）\n//   连大小写不同的重名也算重复（如 className / ClassName）\n// - ignoreCase:false\n//   区分大小写，只有一字一样才报错\n// ==========================================================\n\n/* eslint-disable import/no-unresolved */\n/* eslint-disable no-undefined */\n/* eslint-disable react/no-unknown-property */\n/* eslint-disable react/function-component-definition */\n/* eslint-disable react/jsx-sort-props */\n \n\nimport React from \"react\";\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：没有重名 ---------------- */}\n      <input type=\"text\" name=\"username\" className=\"input\" />\n      <button type=\"button\" onClick={undefined}>ok</button>\n\n      {/* ---------------- ❌ 错误示例：完全相同的重名属性 ---------------- */}\n      <input type=\"text\" type=\"password\" name=\"pwd\" />\n\n      {/* ❌ 错误：大小写不同也算重复（ignoreCase:true） */}\n      <div className=\"a\" ClassName=\"b\" />\n\n      {/* ❌ 错误：同一个属性重复三次 */}\n      <span title=\"a\" title=\"b\" title=\"c\">dup</span>\n    </div>\n  );\n}\n\nexport default Demo;\n",
+      "fixableWarningCount": 0,
+      "source": "\n// ==========================================================\n// react/jsx-no-duplicate-props 示例\n// ----------------------------------------------------------\n// 规则含义：同一个 JSX 元素上不允许出现重复的属性名，重复会导致\n// 后写的覆盖先写的，产生难以察觉的 bug。\n//\n// 推荐配置：[\"error\", { ignoreCase: true }]\n// - ignoreCase:true（默认）\n//   连大小写不同的重名也算重复（如 className / ClassName）\n// - ignoreCase:false\n//   区分大小写，只有一字一样才报错\n// ==========================================================\n\n/* eslint-disable react/no-unknown-property */\n \n\nimport React from \"react\";\n\nfunction Demo() {\n  return (\n    <div>\n      {/* ---------------- ✅ 正确示例：没有重名 ---------------- */}\n      <input type=\"text\" name=\"username\" className=\"input\" />\n      <button type=\"button\" onClick={undefined}>ok</button>\n\n      {/* ---------------- ❌ 错误示例：完全相同的重名属性 ---------------- */}\n      <input type=\"text\" type=\"password\" name=\"pwd\" />\n\n      {/* ❌ 错误：大小写不同也算重复（ignoreCase:true） */}\n      <div className=\"a\" ClassName=\"b\" />\n\n      {/* ❌ 错误：同一个属性重复三次 */}\n      <span title=\"a\" title=\"b\" title=\"c\">dup</span>\n    </div>\n  );\n}\n\nexport default Demo;\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",

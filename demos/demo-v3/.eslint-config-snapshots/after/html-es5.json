@@ -1503,6 +1503,13 @@
         "available": "widely"
       }
     ],
+    "@stylistic/arrow-spacing": [
+      1,
+      {
+        "after": true,
+        "before": true
+      }
+    ],
     "@stylistic/no-extra-parens": [
       1,
       "all",
