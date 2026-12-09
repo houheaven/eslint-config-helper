@@ -17,7 +17,6 @@
 //   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/display-name.md
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable no-unused-vars */
 /* eslint-disable prefer-arrow-callback */
 /* eslint-disable space-before-function-paren */

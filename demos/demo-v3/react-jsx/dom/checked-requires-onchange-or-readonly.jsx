@@ -13,10 +13,6 @@
 // - ignoreExclusiveCheckedAttribute: 若 checked 是唯一属性，是否忽略
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
-/* eslint-disable react/function-component-definition */
-/* eslint-disable react/jsx-sort-props */
-
 import React, { useCallback, useState } from "react";
 
 function Demo() {

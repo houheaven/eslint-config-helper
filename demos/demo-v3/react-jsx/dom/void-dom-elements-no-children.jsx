@@ -11,10 +11,7 @@
 // - 无 options
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable react/no-children-prop */
-/* eslint-disable react/function-component-definition */
-/* eslint-disable react/jsx-sort-props */
 /* eslint-disable react/no-danger */
 
 import React from "react";

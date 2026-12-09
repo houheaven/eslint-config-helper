@@ -1,7 +1,7 @@
 
 /* eslint-disable no-undef */
 /* eslint-disable no-empty */
-/* eslint-disable no-extra-parens */
+/* eslint-disable @stylistic/no-extra-parens */
 
 // ✅ 正确示例
 if (!(key in object)) {

@@ -16,7 +16,6 @@
 /* eslint-disable @typescript-eslint/no-unsafe-assignment */
 /* eslint-disable @typescript-eslint/no-unsafe-call */
 /* eslint-disable import/group-exports */
-/* eslint-disable react/function-component-definition */
 /* eslint-disable import/first */
 
 // 局部声明未安装的 @tanstack/react-table，仅用于触发 react-hooks/incompatible-library

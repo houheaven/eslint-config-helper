@@ -10,7 +10,6 @@
 //   https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/require-render-return.md
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable no-unused-vars */
 /* eslint-disable react/no-multi-comp */
 /* eslint-disable react/prefer-stateless-function */

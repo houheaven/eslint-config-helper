@@ -11,9 +11,6 @@
 //   styled-components 里 style 是字符串模板）
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
-/* eslint-disable react/function-component-definition */
-
 import React from "react";
 
 function Demo() {

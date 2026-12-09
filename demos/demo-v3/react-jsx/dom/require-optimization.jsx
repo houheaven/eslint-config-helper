@@ -14,8 +14,6 @@
 // ==========================================================
 
 /* eslint react/require-optimization: "error" */
-/* eslint-disable import/no-unresolved */
-/* eslint-disable react/function-component-definition */
 /* eslint-disable react/no-multi-comp */
 /* eslint-disable react/prefer-stateless-function */
 /* eslint-disable prefer-arrow-callback */

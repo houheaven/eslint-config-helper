@@ -14,7 +14,6 @@
 /* eslint-disable @typescript-eslint/explicit-function-return-type */
 /* eslint-disable @typescript-eslint/explicit-module-boundary-types */
 /* eslint-disable import/group-exports */
-/* eslint-disable react/function-component-definition */
 
 import React from "react";
 

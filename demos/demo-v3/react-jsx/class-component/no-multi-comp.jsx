@@ -13,10 +13,8 @@
 // 想触发该规则就必须在同一文件里写 **多个 class 组件**。
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable no-unused-vars */
 /* eslint-disable react/prefer-stateless-function */
-/* eslint-disable react/function-component-definition */
 
 import React from "react";
 

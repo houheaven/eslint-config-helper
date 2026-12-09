@@ -15,7 +15,6 @@
 /* eslint-disable @typescript-eslint/explicit-module-boundary-types */
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable import/group-exports */
-/* eslint-disable react/function-component-definition */
 
 import React, { useEffect } from "react";
 

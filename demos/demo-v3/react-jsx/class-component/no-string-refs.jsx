@@ -15,7 +15,6 @@
 //   2) 模板字符串 ref
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 /* eslint-disable quotes */
 /* eslint-disable react/jsx-curly-brace-presence */
 

@@ -15,9 +15,6 @@
 
 /* eslint react/jsx-space-before-closing: ["error", "always"] */
 /* eslint-disable react/jsx-tag-spacing */
-/* eslint-disable react/function-component-definition */
-/* eslint-disable react/jsx-sort-props */
-/* eslint-disable import/no-unresolved */
 /* eslint-disable object-curly-newline */
 
 import React from "react";
