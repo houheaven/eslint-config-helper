@@ -12,11 +12,7 @@
 //   区分大小写，只有一字一样才报错
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
-/* eslint-disable no-undefined */
 /* eslint-disable react/no-unknown-property */
-/* eslint-disable react/function-component-definition */
-/* eslint-disable react/jsx-sort-props */
  
 
 import React from "react";

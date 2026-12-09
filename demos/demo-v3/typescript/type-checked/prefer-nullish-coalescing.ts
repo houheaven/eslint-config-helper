@@ -1,19 +1,17 @@
 
-/* eslint-disable no-cond-assign */
-/* eslint-disable no-const-assign */
-/* eslint-disable no-unmodified-loop-condition */
-/* eslint-disable no-empty */
-
-/* eslint-disable eqeqeq */
-/* eslint-disable no-unneeded-ternary */
-/* eslint-disable @typescript-eslint/no-unused-expressions */
-/* eslint-disable no-undefined */
-/* eslint-disable @typescript-eslint/no-explicit-any */
-/* eslint-disable @typescript-eslint/no-redeclare */
-
 // @ts-nocheck: 关闭 TS 检查，只显示 ESLint 报错
 
+/* eslint-disable eqeqeq */
+/* eslint-disable no-empty */
 /* eslint-disable no-eq-null */
+/* eslint-disable no-cond-assign */
+/* eslint-disable no-const-assign */
+/* eslint-disable no-unneeded-ternary */
+/* eslint-disable no-unmodified-loop-condition */
+/* eslint-disable @typescript-eslint/naming-convention */
+/* eslint-disable @typescript-eslint/no-unused-expressions */
+/* eslint-disable @typescript-eslint/no-explicit-any */
+/* eslint-disable @typescript-eslint/no-redeclare */
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable @typescript-eslint/no-unnecessary-condition */
 /* eslint-disable @typescript-eslint/strict-boolean-expressions */

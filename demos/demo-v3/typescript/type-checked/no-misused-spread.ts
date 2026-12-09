@@ -1,7 +1,7 @@
 
 // @ts-nocheck: 关闭 TS 检查，只显示 ESLint 报错
 
-/* eslint-disable no-extra-parens */
+/* eslint-disable @stylistic/no-extra-parens */
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable @typescript-eslint/no-unsafe-assignment */
 /* eslint-disable @typescript-eslint/no-misused-promises */
