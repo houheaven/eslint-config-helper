@@ -93,8 +93,8 @@ module.exports = {
 
     // 不允许在循环语句中包含不安全引用的函数声明
     // https://typescript-eslint.io/rules/no-loop-func
-    "no-loop-func": "off",
-    "@typescript-eslint/no-loop-func": "error",
+    // "no-loop-func": "off",
+    // "@typescript-eslint/no-loop-func": "error",
 
     // 禁止使用“魔数”
     // “魔数“是在代码中多次出现的数字，没有明确的含义，它们最好被命名的常量所取代

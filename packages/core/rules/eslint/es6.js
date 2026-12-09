@@ -142,7 +142,7 @@ module.exports = {
 
     // 每个文件强制 Class 类的最大数量
     // https://zh-hans.eslint.org/docs/latest/rules/max-classes-per-file
-    "max-classes-per-file": ["error", 1],
+    "max-classes-per-file": ["off", 1],
 
     // 要求构造器函数首字母大写
     // https://zh-hans.eslint.org/docs/latest/rules/new-cap
@@ -320,13 +320,6 @@ module.exports = {
     // 要求箭头函数的参数使用圆括号
     // https://zh-hans.eslint.org/docs/latest/rules/arrow-parens
     "arrow-parens": ["warn", "as-needed"],
-
-    // 要求箭头函数的箭头之前或之后有空格
-    // https://zh-hans.eslint.org/docs/latest/rules/arrow-spacing
-    "arrow-spacing": ["warn", {
-      before: true,
-      after: true,
-    }],
 
     // 强制 generator 函数中 * 号周围使用一致的空格
     // https://zh-hans.eslint.org/docs/latest/rules/generator-star-spacing
