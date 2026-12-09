@@ -41,9 +41,9 @@
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/custom/src/vue2.vue
   11:12  warning  Unexpected 'v-bind' before ':'                                                                                                                         vue/v-bind-style
   20:12  error    `style` attributes are forbidden                                                                                                                       vue/no-static-inline-styles
-  21:12  error    Static inline `style` are forbidden                                                                                                                    vue/no-static-inline-styles
-  22:12  error    Static inline `style` are forbidden                                                                                                                    vue/no-static-inline-styles
-  23:39  error    Static inline `style` are forbidden                                                                                                                    vue/no-static-inline-styles
+  21:12  error    Static inline `style` is forbidden                                                                                                                     vue/no-static-inline-styles
+  22:12  error    Static inline `style` is forbidden                                                                                                                     vue/no-static-inline-styles
+  23:39  error    Static inline `style` is forbidden                                                                                                                     vue/no-static-inline-styles
   32:3   error    Imported module should be assigned                                                                                                                     import/no-unassigned-import
   32:3   warning  Unexpected empty named import block                                                                                                                    import/no-empty-named-blocks
   32:18  warning  'mod' imported multiple times                                                                                                                          import/no-duplicates
@@ -53,7 +53,7 @@
   35:18  error    The public properties of the component must be explicitly declared using `expose`. If the component does not have public properties, declare it empty  vue/require-expose
   42:18  error    Boolean prop should only be defaulted to false                                                                                                         vue/no-boolean-default
   50:5   warning  `data` property in component must be a function                                                                                                        vue/no-shared-component-data
-  50:5   warning  Object declaration on 'data' property is deprecated. Using function declaration instead                                                                vue/no-deprecated-data-object-declaration
+  50:5   warning  Object declaration on 'data' property is deprecated. Use a function declaration instead                                                                vue/no-deprecated-data-object-declaration
   51:7   error    'foo' of data found, but never used                                                                                                                    vue/no-unused-properties
   51:12  warning  Strings must use doublequote                                                                                                                           quotes
   54:7   error    Missing return type on function                                                                                                                        @typescript-eslint/explicit-function-return-type
@@ -65,7 +65,7 @@
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/custom/src/vue3.vue
   10:10  warning  Unexpected 'v-bind' before ':'                                  vue/v-bind-style
-  23:10  error    'v-memo' directives require that attribute value                vue/valid-v-memo
+  23:10  error    'v-memo' directives require an attribute value                  vue/valid-v-memo
   24:17  error    'v-memo' directives require no argument                         vue/valid-v-memo
   25:17  error    'v-memo' directives require no modifier                         vue/valid-v-memo
   26:18  error    'v-memo' directives require the attribute value to be an array  vue/valid-v-memo

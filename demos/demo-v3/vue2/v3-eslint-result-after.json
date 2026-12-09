@@ -1403,6 +1403,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -2807,6 +2823,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -5734,6 +5766,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -7162,6 +7210,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -8634,6 +8698,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -10117,6 +10197,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -11534,6 +11630,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -12951,6 +13063,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -13008,7 +13136,7 @@
       "warningCount": 0,
       "fixableErrorCount": 0,
       "fixableWarningCount": 0,
-      "source": "\n<script>\n/* ✗ BAD */\n  export default {\n    name: \"demo\",\n    computed: {\n      fullName() {\n        this.firstName = \"lorem\"; // <- side effect\n        return `${this.firstName} ${this.lastName}`;\n      },\n      reversedArray() {\n        return this.array.reverse(); // <- side effect - orginal array is being mutated\n      },\n    },\n  };\n</script>\n",
+      "source": "\n<script>\n  /* ✗ BAD */\n  export default {\n    name: \"demo\",\n    computed: {\n      fullName() {\n        this.firstName = \"lorem\"; // <- side effect\n        return `${this.firstName} ${this.lastName}`;\n      },\n      reversedArray() {\n        return this.array.reverse(); // <- side effect - orginal array is being mutated\n      },\n    },\n  };\n</script>\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -14401,6 +14529,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -15822,6 +15966,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -15831,7 +15991,7 @@
         {
           "ruleId": "vue/no-use-v-if-with-v-for",
           "severity": 2,
-          "message": "The 'todos' variable inside 'v-for' directive should be replaced with a computed property that returns filtered array instead. You should not mix 'v-for' with 'v-if'.",
+          "message": "The 'todos' variable inside 'v-for' directive should be replaced with a computed property that returns a filtered array instead. You should not mix 'v-for' with 'v-if'.",
           "line": 8,
           "column": 7,
           "nodeType": "VAttribute",
@@ -17250,6 +17410,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -18678,6 +18854,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -20363,6 +20555,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -22194,6 +22402,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -23671,6 +23895,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -25184,6 +25424,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -27228,6 +27484,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -29116,6 +29388,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -30612,6 +30900,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -32074,6 +32378,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -33516,6 +33836,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -35064,6 +35400,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -35075,9 +35427,11 @@
           "severity": 2,
           "message": "This line has a comment length of 307. Maximum allowed is 200.",
           "line": 23,
-          "column": 1,
+          "column": 201,
           "nodeType": "Program",
-          "messageId": "maxComment"
+          "messageId": "maxComment",
+          "endLine": 23,
+          "endColumn": 308
         }
       ],
       "suppressedMessages": [
@@ -36510,6 +36864,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -38161,6 +38531,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -38183,7 +38569,9 @@
           "line": 7,
           "column": 20,
           "nodeType": null,
-          "messageId": "disallow"
+          "messageId": "disallow",
+          "endLine": 7,
+          "endColumn": 21
         },
         {
           "ruleId": "vue/no-parsing-error",
@@ -38210,7 +38598,9 @@
           "line": 19,
           "column": 18,
           "nodeType": null,
-          "messageId": "disallow"
+          "messageId": "disallow",
+          "endLine": 19,
+          "endColumn": 19
         }
       ],
       "suppressedMessages": [],
@@ -39612,6 +40002,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -41141,6 +41547,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -44814,6 +45236,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -46238,6 +46676,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -47680,6 +48134,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -47689,7 +48159,7 @@
         {
           "ruleId": "vue/html-end-tags",
           "severity": 1,
-          "message": "'<div>' should have end tag.",
+          "message": "'<div>' should have an end tag.",
           "line": 13,
           "column": 3,
           "nodeType": "VStartTag",
@@ -47707,7 +48177,7 @@
         {
           "ruleId": "vue/html-end-tags",
           "severity": 1,
-          "message": "'<p>' should have end tag.",
+          "message": "'<p>' should have an end tag.",
           "line": 14,
           "column": 5,
           "nodeType": "VStartTag",
@@ -49122,6 +49592,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -50564,6 +51050,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -50596,7 +51098,7 @@
               137,
               138
             ],
-            "text": "/>"
+            "text": " />"
           }
         },
         {
@@ -50623,7 +51125,7 @@
               152,
               153
             ],
-            "text": "/>"
+            "text": " />"
           }
         },
         {
@@ -50650,7 +51152,7 @@
               181,
               182
             ],
-            "text": "/>"
+            "text": " />"
           }
         },
         {
@@ -50667,7 +51169,7 @@
           "severity": 1,
           "message": "Disallow self-closing on HTML elements (<div/>).",
           "line": 12,
-          "column": 5,
+          "column": 10,
           "nodeType": "VElement",
           "messageId": "disallowSelfClosing",
           "endLine": 12,
@@ -50685,7 +51187,7 @@
           "severity": 1,
           "message": "Disallow self-closing on HTML elements (<span/>).",
           "line": 13,
-          "column": 5,
+          "column": 11,
           "nodeType": "VElement",
           "messageId": "disallowSelfClosing",
           "endLine": 13,
@@ -50703,7 +51205,7 @@
           "severity": 1,
           "message": "Disallow self-closing on HTML elements (<p/>).",
           "line": 14,
-          "column": 5,
+          "column": 8,
           "nodeType": "VElement",
           "messageId": "disallowSelfClosing",
           "endLine": 14,
@@ -50721,8 +51223,8 @@
           "severity": 1,
           "message": "Require self-closing on Vue.js custom components (<my-component>).",
           "line": 17,
-          "column": 5,
-          "nodeType": "VElement",
+          "column": 19,
+          "nodeType": "VEndTag",
           "messageId": "requireSelfClosing",
           "endLine": 17,
           "endColumn": 34,
@@ -50731,7 +51233,7 @@
               296,
               312
             ],
-            "text": "/>"
+            "text": " />"
           }
         },
         {
@@ -50739,8 +51241,8 @@
           "severity": 1,
           "message": "Require self-closing on Vue.js custom components (<user-profile>).",
           "line": 18,
-          "column": 5,
-          "nodeType": "VElement",
+          "column": 36,
+          "nodeType": "VEndTag",
           "messageId": "requireSelfClosing",
           "endLine": 18,
           "endColumn": 51,
@@ -50749,7 +51251,7 @@
               347,
               363
             ],
-            "text": "/>"
+            "text": " />"
           }
         },
         {
@@ -50757,8 +51259,8 @@
           "severity": 1,
           "message": "Require self-closing on SVG elements (<circle>).",
           "line": 22,
-          "column": 7,
-          "nodeType": "VElement",
+          "column": 81,
+          "nodeType": "VEndTag",
           "messageId": "requireSelfClosing",
           "endLine": 22,
           "endColumn": 90,
@@ -50767,7 +51269,7 @@
               507,
               517
             ],
-            "text": "/>"
+            "text": " />"
           }
         }
       ],
@@ -52170,6 +52672,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -53697,6 +54215,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -55193,6 +55727,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -56621,6 +57171,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -58025,6 +58591,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -59449,6 +60031,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -60873,6 +61471,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -62369,6 +62983,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -64170,7 +64800,7 @@
         {
           "ruleId": "vue/no-static-inline-styles",
           "severity": 2,
-          "message": "Static inline `style` are forbidden.",
+          "message": "Static inline `style` is forbidden.",
           "line": 21,
           "column": 12,
           "nodeType": "VAttribute",
@@ -64181,7 +64811,7 @@
         {
           "ruleId": "vue/no-static-inline-styles",
           "severity": 2,
-          "message": "Static inline `style` are forbidden.",
+          "message": "Static inline `style` is forbidden.",
           "line": 22,
           "column": 12,
           "nodeType": "VAttribute",
@@ -64192,7 +64822,7 @@
         {
           "ruleId": "vue/no-static-inline-styles",
           "severity": 2,
-          "message": "Static inline `style` are forbidden.",
+          "message": "Static inline `style` is forbidden.",
           "line": 23,
           "column": 39,
           "nodeType": "Property",
@@ -65802,6 +66432,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -67412,6 +68058,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -68816,6 +69478,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -70220,6 +70898,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -71824,6 +72518,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -73302,6 +74012,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -74798,6 +75524,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -76292,6 +77034,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -77709,6 +78467,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -79113,6 +79887,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -79133,7 +79923,7 @@
         {
           "ruleId": "vue/no-static-inline-styles",
           "severity": 2,
-          "message": "Static inline `style` are forbidden.",
+          "message": "Static inline `style` is forbidden.",
           "line": 5,
           "column": 10,
           "nodeType": "VAttribute",
@@ -79144,7 +79934,7 @@
         {
           "ruleId": "vue/no-static-inline-styles",
           "severity": 2,
-          "message": "Static inline `style` are forbidden.",
+          "message": "Static inline `style` is forbidden.",
           "line": 6,
           "column": 10,
           "nodeType": "VAttribute",
@@ -79155,7 +79945,7 @@
         {
           "ruleId": "vue/no-static-inline-styles",
           "severity": 2,
-          "message": "Static inline `style` are forbidden.",
+          "message": "Static inline `style` is forbidden.",
           "line": 7,
           "column": 37,
           "nodeType": "Property",
@@ -80563,6 +81353,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -82046,6 +82852,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -83506,6 +84328,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -84948,6 +85786,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -86426,6 +87280,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -87830,6 +88700,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     },
@@ -89276,6 +90162,22 @@
               }
             ]
           }
+        },
+        {
+          "ruleId": "vue/no-v-for-template-key",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/no-v-model-argument",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-model-definition",
+          "replacedBy": []
+        },
+        {
+          "ruleId": "vue/valid-v-bind-sync",
+          "replacedBy": []
         }
       ]
     }

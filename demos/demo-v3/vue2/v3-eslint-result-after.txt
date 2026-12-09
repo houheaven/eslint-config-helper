@@ -38,8 +38,8 @@
   12:16  error  Unexpected side effect in "reversedArray" computed property  vue/no-side-effects-in-computed-properties
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/essential/no-use-v-if-with-v-for.vue
-   8:7  error  The 'todos' variable inside 'v-for' directive should be replaced with a computed property that returns filtered array instead. You should not mix 'v-for' with 'v-if'  vue/no-use-v-if-with-v-for
-  14:7  error  This 'v-if' should be moved to the wrapper element                                                                                                                     vue/no-use-v-if-with-v-for
+   8:7  error  The 'todos' variable inside 'v-for' directive should be replaced with a computed property that returns a filtered array instead. You should not mix 'v-for' with 'v-if'  vue/no-use-v-if-with-v-for
+  14:7  error  This 'v-if' should be moved to the wrapper element                                                                                                                       vue/no-use-v-if-with-v-for
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/essential/valid-model-definition.vue
   7:7  error  Invalid key 'name' in model option   vue/valid-model-definition
@@ -153,7 +153,7 @@
   45:14  warning  Unexpected space(s) after "catch"   keyword-spacing
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/max-len.vue
-  23:1  error  This line has a comment length of 307. Maximum allowed is 200  vue/max-len
+  23:201  error  This line has a comment length of 307. Maximum allowed is 200  vue/max-len
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/extension/multiline-ternary.vue
   11:11  warning  There should be no line break before or after '?'  vue/operator-linebreak
@@ -261,8 +261,8 @@
   14:9  warning  Expected no line breaks before closing bracket, but 1 line break found  vue/html-closing-bracket-newline
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/strongly-recommended/html-end-tags.vue
-  13:3  warning  '<div>' should have end tag  vue/html-end-tags
-  14:5  warning  '<p>' should have end tag    vue/html-end-tags
+  13:3  warning  '<div>' should have an end tag  vue/html-end-tags
+  14:5  warning  '<p>' should have an end tag    vue/html-end-tags
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/strongly-recommended/html-quotes.vue
    9:16  warning  Expected to be enclosed by double quotes  vue/html-quotes
@@ -276,12 +276,12 @@
    8:9   error    Parsing error: x-invalid-end-tag                                                                vue/no-parsing-error
    9:5   warning  Require self-closing on HTML void elements (<input>)                                            vue/html-self-closing
    9:24  error    Parsing error: x-invalid-end-tag                                                                vue/no-parsing-error
-  12:5   warning  Disallow self-closing on HTML elements (<div/>)                                                 vue/html-self-closing
-  13:5   warning  Disallow self-closing on HTML elements (<span/>)                                                vue/html-self-closing
-  14:5   warning  Disallow self-closing on HTML elements (<p/>)                                                   vue/html-self-closing
-  17:5   warning  Require self-closing on Vue.js custom components (<my-component>)                               vue/html-self-closing
-  18:5   warning  Require self-closing on Vue.js custom components (<user-profile>)                               vue/html-self-closing
-  22:7   warning  Require self-closing on SVG elements (<circle>)                                                 vue/html-self-closing
+  12:10  warning  Disallow self-closing on HTML elements (<div/>)                                                 vue/html-self-closing
+  13:11  warning  Disallow self-closing on HTML elements (<span/>)                                                vue/html-self-closing
+  14:8   warning  Disallow self-closing on HTML elements (<p/>)                                                   vue/html-self-closing
+  17:19  warning  Require self-closing on Vue.js custom components (<my-component>)                               vue/html-self-closing
+  18:36  warning  Require self-closing on Vue.js custom components (<user-profile>)                               vue/html-self-closing
+  22:81  warning  Require self-closing on SVG elements (<circle>)                                                 vue/html-self-closing
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/strongly-recommended/max-attributes-per-line.vue
   5:10  warning  Expected a linebreak before this attribute           vue/first-attribute-linebreak
@@ -340,9 +340,9 @@
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/test/vue2.vue
   11:12  warning  Unexpected 'v-bind' before ':'                            vue/v-bind-style
   20:12  error    `style` attributes are forbidden                          vue/no-static-inline-styles
-  21:12  error    Static inline `style` are forbidden                       vue/no-static-inline-styles
-  22:12  error    Static inline `style` are forbidden                       vue/no-static-inline-styles
-  23:39  error    Static inline `style` are forbidden                       vue/no-static-inline-styles
+  21:12  error    Static inline `style` is forbidden                        vue/no-static-inline-styles
+  22:12  error    Static inline `style` is forbidden                        vue/no-static-inline-styles
+  23:39  error    Static inline `style` is forbidden                        vue/no-static-inline-styles
   32:3   error    Imported module should be assigned                        import/no-unassigned-import
   32:3   warning  Unexpected empty named import block                       import/no-empty-named-blocks
   32:18  error    Unable to resolve path to module 'mod'                    import/no-unresolved
@@ -404,10 +404,10 @@
   10:18  error  Boolean prop should only be defaulted to false  vue/no-boolean-default
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/uncategorized/no-static-inline-styles.vue
-  4:10  error  `style` attributes are forbidden     vue/no-static-inline-styles
-  5:10  error  Static inline `style` are forbidden  vue/no-static-inline-styles
-  6:10  error  Static inline `style` are forbidden  vue/no-static-inline-styles
-  7:37  error  Static inline `style` are forbidden  vue/no-static-inline-styles
+  4:10  error  `style` attributes are forbidden    vue/no-static-inline-styles
+  5:10  error  Static inline `style` is forbidden  vue/no-static-inline-styles
+  6:10  error  Static inline `style` is forbidden  vue/no-static-inline-styles
+  7:37  error  Static inline `style` is forbidden  vue/no-static-inline-styles
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue2/uncategorized/no-unsupported-features.vue
    8:13  error  'v-model' directives require no argument                              vue/no-v-model-argument
