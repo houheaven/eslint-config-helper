@@ -8,18 +8,18 @@ module.exports = {
   rules: {
     // 在数组开括号后和闭括号前强制换行
     // https://zh-hans.eslint.org/docs/latest/rules/array-bracket-newline
-    "array-bracket-newline": ["warn", "consistent"],
+    // "array-bracket-newline": ["warn", "consistent"],
 
     // 强制数组方括号中使用一致的空格
-    "array-bracket-spacing": ["warn", "never", {
-      singleValue: false,
-      objectsInArrays: false,
-      arraysInArrays: false,
-    }],
+    // "array-bracket-spacing": ["warn", "never", {
+    //   singleValue: false,
+    //   objectsInArrays: false,
+    //   arraysInArrays: false,
+    // }],
 
     // 强制数组元素间出现换行
     // https://zh-hans.eslint.org/docs/latest/rules/array-element-newline
-    "array-element-newline": ["warn", "consistent"],
+    // "array-element-newline": ["warn", "consistent"],
 
     // 禁止或强制在代码块中开括号前和闭括号后有空格
     // https://zh-hans.eslint.org/docs/latest/rules/block-spacing
@@ -263,41 +263,41 @@ module.exports = {
 
     // 强制大括号内换行符的一致性
     // https://zh-hans.eslint.org/docs/latest/rules/object-curly-newline
-    "object-curly-newline": ["warn", {
-      // 对象字面量
-      ObjectExpression: {
-        multiline: true,
-        consistent: true,
-      },
-      // 解构赋值
-      ObjectPattern: {
-        multiline: true,
-        consistent: true,
-      },
-      // 导入模块
-      ImportDeclaration: {
-        multiline: true,
-        consistent: true,
-      },
-      // 导出模块
-      ExportDeclaration: {
-        multiline: true,
-        minProperties: 1,
-      },
-    }],
+    // "object-curly-newline": ["warn", {
+    //   // 对象字面量
+    //   ObjectExpression: {
+    //     multiline: true,
+    //     consistent: true,
+    //   },
+    //   // 解构赋值
+    //   ObjectPattern: {
+    //     multiline: true,
+    //     consistent: true,
+    //   },
+    //   // 导入模块
+    //   ImportDeclaration: {
+    //     multiline: true,
+    //     consistent: true,
+    //   },
+    //   // 导出模块
+    //   ExportDeclaration: {
+    //     multiline: true,
+    //     minProperties: 1,
+    //   },
+    // }],
 
     // 强制在花括号中使用一致的空格
     // https://zh-hans.eslint.org/docs/latest/rules/object-curly-spacing
-    "object-curly-spacing": ["warn", "always", {
-      arraysInObjects: true,
-      objectsInObjects: true,
-    }],
+    // "object-curly-spacing": ["warn", "always", {
+    //   arraysInObjects: true,
+    //   objectsInObjects: true,
+    // }],
 
     // 强制将对象的属性放在不同的行上
     // https://zh-hans.eslint.org/docs/latest/rules/object-property-newline
-    "object-property-newline": ["warn", {
-      allowAllPropertiesOnSameLine: true,
-    }],
+    // "object-property-newline": ["warn", {
+    //   allowAllPropertiesOnSameLine: true,
+    // }],
 
     // 强制操作符使用一致的换行符
     // https://zh-hans.eslint.org/docs/latest/rules/operator-linebreak

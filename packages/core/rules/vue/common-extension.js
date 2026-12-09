@@ -166,9 +166,9 @@ module.exports = {
       nestedBinaryExpressions: false,               // 允许在嵌套二进制表达式中使用额外的小括号
       ternaryOperandBinaryExpressions: false,       // 允许在三元运算符 ?: 的操作数周围添加额外的括号
       ignoreJSX: "all",                             // 允许在没有/所有/多行/单行 JSX 组件周围使用额外的小括号，delegate to eslint-plugin-react
-      enforceForArrowConditionals: false,           // 允许在作为箭头函数主体的三元表达式周围添加小括号
+      // enforceForArrowConditionals: false,           // 允许在作为箭头函数主体的三元表达式周围添加小括号
       enforceForSequenceExpressions: false,         // 允许在序列表达式周围加上小括号
-      enforceForNewInMemberExpressions: false,      // 允许在成员表达式中的 new 表达式周围使用额外的小括号
+      // enforceForNewInMemberExpressions: false,      // 允许在成员表达式中的 new 表达式周围使用额外的小括号
       enforceForFunctionPrototypeMethods: false,    // 允许在函数表达式的即时 .call 和 .apply 方法调用周围以及同一上下文中的函数表达式周围添加括号
       allowParensAfterCommentPattern: "",           // 允许在匹配正则表达式的注释前面加上额外的括号
     }],

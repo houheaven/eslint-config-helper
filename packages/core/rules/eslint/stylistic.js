@@ -41,5 +41,59 @@ module.exports = {
       before: true,
       after: true,
     }],
+
+    // 在数组开括号后和闭括号前强制换行
+    // https://eslint.style/rules/array-bracket-newline
+    "@stylistic/array-bracket-newline": ["warn", "consistent"],
+    
+    // 强制数组方括号中使用一致的空格
+    // https://eslint.style/rules/array-bracket-spacing
+    "@stylistic/array-bracket-spacing": ["warn", "never", {
+      singleValue: false,
+      objectsInArrays: false,
+      arraysInArrays: false,
+    }],
+
+    // 强制数组元素间出现换行
+    // https://eslint.style/rules/array-element-newline
+    "@stylistic/array-element-newline": ["warn", "consistent"],
+
+    // 强制大括号内换行符的一致性
+    // https://eslint.style/rules/object-curly-newline
+    "@stylistic/object-curly-newline": ["warn", {
+      // 对象字面量
+      ObjectExpression: {
+        multiline: true,
+        consistent: true,
+      },
+      // 解构赋值
+      ObjectPattern: {
+        multiline: true,
+        consistent: true,
+      },
+      // 导入模块
+      ImportDeclaration: {
+        multiline: true,
+        consistent: true,
+      },
+      // 导出模块
+      ExportDeclaration: {
+        multiline: true,
+        minProperties: 1,
+      },
+    }],
+
+    // 强制在花括号中使用一致的空格
+    // https://eslint.style/rules/object-curly-spacing
+    "@stylistic/object-curly-spacing": ["warn", "always", {
+      arraysInObjects: true,
+      objectsInObjects: true,
+    }],
+
+    // 强制将对象的属性放在不同的行上
+    // https://eslint.style/rules/object-property-newline
+    "@stylistic/object-property-newline": ["warn", {
+      allowAllPropertiesOnSameLine: true,
+    }],
   },
 };
