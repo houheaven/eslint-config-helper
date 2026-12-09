@@ -32,7 +32,7 @@
 </template>
 
 <script>
-// 导入外部依赖
+  // 导入外部依赖
   import { ref } from "vue";
   import { useRouter } from "vue-router";
   import UserMixin from "@/mixins/UserMixin";
