@@ -60,7 +60,7 @@ let objectProp: ObjectType = {
 };
 const objectPropAs = {
   foo: () => 1,
-} as ObjectType;
+};
 
 declare function functionWithArg(arg: () => number);
 functionWithArg(() => 1);
