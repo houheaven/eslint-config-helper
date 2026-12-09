@@ -1464,7 +1464,7 @@
         {
           "ruleId": "vue/no-deprecated-data-object-declaration",
           "severity": 1,
-          "message": "Object declaration on 'data' property is deprecated. Using function declaration instead.",
+          "message": "Object declaration on 'data' property is deprecated. Use a function declaration instead.",
           "line": 10,
           "column": 5,
           "nodeType": "Property",
@@ -2888,7 +2888,7 @@
         {
           "ruleId": "vue/no-deprecated-delete-set",
           "severity": 2,
-          "message": "The `$delete`, `$set` is deprecated.",
+          "message": "The `$delete` and `$set` methods are deprecated.",
           "line": 12,
           "column": 12,
           "nodeType": "Identifier",
@@ -2899,7 +2899,7 @@
         {
           "ruleId": "vue/no-deprecated-delete-set",
           "severity": 2,
-          "message": "The `$delete`, `$set` is deprecated.",
+          "message": "The `$delete` and `$set` methods are deprecated.",
           "line": 13,
           "column": 12,
           "nodeType": "Identifier",
@@ -2910,7 +2910,7 @@
         {
           "ruleId": "vue/no-deprecated-delete-set",
           "severity": 2,
-          "message": "The `$delete`, `$set` is deprecated.",
+          "message": "The `$delete` and `$set` methods are deprecated.",
           "line": 15,
           "column": 11,
           "nodeType": "Identifier",
@@ -2921,7 +2921,7 @@
         {
           "ruleId": "vue/no-deprecated-delete-set",
           "severity": 2,
-          "message": "The `$delete`, `$set` is deprecated.",
+          "message": "The `$delete` and `$set` methods are deprecated.",
           "line": 16,
           "column": 11,
           "nodeType": "Identifier",
@@ -2932,7 +2932,7 @@
         {
           "ruleId": "vue/no-deprecated-delete-set",
           "severity": 2,
-          "message": "The `$delete`, `$set` is deprecated.",
+          "message": "The `$delete` and `$set` methods are deprecated.",
           "line": 18,
           "column": 7,
           "nodeType": "Identifier",
@@ -2943,7 +2943,7 @@
         {
           "ruleId": "vue/no-deprecated-delete-set",
           "severity": 2,
-          "message": "The `$delete`, `$set` is deprecated.",
+          "message": "The `$delete` and `$set` methods are deprecated.",
           "line": 19,
           "column": 7,
           "nodeType": "Identifier",
@@ -5802,7 +5802,7 @@
         {
           "ruleId": "vue/no-deprecated-dollar-listeners-api",
           "severity": 2,
-          "message": "The `$listeners` is deprecated.",
+          "message": "`$listeners` is deprecated.",
           "line": 4,
           "column": 19,
           "nodeType": "Identifier",
@@ -5813,7 +5813,7 @@
         {
           "ruleId": "vue/no-deprecated-dollar-listeners-api",
           "severity": 2,
-          "message": "The `$listeners` is deprecated.",
+          "message": "`$listeners` is deprecated.",
           "line": 16,
           "column": 19,
           "nodeType": "Identifier",
@@ -7289,7 +7289,7 @@
         {
           "ruleId": "vue/no-deprecated-dollar-scopedslots-api",
           "severity": 1,
-          "message": "The `$scopedSlots` is deprecated.",
+          "message": "`$scopedSlots` is deprecated.",
           "line": 6,
           "column": 14,
           "nodeType": "Identifier",
@@ -7307,7 +7307,7 @@
         {
           "ruleId": "vue/no-deprecated-dollar-scopedslots-api",
           "severity": 1,
-          "message": "The `$scopedSlots` is deprecated.",
+          "message": "`$scopedSlots` is deprecated.",
           "line": 15,
           "column": 19,
           "nodeType": "Identifier",
@@ -7316,8 +7316,8 @@
           "endColumn": 31,
           "fix": {
             "range": [
-              278,
-              290
+              273,
+              285
             ],
             "text": "$slots"
           }
@@ -7339,8 +7339,8 @@
               "messageId": "addExposeOptionForEmpty",
               "fix": {
                 "range": [
-                  225,
-                  225
+                  220,
+                  220
                 ],
                 "text": ",\nexpose: []"
               },
@@ -7360,7 +7360,7 @@
       "warningCount": 2,
       "fixableErrorCount": 0,
       "fixableWarningCount": 2,
-      "source": "\n<!-- eslint-disable vue/no-root-v-if -->\n\n<template>\n  <!-- ✗ BAD -->\n  <div v-if=\"$scopedSlots.default\"><slot></slot></div>\n</template>\n\n<script>\n  /* eslint-disable vue/require-expose */\n  export default {\n    name: \"demo\",\n    render() {\n      /* ✗ BAD */\n      return this.$scopedSlots.default();\n    },\n  };\n</script>\n",
+      "source": "\n<!-- eslint-disable vue/no-root-v-if -->\n\n<template>\n  <!-- ✗ BAD -->\n  <div v-if=\"$scopedSlots.default\"><slot /></div>\n</template>\n\n<script>\n  /* eslint-disable vue/require-expose */\n  export default {\n    name: \"demo\",\n    render() {\n      /* ✗ BAD */\n      return this.$scopedSlots.default();\n    },\n  };\n</script>\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -14523,7 +14523,7 @@
         {
           "ruleId": "vue/no-deprecated-slot-scope-attribute",
           "severity": 1,
-          "message": "`slot-scope` are deprecated.",
+          "message": "`slot-scope` attributes are deprecated.",
           "line": 13,
           "column": 15,
           "nodeType": "VDirectiveKey",
@@ -17418,7 +17418,7 @@
         {
           "ruleId": "vue/no-deprecated-v-on-number-modifiers",
           "severity": 1,
-          "message": "'KeyboardEvent.keyCode' modifier on 'v-on' directive is deprecated. Using 'KeyboardEvent.key' instead.",
+          "message": "'KeyboardEvent.keyCode' modifier on 'v-on' directive is deprecated. Use 'KeyboardEvent.key' instead.",
           "line": 12,
           "column": 21,
           "nodeType": "VIdentifier",
@@ -17436,7 +17436,7 @@
         {
           "ruleId": "vue/no-deprecated-v-on-number-modifiers",
           "severity": 1,
-          "message": "'KeyboardEvent.keyCode' modifier on 'v-on' directive is deprecated. Using 'KeyboardEvent.key' instead.",
+          "message": "'KeyboardEvent.keyCode' modifier on 'v-on' directive is deprecated. Use 'KeyboardEvent.key' instead.",
           "line": 13,
           "column": 17,
           "nodeType": "VIdentifier",
@@ -27712,8 +27712,8 @@
               "desc": "Replace property 'transition' to 'transitions'",
               "fix": {
                 "range": [
-                  2829,
-                  2839
+                  2831,
+                  2841
                 ],
                 "text": "transitions"
               }
@@ -27735,8 +27735,8 @@
               "messageId": "changeToModelValue",
               "fix": {
                 "range": [
-                  3013,
-                  3041
+                  3015,
+                  3043
                 ],
                 "text": "modelValue\",\n      event: \"update:modelValue"
               },
@@ -27746,8 +27746,8 @@
               "messageId": "changeToKebabModelValue",
               "fix": {
                 "range": [
-                  3013,
-                  3041
+                  3015,
+                  3043
                 ],
                 "text": "model-value\",\n      event: \"update:model-value"
               },
@@ -27795,8 +27795,8 @@
               },
               "fix": {
                 "range": [
-                  3592,
-                  3597
+                  3594,
+                  3599
                 ],
                 "text": "()"
               },
@@ -27833,8 +27833,8 @@
               },
               "fix": {
                 "range": [
-                  3765,
-                  3792
+                  3767,
+                  3794
                 ],
                 "text": ""
               },
@@ -27857,8 +27857,8 @@
               "messageId": "wrapBraces",
               "fix": {
                 "range": [
-                  3959,
-                  3984
+                  3961,
+                  3986
                 ],
                 "text": "{setTimeout(resolve, 1000)}"
               },
@@ -27928,8 +27928,8 @@
               },
               "fix": {
                 "range": [
-                  6387,
-                  6395
+                  6389,
+                  6397
                 ],
                 "text": ""
               },
@@ -27955,8 +27955,8 @@
               },
               "fix": {
                 "range": [
-                  6493,
-                  6501
+                  6495,
+                  6503
                 ],
                 "text": ""
               },
@@ -27993,7 +27993,7 @@
       "warningCount": 3,
       "fixableErrorCount": 0,
       "fixableWarningCount": 0,
-      "source": "\n<template>\n  <div class=\"demo-container\">\n    <h2>vue/order-in-components 规则演示</h2>\n    \n    <div class=\"demo-section\">\n      <h3>组件属性顺序示例</h3>\n      \n      <!-- 显示组件数据 -->\n      <div class=\"data-display\">\n        <p>用户名: {{ userName }}</p>\n        <p>用户年龄: {{ userAge }}</p>\n        <p>全名: {{ fullName }}</p>\n        <p>用户信息: {{ userInfo }}</p>\n      </div>\n\n      <!-- 交互操作 -->\n      <div class=\"interaction\">\n        <button class=\"btn\" @click=\"incrementAge\">增加年龄</button>\n        <button class=\"btn\" @click=\"resetData\">重置数据</button>\n        <button class=\"btn\" :disabled=\"isLoading\" @click=\"fetchUserData\">\n          {{ isLoading ? '加载中...' : '获取用户数据' }}\n        </button>\n      </div>\n\n      <!-- 插槽内容 -->\n      <slot name=\"footer\">\n        <p class=\"footer-text\">这是默认的插槽内容</p>\n      </slot>\n    </div>\n  </div>\n</template>\n\n<script>\n// 导入外部依赖\n  import { ref } from \"vue\";\n  import { useRouter } from \"vue-router\";\n  import UserMixin from \"@/mixins/UserMixin\";\n  import ValidationMixin from \"@/mixins/ValidationMixin\";\n\n  // 导入组件\n  import UserAvatar from \"@/components/UserAvatar.vue\";\n  import ButtonComponent from \"@/components/ButtonComponent.vue\";\n  import ModalDialog from \"@/components/ModalDialog.vue\";\n\n  // 导入指令\n  import vFocus from \"@/directives/focus\";\n  import vTooltip from \"@/directives/tooltip\";\n\n  // 导入过滤器\n  import { formatDate } from \"@/filters/date\";\n  import { capitalize } from \"@/filters/string\";\n\n  export default {\n    // 1. el - 挂载元素 (Vue 2)\n    el: \"#app\",\n\n    // 2. name - 组件名称\n    name: \"order-in-components-demo\",\n\n    // 3. key - 组件key\n    key: \"demo-component\",\n\n    // 4. parent - 父组件实例 (Vue 2)\n    parent: null,\n\n    // 5. functional - 函数式组件\n    functional: false,\n\n    // 6. delimiters, comments - 分隔符和注释\n    delimiters: [\"{{\", \"}}\"],\n    comments: true,\n\n    // 7. components, directives, filters - 组件、指令、过滤器\n    components: {\n      UserAvatar,\n      ButtonComponent,\n      ModalDialog,\n    },\n    directives: {\n      focus: vFocus,\n      tooltip: vTooltip,\n    },\n    filters: {\n      formatDate,\n      capitalize,\n    },\n\n    // 8. extends - 扩展组件\n    // extends: BaseComponent,\n\n    // 9. mixins - 混入\n    mixins: [UserMixin, ValidationMixin],\n\n    // 10. provide, inject - 依赖注入\n    provide: {\n      theme: \"light\",\n      locale: \"zh-CN\",\n    },\n    inject: [\"appConfig\"],\n\n    // 11. ROUTER_GUARDS - 路由守卫 (Nuxt)\n    // beforeRouteEnter(to, from, next) { next() },\n    // beforeRouteUpdate(to, from, next) { next() },\n    // beforeRouteLeave(to, from, next) { next() },\n\n    // 12. layout - 布局 (Nuxt)\n    // layout: 'default',\n\n    // 13. middleware - 中间件 (Nuxt)\n    // middleware: 'auth',\n\n    // 14. validate - 验证 (Nuxt)\n    // validate({ params }) { return /^\\d+$/.test(params.id) },\n\n    // 15. scrollToTop - 滚动到顶部 (Nuxt)\n    // scrollToTop: true,\n\n    // 16. transition - 过渡动画\n    transition: \"fade\",\n\n    // 17. loading - 加载状态\n    // loading: false,\n\n    // 18. inheritAttrs - 继承属性\n    inheritAttrs: false,\n\n    // 19. model - 自定义v-model\n    model: {\n      prop: \"value\",\n      event: \"change\",\n    },\n\n    // 20. props, propsData - 属性和属性数据\n    props: {\n      initialName: {\n        type: String,\n        default: \"Guest\",\n      },\n      initialAge: {\n        type: Number,\n        default: 18,\n        validator: value => value >= 0,\n      },\n      isActive: Boolean,\n    },\n    // propsData: { initialName: 'Test', initialAge: 25 },\n\n    // 21. emits - 自定义事件\n    emits: [\"ageChanged\", \"dataReset\", \"userDataFetched\"],\n\n    // 22. slots - 插槽 (Vue 3.3+)\n    slots: {\n      header: props => h(\"div\", {}, `头部插槽: ${props.title}`),\n      default: props => h(\"div\", {}, \"默认插槽内容\"),\n    },\n\n    // 23. expose - 暴露的公共方法\n    expose: [\"getUserData\", \"resetData\"],\n\n    // 24. setup - 组合式API\n    setup(props, { emit }) {\n      const router = useRouter();\n      const isLoading = ref(false);\n    \n      // 模拟异步数据获取\n      const fetchData = async () => {\n        isLoading.value = true;\n        await new Promise(resolve => setTimeout(resolve, 1000));\n        isLoading.value = false;\n        emit(\"userDataFetched\");\n      };\n\n      return {\n        isLoading,\n        fetchData,\n      };\n    },\n\n    // 25. asyncData - 异步数据 (Nuxt)\n    // async asyncData({ $axios }) {\n    //   const data = await $axios.get('/api/user')\n    //   return { user: data }\n    // },\n\n    // 26. data - 数据\n    data() {\n      return {\n        userName: this.initialName,\n        userAge: this.initialAge,\n        userData: null,\n        error: null,\n      };\n    },\n\n    // 27. fetch - 获取数据 (Nuxt)\n    // async fetch() {\n    //   this.userData = await this.$axios.get('/api/user')\n    // },\n\n    // 28. head - 头部信息 (Nuxt)\n    // head() {\n    //   return {\n    //     title: '组件顺序演示',\n    //     meta: [\n    //       { hid: 'description', name: 'description', content: 'Vue组件属性顺序示例' }\n    //     ]\n    //   }\n    // },\n\n    // 29. computed - 计算属性\n    computed: {\n      fullName() {\n        return `${this.userName} Smith`;\n      },\n      userInfo() {\n        return `${this.userName}, ${this.userAge}岁`;\n      },\n      isAdult() {\n        return this.userAge >= 18;\n      },\n    },\n\n    // 30. watch, watchQuery - 监听器和查询监听\n    watch: {\n      userAge(newAge, oldAge) {\n        if (newAge !== oldAge) {\n          this.$emit(\"ageChanged\", newAge);\n        }\n      },\n      userName: {\n        handler(newName) {\n          console.log(\"用户名变化:\", newName);\n        },\n        immediate: true,\n      },\n    },\n    // watchQuery: ['page', 'sort'],\n\n    // 31. LIFECYCLE_HOOKS - 生命周期钩子\n    beforeCreate() {\n      console.log(\"beforeCreate - 实例初始化之后\");\n    },\n    created() {\n      console.log(\"created - 实例创建完成\");\n    },\n    beforeMount() {\n      console.log(\"beforeMount - 挂载开始之前\");\n    },\n    mounted() {\n      console.log(\"mounted - 实例挂载完成\");\n      this.initializeData();\n    },\n    beforeUpdate() {\n      console.log(\"beforeUpdate - 数据更新时\");\n    },\n    updated() {\n      console.log(\"updated - 数据更新完成\");\n    },\n    activated() {\n      console.log(\"activated - keep-alive 组件激活时\");\n    },\n    deactivated() {\n      console.log(\"deactivated - keep-alive 组件停用时\");\n    },\n    beforeUnmount() {\n      console.log(\"beforeUnmount - 实例销毁之前\");\n    },\n    unmounted() {\n      console.log(\"unmounted - 实例销毁完成\");\n    },\n    errorCaptured(err, instance, info) {\n      console.error(\"errorCaptured - 捕获到错误:\", err, info);\n      this.error = err;\n      return false;\n    },\n    renderTracked({ key, target, type }) {\n      console.log(\"renderTracked - 渲染跟踪\", key, type);\n    },\n    renderTriggered({ key, target, type }) {\n      console.log(\"renderTriggered - 渲染触发\", key, type);\n    },\n\n    // 32. methods - 方法\n    methods: {\n      incrementAge() {\n        this.userAge++;\n      },\n      resetData() {\n        this.userName = this.initialName;\n        this.userAge = this.initialAge;\n        this.$emit(\"dataReset\");\n      },\n      fetchUserData() {\n        this.isLoading = true;\n        setTimeout(() => {\n          this.userData = { id: 1, name: this.userName, age: this.userAge };\n          this.isLoading = false;\n          this.$emit(\"userDataFetched\", this.userData);\n        }, 1000);\n      },\n      initializeData() {\n        console.log(\"初始化组件数据\");\n      },\n      getUserData() {\n        return this.userData;\n      },\n    },\n\n    // 33. template, render - 模板和渲染函数\n    // template: '<div>{{ message }}</div>',\n    // render() {\n    //   return h('div', this.message)\n    // },\n\n    // 34. renderError - 渲染错误处理\n    renderError(h, err) {\n      return h(\"pre\", { style: { color: \"red\" } }, err.stack);\n    },\n  };\n</script>\n",
+      "source": "\n<template>\n  <div class=\"demo-container\">\n    <h2>vue/order-in-components 规则演示</h2>\n    \n    <div class=\"demo-section\">\n      <h3>组件属性顺序示例</h3>\n      \n      <!-- 显示组件数据 -->\n      <div class=\"data-display\">\n        <p>用户名: {{ userName }}</p>\n        <p>用户年龄: {{ userAge }}</p>\n        <p>全名: {{ fullName }}</p>\n        <p>用户信息: {{ userInfo }}</p>\n      </div>\n\n      <!-- 交互操作 -->\n      <div class=\"interaction\">\n        <button class=\"btn\" @click=\"incrementAge\">增加年龄</button>\n        <button class=\"btn\" @click=\"resetData\">重置数据</button>\n        <button class=\"btn\" :disabled=\"isLoading\" @click=\"fetchUserData\">\n          {{ isLoading ? '加载中...' : '获取用户数据' }}\n        </button>\n      </div>\n\n      <!-- 插槽内容 -->\n      <slot name=\"footer\">\n        <p class=\"footer-text\">这是默认的插槽内容</p>\n      </slot>\n    </div>\n  </div>\n</template>\n\n<script>\n  // 导入外部依赖\n  import { ref } from \"vue\";\n  import { useRouter } from \"vue-router\";\n  import UserMixin from \"@/mixins/UserMixin\";\n  import ValidationMixin from \"@/mixins/ValidationMixin\";\n\n  // 导入组件\n  import UserAvatar from \"@/components/UserAvatar.vue\";\n  import ButtonComponent from \"@/components/ButtonComponent.vue\";\n  import ModalDialog from \"@/components/ModalDialog.vue\";\n\n  // 导入指令\n  import vFocus from \"@/directives/focus\";\n  import vTooltip from \"@/directives/tooltip\";\n\n  // 导入过滤器\n  import { formatDate } from \"@/filters/date\";\n  import { capitalize } from \"@/filters/string\";\n\n  export default {\n    // 1. el - 挂载元素 (Vue 2)\n    el: \"#app\",\n\n    // 2. name - 组件名称\n    name: \"order-in-components-demo\",\n\n    // 3. key - 组件key\n    key: \"demo-component\",\n\n    // 4. parent - 父组件实例 (Vue 2)\n    parent: null,\n\n    // 5. functional - 函数式组件\n    functional: false,\n\n    // 6. delimiters, comments - 分隔符和注释\n    delimiters: [\"{{\", \"}}\"],\n    comments: true,\n\n    // 7. components, directives, filters - 组件、指令、过滤器\n    components: {\n      UserAvatar,\n      ButtonComponent,\n      ModalDialog,\n    },\n    directives: {\n      focus: vFocus,\n      tooltip: vTooltip,\n    },\n    filters: {\n      formatDate,\n      capitalize,\n    },\n\n    // 8. extends - 扩展组件\n    // extends: BaseComponent,\n\n    // 9. mixins - 混入\n    mixins: [UserMixin, ValidationMixin],\n\n    // 10. provide, inject - 依赖注入\n    provide: {\n      theme: \"light\",\n      locale: \"zh-CN\",\n    },\n    inject: [\"appConfig\"],\n\n    // 11. ROUTER_GUARDS - 路由守卫 (Nuxt)\n    // beforeRouteEnter(to, from, next) { next() },\n    // beforeRouteUpdate(to, from, next) { next() },\n    // beforeRouteLeave(to, from, next) { next() },\n\n    // 12. layout - 布局 (Nuxt)\n    // layout: 'default',\n\n    // 13. middleware - 中间件 (Nuxt)\n    // middleware: 'auth',\n\n    // 14. validate - 验证 (Nuxt)\n    // validate({ params }) { return /^\\d+$/.test(params.id) },\n\n    // 15. scrollToTop - 滚动到顶部 (Nuxt)\n    // scrollToTop: true,\n\n    // 16. transition - 过渡动画\n    transition: \"fade\",\n\n    // 17. loading - 加载状态\n    // loading: false,\n\n    // 18. inheritAttrs - 继承属性\n    inheritAttrs: false,\n\n    // 19. model - 自定义v-model\n    model: {\n      prop: \"value\",\n      event: \"change\",\n    },\n\n    // 20. props, propsData - 属性和属性数据\n    props: {\n      initialName: {\n        type: String,\n        default: \"Guest\",\n      },\n      initialAge: {\n        type: Number,\n        default: 18,\n        validator: value => value >= 0,\n      },\n      isActive: Boolean,\n    },\n    // propsData: { initialName: 'Test', initialAge: 25 },\n\n    // 21. emits - 自定义事件\n    emits: [\"ageChanged\", \"dataReset\", \"userDataFetched\"],\n\n    // 22. slots - 插槽 (Vue 3.3+)\n    slots: {\n      header: props => h(\"div\", {}, `头部插槽: ${props.title}`),\n      default: props => h(\"div\", {}, \"默认插槽内容\"),\n    },\n\n    // 23. expose - 暴露的公共方法\n    expose: [\"getUserData\", \"resetData\"],\n\n    // 24. setup - 组合式API\n    setup(props, { emit }) {\n      const router = useRouter();\n      const isLoading = ref(false);\n    \n      // 模拟异步数据获取\n      const fetchData = async () => {\n        isLoading.value = true;\n        await new Promise(resolve => setTimeout(resolve, 1000));\n        isLoading.value = false;\n        emit(\"userDataFetched\");\n      };\n\n      return {\n        isLoading,\n        fetchData,\n      };\n    },\n\n    // 25. asyncData - 异步数据 (Nuxt)\n    // async asyncData({ $axios }) {\n    //   const data = await $axios.get('/api/user')\n    //   return { user: data }\n    // },\n\n    // 26. data - 数据\n    data() {\n      return {\n        userName: this.initialName,\n        userAge: this.initialAge,\n        userData: null,\n        error: null,\n      };\n    },\n\n    // 27. fetch - 获取数据 (Nuxt)\n    // async fetch() {\n    //   this.userData = await this.$axios.get('/api/user')\n    // },\n\n    // 28. head - 头部信息 (Nuxt)\n    // head() {\n    //   return {\n    //     title: '组件顺序演示',\n    //     meta: [\n    //       { hid: 'description', name: 'description', content: 'Vue组件属性顺序示例' }\n    //     ]\n    //   }\n    // },\n\n    // 29. computed - 计算属性\n    computed: {\n      fullName() {\n        return `${this.userName} Smith`;\n      },\n      userInfo() {\n        return `${this.userName}, ${this.userAge}岁`;\n      },\n      isAdult() {\n        return this.userAge >= 18;\n      },\n    },\n\n    // 30. watch, watchQuery - 监听器和查询监听\n    watch: {\n      userAge(newAge, oldAge) {\n        if (newAge !== oldAge) {\n          this.$emit(\"ageChanged\", newAge);\n        }\n      },\n      userName: {\n        handler(newName) {\n          console.log(\"用户名变化:\", newName);\n        },\n        immediate: true,\n      },\n    },\n    // watchQuery: ['page', 'sort'],\n\n    // 31. LIFECYCLE_HOOKS - 生命周期钩子\n    beforeCreate() {\n      console.log(\"beforeCreate - 实例初始化之后\");\n    },\n    created() {\n      console.log(\"created - 实例创建完成\");\n    },\n    beforeMount() {\n      console.log(\"beforeMount - 挂载开始之前\");\n    },\n    mounted() {\n      console.log(\"mounted - 实例挂载完成\");\n      this.initializeData();\n    },\n    beforeUpdate() {\n      console.log(\"beforeUpdate - 数据更新时\");\n    },\n    updated() {\n      console.log(\"updated - 数据更新完成\");\n    },\n    activated() {\n      console.log(\"activated - keep-alive 组件激活时\");\n    },\n    deactivated() {\n      console.log(\"deactivated - keep-alive 组件停用时\");\n    },\n    beforeUnmount() {\n      console.log(\"beforeUnmount - 实例销毁之前\");\n    },\n    unmounted() {\n      console.log(\"unmounted - 实例销毁完成\");\n    },\n    errorCaptured(err, instance, info) {\n      console.error(\"errorCaptured - 捕获到错误:\", err, info);\n      this.error = err;\n      return false;\n    },\n    renderTracked({ key, target, type }) {\n      console.log(\"renderTracked - 渲染跟踪\", key, type);\n    },\n    renderTriggered({ key, target, type }) {\n      console.log(\"renderTriggered - 渲染触发\", key, type);\n    },\n\n    // 32. methods - 方法\n    methods: {\n      incrementAge() {\n        this.userAge++;\n      },\n      resetData() {\n        this.userName = this.initialName;\n        this.userAge = this.initialAge;\n        this.$emit(\"dataReset\");\n      },\n      fetchUserData() {\n        this.isLoading = true;\n        setTimeout(() => {\n          this.userData = { id: 1, name: this.userName, age: this.userAge };\n          this.isLoading = false;\n          this.$emit(\"userDataFetched\", this.userData);\n        }, 1000);\n      },\n      initializeData() {\n        console.log(\"初始化组件数据\");\n      },\n      getUserData() {\n        return this.userData;\n      },\n    },\n\n    // 33. template, render - 模板和渲染函数\n    // template: '<div>{{ message }}</div>',\n    // render() {\n    //   return h('div', this.message)\n    // },\n\n    // 34. renderError - 渲染错误处理\n    renderError(h, err) {\n      return h(\"pre\", { style: { color: \"red\" } }, err.stack);\n    },\n  };\n</script>\n",
       "usedDeprecatedRules": [
         {
           "ruleId": "array-bracket-newline",
@@ -34216,7 +34216,7 @@
         {
           "ruleId": "vue/valid-v-memo",
           "severity": 2,
-          "message": "'v-memo' directives require that attribute value.",
+          "message": "'v-memo' directives require an attribute value.",
           "line": 23,
           "column": 10,
           "nodeType": "VAttribute",

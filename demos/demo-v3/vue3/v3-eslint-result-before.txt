@@ -1,26 +1,26 @@
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue3/essential/no-deprecated-data-object-declaration.vue
-  10:5  warning  Object declaration on 'data' property is deprecated. Using function declaration instead  vue/no-deprecated-data-object-declaration
+  10:5  warning  Object declaration on 'data' property is deprecated. Use a function declaration instead  vue/no-deprecated-data-object-declaration
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue3/essential/no-deprecated-delete-set.vue
-  12:12  error  The `$delete`, `$set` is deprecated  vue/no-deprecated-delete-set
-  13:12  error  The `$delete`, `$set` is deprecated  vue/no-deprecated-delete-set
-  15:11  error  The `$delete`, `$set` is deprecated  vue/no-deprecated-delete-set
-  16:11  error  The `$delete`, `$set` is deprecated  vue/no-deprecated-delete-set
-  18:7   error  The `$delete`, `$set` is deprecated  vue/no-deprecated-delete-set
-  19:7   error  The `$delete`, `$set` is deprecated  vue/no-deprecated-delete-set
+  12:12  error  The `$delete` and `$set` methods are deprecated  vue/no-deprecated-delete-set
+  13:12  error  The `$delete` and `$set` methods are deprecated  vue/no-deprecated-delete-set
+  15:11  error  The `$delete` and `$set` methods are deprecated  vue/no-deprecated-delete-set
+  16:11  error  The `$delete` and `$set` methods are deprecated  vue/no-deprecated-delete-set
+  18:7   error  The `$delete` and `$set` methods are deprecated  vue/no-deprecated-delete-set
+  19:7   error  The `$delete` and `$set` methods are deprecated  vue/no-deprecated-delete-set
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue3/essential/no-deprecated-destroyed-lifecycle.vue
   15:5  warning  The `beforeDestroy` lifecycle hook is deprecated. Use `beforeUnmount` instead  vue/no-deprecated-destroyed-lifecycle
   16:5  warning  The `destroyed` lifecycle hook is deprecated. Use `unmounted` instead          vue/no-deprecated-destroyed-lifecycle
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue3/essential/no-deprecated-dollar-listeners-api.vue
-   4:19  error  The `$listeners` is deprecated  vue/no-deprecated-dollar-listeners-api
-  16:19  error  The `$listeners` is deprecated  vue/no-deprecated-dollar-listeners-api
+   4:19  error  `$listeners` is deprecated  vue/no-deprecated-dollar-listeners-api
+  16:19  error  `$listeners` is deprecated  vue/no-deprecated-dollar-listeners-api
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue3/essential/no-deprecated-dollar-scopedslots-api.vue
-   6:14  warning  The `$scopedSlots` is deprecated  vue/no-deprecated-dollar-scopedslots-api
-  15:19  warning  The `$scopedSlots` is deprecated  vue/no-deprecated-dollar-scopedslots-api
+   6:14  warning  `$scopedSlots` is deprecated  vue/no-deprecated-dollar-scopedslots-api
+  15:19  warning  `$scopedSlots` is deprecated  vue/no-deprecated-dollar-scopedslots-api
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue3/essential/no-deprecated-filter.vue
   12:6   error  Filters are deprecated  vue/no-deprecated-filter
@@ -40,7 +40,7 @@
   11:15  warning  `slot` attributes are deprecated  vue/no-deprecated-slot-attribute
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue3/essential/no-deprecated-slot-scope-attribute.vue
-  13:15  warning  `slot-scope` are deprecated  vue/no-deprecated-slot-scope-attribute
+  13:15  warning  `slot-scope` attributes are deprecated  vue/no-deprecated-slot-scope-attribute
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue3/essential/no-deprecated-v-bind-sync.vue
   11:17  warning  '.sync' modifier on 'v-bind' directive is deprecated. Use 'v-model:propName' instead  vue/no-deprecated-v-bind-sync
@@ -49,8 +49,8 @@
   14:17  warning  '.sync' modifier on 'v-bind' directive is deprecated. Use 'v-model:propName' instead  vue/no-deprecated-v-bind-sync
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue3/essential/no-deprecated-v-on-number-modifiers.vue
-  12:21  warning  'KeyboardEvent.keyCode' modifier on 'v-on' directive is deprecated. Using 'KeyboardEvent.key' instead  vue/no-deprecated-v-on-number-modifiers
-  13:17  warning  'KeyboardEvent.keyCode' modifier on 'v-on' directive is deprecated. Using 'KeyboardEvent.key' instead  vue/no-deprecated-v-on-number-modifiers
+  12:21  warning  'KeyboardEvent.keyCode' modifier on 'v-on' directive is deprecated. Use 'KeyboardEvent.key' instead  vue/no-deprecated-v-on-number-modifiers
+  13:17  warning  'KeyboardEvent.keyCode' modifier on 'v-on' directive is deprecated. Use 'KeyboardEvent.key' instead  vue/no-deprecated-v-on-number-modifiers
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue3/essential/no-v-for-template-key-on-child.vue
   10:10  error  `<template v-for>` key should be placed on the `<template>` tag  vue/no-v-for-template-key-on-child
@@ -147,7 +147,7 @@
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/vue3/test/vue3.vue
   10:10  warning  Unexpected 'v-bind' before ':'                                  vue/v-bind-style
-  23:10  error    'v-memo' directives require that attribute value                vue/valid-v-memo
+  23:10  error    'v-memo' directives require an attribute value                  vue/valid-v-memo
   24:17  error    'v-memo' directives require no argument                         vue/valid-v-memo
   25:17  error    'v-memo' directives require no modifier                         vue/valid-v-memo
   26:18  error    'v-memo' directives require the attribute value to be an array  vue/valid-v-memo

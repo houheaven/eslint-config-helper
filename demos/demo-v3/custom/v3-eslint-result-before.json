@@ -6453,7 +6453,7 @@
         {
           "ruleId": "vue/no-static-inline-styles",
           "severity": 2,
-          "message": "Static inline `style` are forbidden.",
+          "message": "Static inline `style` is forbidden.",
           "line": 21,
           "column": 12,
           "nodeType": "VAttribute",
@@ -6464,7 +6464,7 @@
         {
           "ruleId": "vue/no-static-inline-styles",
           "severity": 2,
-          "message": "Static inline `style` are forbidden.",
+          "message": "Static inline `style` is forbidden.",
           "line": 22,
           "column": 12,
           "nodeType": "VAttribute",
@@ -6475,7 +6475,7 @@
         {
           "ruleId": "vue/no-static-inline-styles",
           "severity": 2,
-          "message": "Static inline `style` are forbidden.",
+          "message": "Static inline `style` is forbidden.",
           "line": 23,
           "column": 39,
           "nodeType": "Property",
@@ -6663,7 +6663,7 @@
         {
           "ruleId": "vue/no-deprecated-data-object-declaration",
           "severity": 1,
-          "message": "Object declaration on 'data' property is deprecated. Using function declaration instead.",
+          "message": "Object declaration on 'data' property is deprecated. Use a function declaration instead.",
           "line": 50,
           "column": 5,
           "nodeType": "Property",
@@ -8262,7 +8262,7 @@
         {
           "ruleId": "vue/valid-v-memo",
           "severity": 2,
-          "message": "'v-memo' directives require that attribute value.",
+          "message": "'v-memo' directives require an attribute value.",
           "line": 23,
           "column": 10,
           "nodeType": "VAttribute",
