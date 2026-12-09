@@ -3,6 +3,22 @@
 > @houheaven/eslint-config-helper
 
 
+## v3.5.0
+
+`发布：2026-12-09`
+<!-- 开发：2026-12-09 -->
+- 升级：将 ESLint peer dependency 要求收紧为 `^9.39.5`
+- 升级：升级 `typescript` 到 6.0.3
+- 升级：升级 `vue-eslint-parser` 到 10.5.1
+- 升级：升级 `eslint-plugin-vue` 到 10.13.0
+- 升级：升级 `eslint-plugin-html` 到 8.2.1
+- 升级：升级 `@html-eslint/eslint-plugin` 到 0.69.0
+- 升级：升级 `@html-eslint/parser` 到 0.69.0
+- 升级：升级 `@stylistic/eslint-plugin` 到 6.1.0
+- 升级：升级 `@typescript-eslint/eslint-plugin` 到 8.75.0
+- 升级：升级 `@typescript-eslint/parser` 到 8.75.0
+
+
 ## v3.4.7
 
 `发布：2026-12-09`
