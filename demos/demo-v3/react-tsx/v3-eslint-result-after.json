@@ -100,6 +100,17 @@
               "desc": "Remove forwardRef wrapper"
             }
           ]
+        },
+        {
+          "ruleId": "@typescript-eslint/no-shadow",
+          "severity": 2,
+          "message": "'BadInput2' is already declared in the upper scope on line 39 column 7.",
+          "line": 39,
+          "column": 108,
+          "nodeType": "Identifier",
+          "messageId": "noShadow",
+          "endLine": 39,
+          "endColumn": 117
         }
       ],
       "suppressedMessages": [
@@ -391,7 +402,7 @@
           ]
         }
       ],
-      "errorCount": 2,
+      "errorCount": 3,
       "fatalErrorCount": 0,
       "warningCount": 1,
       "fixableErrorCount": 0,
@@ -1853,7 +1864,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/no-empty-object-type",
-                  "url": "https://typescript-eslint.io/rules/no-empty-object-type"
+                  "url": "https://typescript-eslint.io/rules/no-empty-object-type/"
                 }
               }
             ],
@@ -1889,7 +1900,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/consistent-type-definitions",
-                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions"
+                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions/"
                 }
               }
             ],
@@ -3664,7 +3675,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/no-empty-object-type",
-                  "url": "https://typescript-eslint.io/rules/no-empty-object-type"
+                  "url": "https://typescript-eslint.io/rules/no-empty-object-type/"
                 }
               }
             ],
@@ -3700,7 +3711,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/consistent-type-definitions",
-                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions"
+                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions/"
                 }
               }
             ],
@@ -5391,7 +5402,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/no-empty-object-type",
-                  "url": "https://typescript-eslint.io/rules/no-empty-object-type"
+                  "url": "https://typescript-eslint.io/rules/no-empty-object-type/"
                 }
               }
             ],
@@ -5427,7 +5438,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/consistent-type-definitions",
-                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions"
+                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions/"
                 }
               }
             ],
@@ -7027,7 +7038,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/no-empty-object-type",
-                  "url": "https://typescript-eslint.io/rules/no-empty-object-type"
+                  "url": "https://typescript-eslint.io/rules/no-empty-object-type/"
                 }
               }
             ],
@@ -7063,7 +7074,7 @@
               {
                 "rule": {
                   "name": "@typescript-eslint/consistent-type-definitions",
-                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions"
+                  "url": "https://typescript-eslint.io/rules/consistent-type-definitions/"
                 }
               }
             ],

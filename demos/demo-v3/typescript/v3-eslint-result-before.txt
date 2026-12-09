@@ -271,10 +271,10 @@
   17:19  warning  A record is preferred over an index signature  @typescript-eslint/consistent-indexed-object-style
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/consistent-type-assertions.ts
-  15:11  error  Always prefer const x: T = { ... }    @typescript-eslint/consistent-type-assertions
-  18:10  error  Always prefer const x: T = { ... }    @typescript-eslint/consistent-type-assertions
-  21:11  error  Always prefer const x: T[] = [ ... ]  @typescript-eslint/consistent-type-assertions
-  24:10  error  Always prefer const x: T[] = [ ... ]  @typescript-eslint/consistent-type-assertions
+  16:11  error  Always prefer const x: T = { ... }    @typescript-eslint/consistent-type-assertions
+  19:10  error  Always prefer const x: T = { ... }    @typescript-eslint/consistent-type-assertions
+  22:11  error  Always prefer const x: T[] = [ ... ]  @typescript-eslint/consistent-type-assertions
+  25:10  error  Always prefer const x: T[] = [ ... ]  @typescript-eslint/consistent-type-assertions
 
 /Users/admin/Desktop/houheaven-plugins/eslint-config-helper/demos/demo-v3/typescript/fixable/consistent-type-definitions.ts
   12:10  error  Type aliases are not allowed                                                                                                                                                                                                                                                                                                                                                               @typescript-eslint/no-type-alias
