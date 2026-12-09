@@ -3,6 +3,15 @@
 > @houheaven/eslint-config-helper
 
 
+## v2.1.15
+
+`发布：2026-12-09`
+<!-- 开发：2026-12-09 -->
+- 优化：关闭 `max-classes-per-file` 限制，允许单个文件声明任意数量的类
+- 优化：将 `arrow-spacing` 迁移为 `@stylistic/arrow-spacing`，继续要求箭头前后保留空格并在不符合时警告
+- 优化：移除 `no-loop-func` 与 `@typescript-eslint/no-loop-func` 的重复规则配置
+
+
 ## v2.1.14
 
 `发布：2026-12-07`
