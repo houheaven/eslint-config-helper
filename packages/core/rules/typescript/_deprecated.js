@@ -1,24 +1,6 @@
 
 module.exports = {
   rules: {
-    // 禁止使用 var 导入
-    // 替换为 "@typescript-eslint/no-require-imports"
-    // https://typescript-eslint.io/rules/no-var-requires
-    "@typescript-eslint/no-var-requires": ["error", {
-      allow: [],
-    }],
-
-    // 推荐使用 TS 期望错误
-    // https://typescript-eslint.io/rules/prefer-ts-expect-error
-    "@typescript-eslint/prefer-ts-expect-error": "off",
-
-    // 排序类型组成部分
-    // 取而代之：
-    // - perfectionist/sort-intersection-types
-    // - perfectionist/sort-union-types
-    // https://typescript-eslint.io/rules/sort-type-constituents
-    "@typescript-eslint/sort-type-constituents": "off",
-
     // 禁止使用某些类型
     // 移除：typescript-eslint v8
     // 替换为

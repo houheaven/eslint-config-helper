@@ -111,11 +111,6 @@ module.exports = {
       ignoreDeclarationMerge: true,
     }],
 
-    // 禁止 imports 导入指定的模块
-    // https://typescript-eslint.io/rules/no-restricted-imports
-    "no-restricted-imports": "off",
-    "@typescript-eslint/no-restricted-imports": "off",
-
     // 禁止变量声明掩盖在外部作用域中声明的变量
     // https://typescript-eslint.io/rules/no-shadow
     "no-shadow": "off",

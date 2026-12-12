@@ -25,7 +25,7 @@ module.exports = {
     // 禁止使用空对象类型
     // https://typescript-eslint.io/rules/no-empty-object-type
     "@typescript-eslint/no-empty-object-type": ["error", {
-      "allowInterfaces": "never",
+      "allowInterfaces": "with-single-extends",
       "allowObjectTypes": "never",
       "allowWithName": "",
     }],
