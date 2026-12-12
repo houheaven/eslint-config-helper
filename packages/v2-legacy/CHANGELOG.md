@@ -3,6 +3,14 @@
 > @houheaven/eslint-config-helper
 
 
+## v2.1.17
+
+`发布：2026-12-13`
+<!-- 开发：2026-12-13 -->
+- 修复：停用 `@typescript-eslint/no-empty-interface`、`@typescript-eslint/no-type-alias` 等过时规则配置，避免加载不适用的规则设置
+- 优化：`@typescript-eslint/no-empty-object-type` 允许仅继承一个接口的空接口
+
+
 ## v2.1.16
 
 `发布：2026-12-10`
