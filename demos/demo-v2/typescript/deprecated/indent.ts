@@ -1,12 +1,10 @@
 
 // @ts-nocheck: 关闭 TS 检查，只显示 ESLint 报错
 
-/* eslint-disable no-undefined */
 /* eslint-disable arrow-body-style */
 /* eslint-disable operator-linebreak */
 /* eslint-disable no-inner-declarations */
 /* eslint-disable @typescript-eslint/no-shadow */
-/* eslint-disable @typescript-eslint/no-type-alias */
 /* eslint-disable @typescript-eslint/no-unsafe-call */
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable @typescript-eslint/no-unused-expressions */

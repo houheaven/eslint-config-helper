@@ -1,7 +1,6 @@
 
 // @ts-nocheck: 关闭 TS 检查，只显示 ESLint 报错
 
-/* eslint-disable @typescript-eslint/no-type-alias */
 /* eslint-disable @typescript-eslint/no-unused-vars */
 
 // Static values can be incorporated into the surrounding template.

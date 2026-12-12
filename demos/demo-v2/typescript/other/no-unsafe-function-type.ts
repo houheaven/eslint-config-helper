@@ -3,7 +3,6 @@
 
 /* eslint-disable arrow-parens */
 /* eslint-disable @typescript-eslint/array-type */
-/* eslint-disable @typescript-eslint/no-type-alias */
 /* eslint-disable @typescript-eslint/no-unsafe-call */
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable @typescript-eslint/no-explicit-any */

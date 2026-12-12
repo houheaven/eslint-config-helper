@@ -2,13 +2,11 @@
 // @ts-nocheck: 关闭 TS 检查，只显示 ESLint 报错
 
 /* eslint-disable arrow-body-style */
-/* eslint-disable max-classes-per-file */
 /* eslint-disable no-restricted-properties */
 /* eslint-disable prefer-exponentiation-operator */
 /* eslint-disable import/export */
 /* eslint-disable import/exports-last */
 /* eslint-disable import/group-exports */
-/* eslint-disable @typescript-eslint/no-type-alias */
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable @typescript-eslint/no-explicit-any */
 /* eslint-disable @typescript-eslint/no-unsafe-return */
