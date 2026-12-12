@@ -7,7 +7,6 @@
 /* eslint-disable import/export */
 /* eslint-disable import/exports-last */
 /* eslint-disable import/group-exports */
-/* eslint-disable @typescript-eslint/no-type-alias */
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable @typescript-eslint/no-explicit-any */
 /* eslint-disable @typescript-eslint/no-unsafe-return */
