@@ -121,7 +121,7 @@ module.exports = {
 
     // 箭头函数体周围的大括号风格
     // https://zh-hans.eslint.org/docs/latest/rules/arrow-body-style
-    "arrow-body-style": ["warn", "as-needed", {
+    "arrow-body-style": ["off", "as-needed", {
       requireReturnForObjectLiteral: false,
     }],
 
