@@ -10,8 +10,6 @@
 // ==========================================================
 
 /* eslint-disable no-unused-vars */
-/* eslint-disable import/no-unresolved */
-/* eslint-disable arrow-body-style */
 /* eslint-disable arrow-parens */
 /* eslint-disable prefer-arrow-callback */
 /* eslint-disable react/display-name */

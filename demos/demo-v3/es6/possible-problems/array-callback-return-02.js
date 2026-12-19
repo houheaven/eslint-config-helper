@@ -1,6 +1,5 @@
 
 /* eslint-disable no-undef */
-/* eslint-disable arrow-body-style */
 /* eslint-disable consistent-return */
 /* eslint-disable prefer-arrow-callback */
 

@@ -1,6 +1,5 @@
 
 /* eslint-disable no-var */
-/* eslint-disable arrow-body-style */
 /* eslint-disable @typescript-eslint/prefer-for-of */
 
 // Demo 1: 在循环中创建函数，导致函数在每次迭代中都被重新创建

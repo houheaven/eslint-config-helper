@@ -24,7 +24,6 @@
 // 隐式返回形式；对应 arrow 与 return 两个 sub-option 会同时命中。
 // ==========================================================
 
-/* eslint-disable import/no-unresolved */
 
 import React from "react";
 
